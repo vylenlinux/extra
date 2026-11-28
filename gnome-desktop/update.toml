@@ -1,0 +1,5 @@
+name = "gnome-desktop"
+provider = "gnome"
+
+[source]
+package = "%(name)"
