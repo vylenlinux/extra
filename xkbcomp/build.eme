@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="X Keyboard description compiler"
 homepage="https://xorg.freedesktop.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,16 +8,18 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=xkbcomp
 version=1.5.0
 release=1
-source="http://ftp.x.org/pub/individual/app/xkbcomp-$version.tar.xz"
+source="https://xorg.freedesktop.org/archive/individual/app/${name}-${version}.tar.xz"
 
 build() {
-	cd $name-$version
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
 
-  	./configure \
-		--prefix=/usr \
-		--sysconfdir=/etc \
-		--localstatedir=/var \
-		--disable-static
-	make
-	make DESTDIR=$PKG install
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --localstatedir=/var \
+        --disable-static
+
+    make
+    make DESTDIR="${PKG}" install
 }
