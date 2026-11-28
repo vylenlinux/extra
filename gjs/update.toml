@@ -1,0 +1,5 @@
+name = "gjs"
+provider = "gnome"
+
+[source]
+package = "%(name)"

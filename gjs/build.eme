@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Javascript Bindings for GNOME"
+homepage="https://gitlab.gnome.org/GNOME/gjs"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gjs
+version=1.90.2
+release=1
+source="https://downloads.sourceforge.net/project/vylen/sources/${name}/${name}-${version}.tar.xz"
+
+build() {
+    vylen-meson "${name}-${version}" build -Dinstalled_tests=false
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
