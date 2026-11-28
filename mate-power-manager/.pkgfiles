@@ -4,7 +4,6 @@ drwxr-xr-x root/root    etc/xdg/autostart/
 -rw-r--r-- root/root    etc/xdg/autostart/mate-power-manager.desktop
 drwxr-xr-x root/root    usr/
 drwxr-xr-x root/root    usr/bin/
--rwxr-xr-x root/root    usr/bin/mate-power-backlight-helper
 -rwxr-xr-x root/root    usr/bin/mate-power-manager
 -rwxr-xr-x root/root    usr/bin/mate-power-preferences
 -rwxr-xr-x root/root    usr/bin/mate-power-statistics
@@ -12,6 +11,8 @@ drwxr-xr-x root/root    usr/lib/
 drwxr-xr-x root/root    usr/lib/mate-power-manager/
 -rwxr-xr-x root/root    usr/lib/mate-power-manager/mate-brightness-applet
 -rwxr-xr-x root/root    usr/lib/mate-power-manager/mate-inhibit-applet
+-rwxr-xr-x root/root    usr/lib/mate-power-manager/mate-power-backlight-helper
+-rwxr-xr-x root/root    usr/lib/mate-power-manager/mate-power-profiles-applet
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/applications/
 -rw-r--r-- root/root    usr/share/applications/mate-power-preferences.desktop
@@ -21,6 +22,7 @@ drwxr-xr-x root/root    usr/share/dbus-1/services/
 -rw-r--r-- root/root    usr/share/dbus-1/services/org.mate.PowerManager.service
 -rw-r--r-- root/root    usr/share/dbus-1/services/org.mate.panel.applet.BrightnessAppletFactory.service
 -rw-r--r-- root/root    usr/share/dbus-1/services/org.mate.panel.applet.InhibitAppletFactory.service
+-rw-r--r-- root/root    usr/share/dbus-1/services/org.mate.panel.applet.PowerProfilesAppletFactory.service
 drwxr-xr-x root/root    usr/share/glib-2.0/
 drwxr-xr-x root/root    usr/share/glib-2.0/schemas/
 -rw-r--r-- root/root    usr/share/glib-2.0/schemas/org.mate.power-manager.gschema.xml
@@ -31,6 +33,7 @@ drwxr-xr-x root/root    usr/share/icons/hicolor/128x128/apps/
 -rw-r--r-- root/root    usr/share/icons/hicolor/128x128/apps/mate-brightness-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/128x128/apps/mate-inhibit-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/128x128/apps/mate-power-manager.png
+-rw-r--r-- root/root    usr/share/icons/hicolor/128x128/apps/mate-power-profiles-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/128x128/apps/mate-power-statistics.png
 drwxr-xr-x root/root    usr/share/icons/hicolor/16x16/
 drwxr-xr-x root/root    usr/share/icons/hicolor/16x16/apps/
@@ -55,6 +58,7 @@ drwxr-xr-x root/root    usr/share/icons/hicolor/256x256/apps/
 -rw-r--r-- root/root    usr/share/icons/hicolor/256x256/apps/mate-brightness-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/256x256/apps/mate-inhibit-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/256x256/apps/mate-power-manager.png
+-rw-r--r-- root/root    usr/share/icons/hicolor/256x256/apps/mate-power-profiles-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/256x256/apps/mate-power-statistics.png
 drwxr-xr-x root/root    usr/share/icons/hicolor/32x32/
 drwxr-xr-x root/root    usr/share/icons/hicolor/32x32/apps/
@@ -67,24 +71,28 @@ drwxr-xr-x root/root    usr/share/icons/hicolor/48x48/apps/
 -rw-r--r-- root/root    usr/share/icons/hicolor/48x48/apps/mate-brightness-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/48x48/apps/mate-inhibit-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/48x48/apps/mate-power-manager.png
+-rw-r--r-- root/root    usr/share/icons/hicolor/48x48/apps/mate-power-profiles-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/48x48/apps/mate-power-statistics.png
 drwxr-xr-x root/root    usr/share/icons/hicolor/64x64/
 drwxr-xr-x root/root    usr/share/icons/hicolor/64x64/apps/
 -rw-r--r-- root/root    usr/share/icons/hicolor/64x64/apps/mate-brightness-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/64x64/apps/mate-inhibit-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/64x64/apps/mate-power-manager.png
+-rw-r--r-- root/root    usr/share/icons/hicolor/64x64/apps/mate-power-profiles-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/64x64/apps/mate-power-statistics.png
 drwxr-xr-x root/root    usr/share/icons/hicolor/96x96/
 drwxr-xr-x root/root    usr/share/icons/hicolor/96x96/apps/
 -rw-r--r-- root/root    usr/share/icons/hicolor/96x96/apps/mate-brightness-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/96x96/apps/mate-inhibit-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/96x96/apps/mate-power-manager.png
+-rw-r--r-- root/root    usr/share/icons/hicolor/96x96/apps/mate-power-profiles-applet.png
 -rw-r--r-- root/root    usr/share/icons/hicolor/96x96/apps/mate-power-statistics.png
 drwxr-xr-x root/root    usr/share/icons/hicolor/scalable/
 drwxr-xr-x root/root    usr/share/icons/hicolor/scalable/apps/
 -rw-r--r-- root/root    usr/share/icons/hicolor/scalable/apps/mate-brightness-applet.svg
 -rw-r--r-- root/root    usr/share/icons/hicolor/scalable/apps/mate-inhibit-applet.svg
 -rw-r--r-- root/root    usr/share/icons/hicolor/scalable/apps/mate-power-manager.svg
+-rw-r--r-- root/root    usr/share/icons/hicolor/scalable/apps/mate-power-profiles-applet.svg
 -rw-r--r-- root/root    usr/share/icons/hicolor/scalable/apps/mate-power-statistics.svg
 drwxr-xr-x root/root    usr/share/locale/
 drwxr-xr-x root/root    usr/share/locale/af/
@@ -186,9 +194,6 @@ drwxr-xr-x root/root    usr/share/locale/es_DO/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/es_EC/
 drwxr-xr-x root/root    usr/share/locale/es_EC/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/es_EC/LC_MESSAGES/mate-power-manager.mo
-drwxr-xr-x root/root    usr/share/locale/es_ES/
-drwxr-xr-x root/root    usr/share/locale/es_ES/LC_MESSAGES/
--rw-r--r-- root/root    usr/share/locale/es_ES/LC_MESSAGES/mate-power-manager.mo
 drwxr-xr-x root/root    usr/share/locale/es_MX/
 drwxr-xr-x root/root    usr/share/locale/es_MX/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/es_MX/LC_MESSAGES/mate-power-manager.mo
@@ -258,6 +263,9 @@ drwxr-xr-x root/root    usr/share/locale/hi/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/hr/
 drwxr-xr-x root/root    usr/share/locale/hr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/hr/LC_MESSAGES/mate-power-manager.mo
+drwxr-xr-x root/root    usr/share/locale/hu/
+drwxr-xr-x root/root    usr/share/locale/hu/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/hu/LC_MESSAGES/mate-power-manager.mo
 drwxr-xr-x root/root    usr/share/locale/hy/
 drwxr-xr-x root/root    usr/share/locale/hy/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/hy/LC_MESSAGES/mate-power-manager.mo
@@ -342,6 +350,9 @@ drwxr-xr-x root/root    usr/share/locale/mr/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/ms/
 drwxr-xr-x root/root    usr/share/locale/ms/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ms/LC_MESSAGES/mate-power-manager.mo
+drwxr-xr-x root/root    usr/share/locale/nan/
+drwxr-xr-x root/root    usr/share/locale/nan/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/nan/LC_MESSAGES/mate-power-manager.mo
 drwxr-xr-x root/root    usr/share/locale/nb/
 drwxr-xr-x root/root    usr/share/locale/nb/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/nb/LC_MESSAGES/mate-power-manager.mo
@@ -432,6 +443,9 @@ drwxr-xr-x root/root    usr/share/locale/tk/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/tr/
 drwxr-xr-x root/root    usr/share/locale/tr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/mate-power-manager.mo
+drwxr-xr-x root/root    usr/share/locale/tzm/
+drwxr-xr-x root/root    usr/share/locale/tzm/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/tzm/LC_MESSAGES/mate-power-manager.mo
 drwxr-xr-x root/root    usr/share/locale/ug/
 drwxr-xr-x root/root    usr/share/locale/ug/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ug/LC_MESSAGES/mate-power-manager.mo
@@ -478,6 +492,7 @@ drwxr-xr-x root/root    usr/share/mate-panel/
 drwxr-xr-x root/root    usr/share/mate-panel/applets/
 -rw-r--r-- root/root    usr/share/mate-panel/applets/org.mate.BrightnessApplet.mate-panel-applet
 -rw-r--r-- root/root    usr/share/mate-panel/applets/org.mate.InhibitApplet.mate-panel-applet
+-rw-r--r-- root/root    usr/share/mate-panel/applets/org.mate.PowerProfilesApplet.mate-panel-applet
 drwxr-xr-x root/root    usr/share/mate-power-manager/
 -rw-r--r-- root/root    usr/share/mate-power-manager/acme.ui
 drwxr-xr-x root/root    usr/share/mate-power-manager/icons/
@@ -536,6 +551,9 @@ drwxr-xr-x root/root    usr/share/mate-power-manager/icons/hicolor/128x128/statu
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/128x128/status/gpm-phone-060.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/128x128/status/gpm-phone-080.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/128x128/status/gpm-phone-100.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/128x128/status/gpm-power-profile-balanced.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/128x128/status/gpm-power-profile-performance.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/128x128/status/gpm-power-profile-power-saver.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/128x128/status/gpm-ups-000-charging.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/128x128/status/gpm-ups-000.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/128x128/status/gpm-ups-020-charging.png
@@ -801,6 +819,9 @@ drwxr-xr-x root/root    usr/share/mate-power-manager/icons/hicolor/256x256/statu
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/256x256/status/gpm-phone-060.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/256x256/status/gpm-phone-080.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/256x256/status/gpm-phone-100.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/256x256/status/gpm-power-profile-balanced.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/256x256/status/gpm-power-profile-performance.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/256x256/status/gpm-power-profile-power-saver.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/256x256/status/gpm-ups-000-charging.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/256x256/status/gpm-ups-000.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/256x256/status/gpm-ups-020-charging.png
@@ -934,6 +955,9 @@ drwxr-xr-x root/root    usr/share/mate-power-manager/icons/hicolor/48x48/status/
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/48x48/status/gpm-phone-060.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/48x48/status/gpm-phone-080.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/48x48/status/gpm-phone-100.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/48x48/status/gpm-power-profile-balanced.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/48x48/status/gpm-power-profile-performance.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/48x48/status/gpm-power-profile-power-saver.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/48x48/status/gpm-ups-000-charging.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/48x48/status/gpm-ups-000.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/48x48/status/gpm-ups-020-charging.png
@@ -1001,6 +1025,9 @@ drwxr-xr-x root/root    usr/share/mate-power-manager/icons/hicolor/64x64/status/
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/64x64/status/gpm-phone-060.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/64x64/status/gpm-phone-080.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/64x64/status/gpm-phone-100.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/64x64/status/gpm-power-profile-balanced.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/64x64/status/gpm-power-profile-performance.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/64x64/status/gpm-power-profile-power-saver.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/64x64/status/gpm-ups-000-charging.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/64x64/status/gpm-ups-000.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/64x64/status/gpm-ups-020-charging.png
@@ -1068,6 +1095,9 @@ drwxr-xr-x root/root    usr/share/mate-power-manager/icons/hicolor/96x96/status/
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/96x96/status/gpm-phone-060.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/96x96/status/gpm-phone-080.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/96x96/status/gpm-phone-100.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/96x96/status/gpm-power-profile-balanced.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/96x96/status/gpm-power-profile-performance.png
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/96x96/status/gpm-power-profile-power-saver.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/96x96/status/gpm-ups-000-charging.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/96x96/status/gpm-ups-000.png
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/96x96/status/gpm-ups-020-charging.png
@@ -1135,6 +1165,9 @@ drwxr-xr-x root/root    usr/share/mate-power-manager/icons/hicolor/scalable/stat
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/scalable/status/gpm-phone-060.svg
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/scalable/status/gpm-phone-080.svg
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/scalable/status/gpm-phone-100.svg
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/scalable/status/gpm-power-profile-balanced.svg
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/scalable/status/gpm-power-profile-performance.svg
+-rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/scalable/status/gpm-power-profile-power-saver.svg
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/scalable/status/gpm-ups-000-charging.svg
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/scalable/status/gpm-ups-000.svg
 -rw-r--r-- root/root    usr/share/mate-power-manager/icons/hicolor/scalable/status/gpm-ups-020-charging.svg
@@ -1151,6 +1184,7 @@ drwxr-xr-x root/root    usr/share/mate-power-manager/icons/hicolor/scalable/stat
 drwxr-xr-x root/root    usr/share/mate-power-manager/ui/
 -rw-r--r-- root/root    usr/share/mate-power-manager/ui/brightness-applet-menu.xml
 -rw-r--r-- root/root    usr/share/mate-power-manager/ui/inhibit-applet-menu.xml
+-rw-r--r-- root/root    usr/share/mate-power-manager/ui/power-profiles-applet-menu.xml
 drwxr-xr-x root/root    usr/share/polkit-1/
 drwxr-xr-x root/root    usr/share/polkit-1/actions/
 -rw-r--r-- root/root    usr/share/polkit-1/actions/org.mate.power.policy
