@@ -1,5 +1,0 @@
-name = "obconf"
-provider = "repology"
-
-[source]
-package = "obconf"
