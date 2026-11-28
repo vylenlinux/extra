@@ -11,13 +11,10 @@ release=1
 source="${name}-${version}.tar.gz::https://gitlab.gnome.org/GNOME/vte/-/archive/${version}/vte-${version}.tar.gz"
 
 build() {
-    vylen-meson "vte-${version}" build \
-        -Db_lto=false \
-        -Db_pie=false \
-        -D_systemd=true \
-        -Dgtk3=true \
-        -Dgtk4="$(emerald is-installed gtk4 && printf "true" || printf "false")"
-
+    vylen-meson "vte-${version}" build -Db_lto=false
     meson compile -C build
     DESTDIR="${PKG}" meson install --no-rebuild -C build
+
+    # shellcheck disable=SC2115
+    rm -rf "${PKG}/etc"
 }

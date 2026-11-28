@@ -2,4 +2,5 @@ fast_float
 fmt
 gnutls
 gtk3
+gtk4
 simdutf
