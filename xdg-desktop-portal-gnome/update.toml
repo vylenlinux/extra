@@ -1,0 +1,5 @@
+name = "xdg-desktop-portal-gnome"
+provider = "gnome"
+
+[source]
+package = "%(name)"
