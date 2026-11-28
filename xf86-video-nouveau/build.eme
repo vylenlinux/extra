@@ -1,22 +1,25 @@
-description="X.Org Video Driver for NVidia Cards"
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="X.Org Video Driver for Nvidia Cards"
 homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xf86-video-nouveau
 version=1.0.18
 release=1
-source="https://www.x.org/pub/individual/driver/$name-$version.tar.xz"
+source="https://xorg.freedesktop.org/archive/individual/driver/${name}-${version}.tar.xz"
 
 build() {
-	cd $name-$version
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
 
-	export CFLAGS="$CFLAGS -fPIC"
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --localstatedir=/var \
+        --disable-static
 
-	./configure \
-		--prefix=/usr \
-		--sysconfdir=/etc \
-		--localstatedir=/var \
-		--disable-static
-	make
-	make DESTDIR=$PKG install
+    make
+    make DESTDIR="${PKG}" install
 }
