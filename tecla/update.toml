@@ -1,0 +1,5 @@
+name = "tecla"
+provider = "gnome"
+
+[source]
+package = "%(name)"
