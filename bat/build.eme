@@ -6,7 +6,7 @@ homepage="https://github.com/sharkdp/bat"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=bat
-version=0.26.1
+version=0.27.0
 release=1
 source="https://github.com/sharkdp/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
