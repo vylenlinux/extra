@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="X11 keyboard file manipulation library"
 homepage="https://gitlab.freedesktop.org/xorg/lib/libxkbfile"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,10 +8,10 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=libxkbfile
 version=1.2.0
 release=1
-source="http://ftp.x.org/pub/individual/lib/libxkbfile-$version.tar.xz"
+source="https://xorg.freedesktop.org/archive/individual/lib/${name}-${version}.tar.xz"
 
 build() {
-	vylen-meson $name-$version build
-	meson compile -C build
-	DESTDIR="$PKG" meson install --no-rebuild -C build
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
