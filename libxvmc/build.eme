@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="X11 Video Motion Compensation extension library"
 homepage="https://gitlab.freedesktop.org/xorg/lib/libxvmc"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,17 +8,18 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=libxvmc
 version=1.0.15
 release=1
-source="$name-$version.tar.xz::http://ftp.x.org/pub/individual/lib/libXvMC-$version.tar.xz"
+source="${name}-${version}.tar.xz::https://xorg.freedesktop.org/archive/individual/lib/libXvMC-${version}.tar.xz"
 
 build() {
-	cd libXvMC-$version
+    # shellcheck disable=SC2164
+    cd "libXvMC-${version}"
 
-	./configure \
-		--prefix=/usr \
-                --sysconfdir=/etc \
-                --localstatedir=/var \
-                --disable-static
-	make
-	make DESTDIR=$PKG install
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --localstatedir=/var \
+        --disable-static
 
+    make
+    make DESTDIR="${PKG}" install
 }
