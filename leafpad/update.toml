@@ -1,6 +1,0 @@
-name = "leafpad"
-provider = "ftp"
-
-[ftp]
-url = "https://ftp.cc.uoc.gr/mirrors/nongnu.org/%(name)/"
-filename = "%(name)-%(version).tar.gz"
