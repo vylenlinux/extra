@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Lightweight and desktop-independent task manager"
 homepage="https://lxde.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,14 +8,17 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=lxtask
 version=0.1.12
 release=1
-source="$name-$version.tar.gz::https://github.com/lxde/lxtask/archive/refs/tags/$version.tar.gz"
+source="https://github.com/lxde/${name}/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
-	cd $name-$version
-	export CFLAGS="$CFLAGS -fcommon"
-	autoreconf -fvi
-	./configure --prefix=/usr
-	make
-	make DESTDIR=$PKG install
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
+    autoreconf -fi
 
+    ./configure \
+        --prefix=/usr \
+        --enable-gtk3
+
+    make
+    make DESTDIR="${PKG}" install
 }
