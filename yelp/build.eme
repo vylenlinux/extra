@@ -1,0 +1,21 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Get help with GNOME"
+homepage="https://apps.gnome.org/Yelp"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=yelp
+version=49.2
+release=1
+
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz
+    ${name}-fix-docbook-open.patch::https://gitlab.gnome.org/GNOME/${name}/-/merge_requests/87.patch"
+
+build() {
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/${name}-fix-docbook-open.patch"
+
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}

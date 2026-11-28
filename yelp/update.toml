@@ -1,0 +1,5 @@
+name = "yelp"
+provider = "gnome"
+
+[source]
+package = "%(name)"
