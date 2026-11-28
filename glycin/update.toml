@@ -1,0 +1,5 @@
+name = "glycin"
+provider = "gnome"
+
+[source]
+package = "%(name)"
