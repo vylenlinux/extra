@@ -7,9 +7,9 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=td
 version=1.8.71
-release=3
+release=4
 
-commit=e7ac61dd69409c31b3c8c7367b33b07eecce701f
+commit=fb93d53452290a7d3baa471e0e527e2a81e3411d
 source="https://github.com/tdlib/${name}/archive/${commit}/${name}-${commit}.tar.gz"
 
 build() {
