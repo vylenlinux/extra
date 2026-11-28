@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Synaptics driver for notebook touchpads"
 homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,19 +8,22 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=xf86-input-synaptics
 version=1.10.0
 release=1
-source="http://ftp.x.org/pub/individual/driver/xf86-input-synaptics-$version.tar.xz
-	50-synaptics.conf"
+
+source="https://xorg.freedesktop.org/archive/individual/driver/${name}-${version}.tar.xz
+    50-synaptics.conf"
 
 build() {
-	cd $name-$version
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
 
-  	./configure \
-		--prefix=/usr \
-		--sysconfdir=/etc \
-		--localstatedir=/var \
-		--disable-static
-	make
-	make DESTDIR=$PKG install
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --localstatedir=/var \
+        --disable-static
 
-	install -Dm 644 $SRC/50-synaptics.conf $PKG/etc/X11/xorg.conf.d/50-synaptics.conf
+    make
+    make DESTDIR="${PKG}" install
+
+    install -Dm644 "${SRC}/50-synaptics.conf" -t "${PKG}/etc/X11/xorg.conf.d/"
 }
