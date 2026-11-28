@@ -165,11 +165,9 @@ drwxr-xr-x root/root    usr/lib/lv2/eg-sampler.lv2/
 -rw-r--r-- root/root    usr/lib/lv2/eg-sampler.lv2/manifest.ttl
 -rwxr-xr-x root/root    usr/lib/lv2/eg-sampler.lv2/sampler.so
 -rw-r--r-- root/root    usr/lib/lv2/eg-sampler.lv2/sampler.ttl
--rwxr-xr-x root/root    usr/lib/lv2/eg-sampler.lv2/sampler_ui.so
 drwxr-xr-x root/root    usr/lib/lv2/eg-scope.lv2/
 -rwxr-xr-x root/root    usr/lib/lv2/eg-scope.lv2/examploscope.so
 -rw-r--r-- root/root    usr/lib/lv2/eg-scope.lv2/examploscope.ttl
--rwxr-xr-x root/root    usr/lib/lv2/eg-scope.lv2/examploscope_ui.so
 -rw-r--r-- root/root    usr/lib/lv2/eg-scope.lv2/manifest.ttl
 drwxr-xr-x root/root    usr/lib/lv2/event.lv2/
 -rw-r--r-- root/root    usr/lib/lv2/event.lv2/event.meta.ttl
