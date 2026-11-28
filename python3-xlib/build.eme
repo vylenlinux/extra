@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A fully functional X client library for Python programs"
-homepage="hhttps://salsa.debian.org/python-team/packages/python-xlib"
+homepage="https://salsa.debian.org/python-team/packages/python-xlib"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-xlib
