@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="C library implementing OAuth Core RFC 5849"
 homepage="https://github.com/x42/liboauth"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,20 +8,24 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=liboauth
 version=1.0.3
 release=1
-source="$name-$version.tar.gz::https://github.com/x42/liboauth/archive/refs/tags/v$version.tar.gz
-	openssl.patch"
+
+source="https://github.com/x42/${name}/archive/v${version}/${name}-${version}.tar.gz
+    openssl.patch"
 
 build() {
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
 
-	cd $name-$version
-	
-	cd src && patch -Np1 < ../../openssl.patch
-	cd ..
+    patch -Np0 -i "${SRC}/openssl.patch"
+    autoreconf -fi
 
-	autoreconf -fvi
-	./configure --prefix=/usr --disable-static --enable-nss
-	sed -i -e 's/ -shared / -Wl,-O1,--as-needed\0/g' libtool
+    ./configure \
+        --prefix=/usr \
+        \
+        --enable-nss \
+        \
+        --disable-static
 
-	make
-	make DESTDIR="$PKG" install
+    make
+    make DESTDIR="${PKG}" install
 }
