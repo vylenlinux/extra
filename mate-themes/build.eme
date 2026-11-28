@@ -8,15 +8,17 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=mate-themes
 version=3.22.26
 release=1
-source="https://github.com/mate-desktop/${name}/releases/download/v${version}/${name}-${version}.tar.xz"
+
+source="https://github.com/mate-desktop/${name}/releases/download/v${version}/${name}-${version}.tar.xz
+    https://github.com/mate-desktop/${name}/commit/b347b074ca0c48f2d33b0b9acffd96c5e368f5a5.patch"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
+    patch -Np1 -i "${SRC}/b347b074ca0c48f2d33b0b9acffd96c5e368f5a5.patch"
 
-    ./configure \
-        --prefix=/usr \
-        --disable-nls
+    autoreconf -fi
+    ./configure --prefix=/usr
 
     make
     make DESTDIR="${PKG}" install
