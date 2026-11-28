@@ -11,7 +11,7 @@ release=1
 source="${name}-${version}.tar.bz2::https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
-    vylen-meson "${name}-${version}" build -D enable-gtk-doc=false
+    vylen-meson "${name}-${version}" build -Denable-gtk-doc="$(emerald is-installed gtk-doc && printf 'true' || 'false')"
     meson compile -C build
     DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
