@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="X11 miscellaneous 'fixes' extension library"
 homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,17 +8,18 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=libxfixes
 version=6.0.2
 release=1
-source="$name-$version.tar.xz::https://www.x.org/releases/individual/lib/libXfixes-${version}.tar.xz"
+source="${name}-${version}.tar.xz::https://xorg.freedesktop.org/archive/individual/lib/libXfixes-${version}.tar.xz"
 
 build() {
-	cd libXfixes-$version
+    # shellcheck disable=SC2164
+    cd "libXfixes-${version}"
 
-	./configure \
-		--prefix=/usr \
-                --sysconfdir=/etc \
-                --localstatedir=/var \
-                --disable-static
-	make
-	make DESTDIR=$PKG install
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --localstatedir=/var \
+        --disable-static
+
+    make
+    make DESTDIR="${PKG}" install
 }
-
