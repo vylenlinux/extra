@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Script to start the xserver"
 homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,18 +8,22 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=xinit
 version=1.4.4
 release=1
-source="http://ftp.x.org/pub/individual/app/xinit-$version.tar.xz serverauth-temp.patch"
+
+source="https://xorg.freedesktop.org/archive/individual/app/${name}-${version}.tar.xz
+    serverauth-temp.patch"
 
 build() {
-	cd xinit-$version
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
+    patch -Np1 -i "${SRC}/serverauth-temp.patch"
 
-	patch -Np1 -i $SRC/serverauth-temp.patch
-	./configure \
-		--prefix=/usr \
-		--sysconfdir=/etc \
-		--localstatedir=/var \
-		--disable-static \
-		--with-xinitdir=/etc/X11/app-defaults
-	make
-	make DESTDIR=$PKG install
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --localstatedir=/var \
+        --with-xinitdir=/etc/X11/app-defaults \
+        --disable-static
+
+    make
+    make DESTDIR="${PKG}" install
 }
