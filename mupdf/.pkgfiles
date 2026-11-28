@@ -91,8 +91,9 @@ drwxr-xr-x root/root    usr/include/mupdf/pdf/
 -rw-r--r-- root/root    usr/include/mupdf/pdf/zugferd.h
 -rw-r--r-- root/root    usr/include/mupdf/ucdn.h
 drwxr-xr-x root/root    usr/lib/
--rw-r--r-- root/root    usr/lib/libmupdf-third.a
--rw-r--r-- root/root    usr/lib/libmupdf.a
+lrwxrwxrwx root/root    usr/lib/libmupdf.so -> libmupdf.so.28.7
+lrwxrwxrwx root/root    usr/lib/libmupdf.so.28 -> libmupdf.so.28.7
+-rw-r--r-- root/root    usr/lib/libmupdf.so.28.7
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/man/
 drwxr-xr-x root/root    usr/share/man/man1/

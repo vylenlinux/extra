@@ -6,7 +6,7 @@ homepage="https://mupdf.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mupdf
-version=1.28.6
+version=1.28.7
 release=1
 source="${name}-${version}.tar.gz::https://mupdf.com/downloads/archive/${name}-${version}-source.tar.gz"
 
@@ -19,11 +19,13 @@ build() {
         prefix="${PKG}/usr" \
         mandir="${PKG}/usr/share/man" \
         \
-        XCFLAGS="-fpic -fcommon" \
+        shared=yes \
+        \
+        XCFLAGS="-fcommon" \
         USE_SYSTEM_JBIG2DEC=no \
         USE_SYSTEM_OPENJPEG=no \
         USE_SYSTEM_GLUT=no \
         USE_SYSTEM_GUMBO=no
 
-    ln -s mupdf-gl "${PKG}/usr/bin/${name}"
+    ln -s "${name}-gl" "${PKG}/usr/bin/${name}"
 }
