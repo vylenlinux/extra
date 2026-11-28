@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Vulkan/GL/GLES/EGL/GLX/WGL Loader-Generator"
 homepage="https://glad.dav1d.de"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,12 +8,15 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=glad
 version=2.0.8
 release=1
-source="https://github.com/Dav1dde/glad/archive/v$version/$name-$version.tar.gz"
+source="https://github.com/Dav1dde/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
-	cd $name-$version
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
 
-	python3 -m build --wheel --no-isolation
-	python3 -m installer --destdir=$PKG dist/*.whl
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
+
+    python3 -m installer -d "${PKG}" .dist/*.whl
 }
-
