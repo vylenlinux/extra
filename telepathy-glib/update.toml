@@ -1,0 +1,12 @@
+name = "telepathy-glib"
+provider = "freedesktop"
+
+[source]
+project = "telepathy/%(name)"
+
+[version.normalize]
+strip_prefix = "%(name)-"
+
+[version.filter]
+include = ['^%(name)-.*$']
+exclude = ['^%(name)-.*\.99\..*$']

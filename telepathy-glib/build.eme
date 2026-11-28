@@ -1,0 +1,29 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="GLib bindings for the Telepathy D-Bus protocol"
+homepage="https://telepathy.freedesktop.org/"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=telepathy-glib
+version=0.24.2
+release=1
+
+source="${name}-${version}.tar.gz::https://gitlab.freedesktop.org/telepathy/${name}/-/archive/${name}-${version}/${name}-${name}-${version}.tar.gz
+    https://gitlab.freedesktop.org/telepathy/${name}/-/commit/72412c944b771f3214ddc40fa9dea82cea3a5651.patch"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "${name}-${name}-${version}"
+
+    patch -Np1 -i "${SRC}/72412c944b771f3214ddc40fa9dea82cea3a5651.patch"
+    autoreconf -fi
+
+    ./configure \
+        --prefix=/usr \
+        --enable-gtk-doc \
+        --enable-vala-bindings
+
+    make
+    make DESTDIR="${PKG}" install
+}
