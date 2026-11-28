@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="X11 Session Management library"
 homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,17 +8,18 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=libsm
 version=1.2.6
 release=1
-source="$name-$version.tar.bz2::http://ftp.x.org/pub/individual/lib/libSM-$version.tar.xz"
+source="${name}-${version}.tar.bz2::https://xorg.freedesktop.org/archive/individual/lib/libSM-${version}.tar.xz"
 
 build() {
-	cd libSM-$version
+    # shellcheck disable=SC2164
+    cd "libSM-${version}"
 
-	./configure \
-		--prefix=/usr \
-                --sysconfdir=/etc \
-                --localstatedir=/var \
-                --disable-static
-	make
-	make DESTDIR=$PKG install
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --localstatedir=/var \
+        --disable-static
 
+    make
+    make DESTDIR="${PKG}" install
 }
