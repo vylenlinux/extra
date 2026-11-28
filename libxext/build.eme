@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="X11 miscellaneous extensions library"
 homepage="https://gitlab.freedesktop.org/xorg/lib/libxext"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,17 +8,18 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=libxext
 version=1.3.7
 release=1
-source="$name-$version.tar.xz::http://ftp.x.org/pub/individual/lib/libXext-$version.tar.xz"
+source="${name}-${version}.tar.xz::https://xorg.freedesktop.org/archive/individual/lib/libXext-${version}.tar.xz"
 
 build() {
-	cd libXext-$version
+    # shellcheck disable=SC2164
+    cd "libxext-${version}"
 
-	./configure \
-		--prefix=/usr \
-                --sysconfdir=/etc \
-                --localstatedir=/var \
-                --disable-static
-	make
-	make DESTDIR=$PKG install
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --localstatedir=/var \
+        --disable-static
 
+    make
+    make DESTDIR="${PKG}" install
 }
