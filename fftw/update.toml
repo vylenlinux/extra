@@ -1,5 +1,9 @@
 name = "fftw"
-provider = "repology"
+provider = "github"
 
 [source]
-package = "fftw"
+owner = "%(name)"
+repo = "%(name)3"
+
+[version.normalize]
+strip_prefix = "%(name)-"
