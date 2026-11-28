@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="X11 authorisation library"
 homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,16 +8,18 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=libxau
 version=1.0.12
 release=1
-source="$name-$version.tar.xz::http://ftp.x.org/pub/individual/lib/libXau-$version.tar.xz"
+source="${name}-${version}.tar.xz::https://xorg.freedesktop.org/archive/individual/lib/libXau-${version}.tar.xz"
 
 build() {
-	cd libXau-$version
+    # shellcheck disable=SC2164
+    cd "libXau-${version}"
 
- 	./configure \
-		--prefix=/usr \
-		--sysconfdir=/etc \
-		--localstatedir=/var \
-		--disable-static
-	make
-	make DESTDIR=$PKG install
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --localstatedir=/var \
+        --disable-static
+
+    make
+    make DESTDIR="${PKG}" install
 }
