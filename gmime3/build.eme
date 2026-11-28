@@ -14,17 +14,17 @@ build() {
     # shellcheck disable=SC2164
     cd "gmime-${version}"
 
-    sed -i '/AM_INIT_AUTOMAKE/s/]/ foreign]/' configure.ac
+    sed '/AM_INIT_AUTOMAKE/s/]/ foreign]/' -i configure.ac
     autoreconf -fi
 
     ./configure \
         --prefix=/usr \
         --program-prefix=gmime3 \
+        \
         --enable-smime \
         --enable-gtk-doc \
+        \
         --disable-static
-
-    sed -i -e 's/ -shared / -Wl,-O1,--as-needed\0/g' libtool
 
     make
     make DESTDIR="${PKG}" install
