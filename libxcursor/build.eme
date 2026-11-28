@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="X cursor management library"
 homepage="https://gitlab.freedesktop.org/xorg/lib/libxcursor"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,16 +8,18 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=libxcursor
 version=1.2.3
 release=1
-source="$name-$version.tar.xz::http://ftp.x.org/pub/individual/lib/libXcursor-$version.tar.xz"
+source="${name}-${version}.tar.xz::https://xorg.freedesktop.org/archive/individual/lib/libXcursor-${version}.tar.xz"
 
 build() {
-	cd libXcursor-$version
+    # shellcheck disable=SC2164
+    cd "libXcursor-${version}"
 
-	./configure \
-		--prefix=/usr \
-                --sysconfdir=/etc \
-                --localstatedir=/var \
-                --disable-static
-	make
-	make DESTDIR=$PKG install
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --localstatedir=/var \
+        --disable-static
+
+    make
+    make DESTDIR="${PKG}" install
 }
