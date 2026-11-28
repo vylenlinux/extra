@@ -6,9 +6,9 @@ homepage="https://github.com/fastfetch-cli/fastfetch"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=fastfetch
-version=2.71.0
+version=2.72.0
 release=1
-source="${name}-${version}.tar.gz::https://github.com/${name}-cli/${name}/archive/${version}.tar.gz"
+source="https://github.com/${name}-cli/${name}/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
     cmake -S "${name}-${version}" -B build \
@@ -17,11 +17,13 @@ build() {
         -DCMAKE_INSTALL_LIBEXECDIR=lib \
         -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
-        -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
         -DBUILD_TESTS=OFF \
-        -DENABLE_SQLITE3=OFF \
+        \
+        -DENABLE_SQLITE3=ON \
         -DENABLE_RPM=OFF \
         -DENABLE_IMAGEMAGICK6=OFF \
+        \
         -Wno-author
 
     cmake --build build
