@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Display information utility for X"
 homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,17 +8,18 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=xdpyinfo
 version=1.4.0
 release=1
-source="http://ftp.x.org/pub/individual/app/xdpyinfo-$version.tar.gz"
+source="https://xorg.freedesktop.org/archive/individual/app/${name}-${version}.tar.gz"
 
 build() {
-	cd $name-$version
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
 
-  	./configure \
-		--prefix=/usr \
-		--sysconfdir=/etc \
-		--localstatedir=/var \
-		--disable-static
-	make
-	make DESTDIR=$PKG install
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --localstatedir=/var \
+        --disable-static
+
+    make
+    make DESTDIR="${PKG}" install
 }
-
