@@ -1,19 +1,25 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Xlib-based library for the X Present Extension"
 homepage="https://gitlab.freedesktop.org/xorg/lib/libxpresent"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
-_name=libXpresent
 
 name=libxpresent
 version=1.0.2
 release=1
-source="$name-$version.tar.xz::https://www.x.org/archive/individual/lib/$_name-$version.tar.xz"
+source="${name}-${version}.tar.xz::https://xorg.freedesktop.org/archive/individual/lib/libXpresent-${version}.tar.xz"
 
 build() {
-	cd $_name-$version
-	./configure \
-		--prefix=/usr \
-		--libexecdir /usr/lib \
-		--disable-static
-	make
-	make DESTDIR=$PKG install
+    # shellcheck disable=SC2164
+    cd "libXpresent-${version}"
+
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --localstatedir=/var \
+        --disable-static
+
+    make
+    make DESTDIR="${PKG}" install
 }
