@@ -1,0 +1,24 @@
+drwxr-xr-x root/root    usr/
+drwxr-xr-x root/root    usr/bin/
+-rwxr-xr-x root/root    usr/bin/ytnef
+-rwxr-xr-x root/root    usr/bin/ytnefprint
+-rwxr-xr-x root/root    usr/bin/ytnefprocess
+drwxr-xr-x root/root    usr/include/
+-rw-r--r-- root/root    usr/include/mapi.h
+-rw-r--r-- root/root    usr/include/mapidefs.h
+-rw-r--r-- root/root    usr/include/mapitags.h
+-rw-r--r-- root/root    usr/include/tnef-errors.h
+-rw-r--r-- root/root    usr/include/tnef-types.h
+-rw-r--r-- root/root    usr/include/ytnef.h
+drwxr-xr-x root/root    usr/lib/
+lrwxrwxrwx root/root    usr/lib/libytnef.so -> libytnef.so.0.0.0
+lrwxrwxrwx root/root    usr/lib/libytnef.so.0 -> libytnef.so.0.0.0
+-rwxr-xr-x root/root    usr/lib/libytnef.so.0.0.0
+drwxr-xr-x root/root    usr/lib/pkgconfig/
+-rw-r--r-- root/root    usr/lib/pkgconfig/libytnef.pc
+drwxr-xr-x root/root    usr/share/
+drwxr-xr-x root/root    usr/share/man/
+drwxr-xr-x root/root    usr/share/man/man1/
+-rw-r--r-- root/root    usr/share/man/man1/ytnef.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/ytnefprint.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/ytnefprocess.1.gz

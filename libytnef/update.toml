@@ -1,0 +1,6 @@
+name = "libytnef"
+provider = "github"
+
+[source]
+owner = "Yeraze"
+repo = "ytnef"
