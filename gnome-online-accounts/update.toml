@@ -1,0 +1,5 @@
+name = "gnome-online-accounts"
+provider = "gnome"
+
+[source]
+package = "%(name)"
