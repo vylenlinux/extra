@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Location and timezone database and weather-lookup library"
+homepage="https://gitlab.gnome.org/GNOME/libgweather"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=libgweather
+version=4.6.0
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build -Dtests=false
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}

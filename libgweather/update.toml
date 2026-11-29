@@ -1,0 +1,8 @@
+name = "libgweather"
+provider = "gnome"
+
+[source]
+package = "%(name)"
+
+[version.filter]
+exclude = ['40\..*']
