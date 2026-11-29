@@ -1,0 +1,38 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Window manager of GNOME Flashback"
+homepage="https://wiki.gnome.org/Projects/Metacity"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=metacity
+version=3.58.1
+release=1
+
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/878f8d9cdf17d94936d292da8d0d8e6990c84cec.patch
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/e52a245546bc10c32ad3d4ff79be702636e96e9e.patch
+    default_icon.png"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
+
+    patch -Np1 -i "${SRC}/878f8d9cdf17d94936d292da8d0d8e6990c84cec.patch"
+    patch -Np1 -i "${SRC}/e52a245546bc10c32ad3d4ff79be702636e96e9e.patch"
+
+    install -Dm644 "${SRC}/default_icon.png" -t data/ui/
+    autoreconf -fi
+
+    ./configure \
+        --prefix=/usr \
+        --libexecdir=/usr/lib \
+        \
+        --enable-compile-warnings \
+        \
+        --disable-debug \
+        --disable-vulkan
+
+    make
+    make DESTDIR="${PKG}" install
+}

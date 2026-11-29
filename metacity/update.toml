@@ -1,0 +1,5 @@
+name = "metacity"
+provider = "gnome"
+
+[source]
+package = "%(name)"
