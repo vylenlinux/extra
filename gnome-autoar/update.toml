@@ -1,0 +1,5 @@
+name = "gnome-autoar"
+provider = "gnome"
+
+[source]
+package = "%(name)"

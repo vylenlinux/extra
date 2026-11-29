@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Automatic archives creating and extracting library"
+homepage="https://gitlab.gnome.org/GNOME/gnome-autoar"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gnome-autoar
+version=0.5.2
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build -Dvapi=true
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
