@@ -1,0 +1,5 @@
+name = "localsearch"
+provider = "gnome"
+
+[source]
+package = "%(name)"

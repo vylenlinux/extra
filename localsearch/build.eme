@@ -1,0 +1,21 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Filesystem indexer and metadata extractor"
+homepage="https://gitlab.gnome.org/GNOME/localsearch"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=localsearch
+version=3.12.0
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build \
+        -Dlandlock=enabled \
+        -Dfunctional_tests=false \
+        -Dsandbox_tests=false
+
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
