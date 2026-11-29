@@ -1,0 +1,5 @@
+name = "libpanel"
+provider = "gnome"
+
+[source]
+package = "%(name)"

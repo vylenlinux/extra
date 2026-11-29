@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Dock/panel library for GTK 4"
+homepage="https://gitlab.gnome.org/GNOME/libpanel"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=libpanel
+version=1.10.4
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
