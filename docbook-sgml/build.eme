@@ -1,0 +1,26 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Document type definitions for verification of SGML data files against the DocBook rule set."
+homepage="https://www.docbook.org/sgml/"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=docbook-sgml
+version=4.5
+release=1
+
+source="${name}-${version}.zip::https://archive.docbook.org/sgml/${version}/docbook-${version}.zip
+    docbook.cat.in"
+
+build() {
+    sed \
+        -e '/ISO 8879/d' \
+        -e '/gml/d' \
+    -i docbook.cat
+
+    cat docbook.cat.in >> docbook.cat
+
+    install -Dm644 docbook.cat -t "${PKG}/usr/share/sgml/${name}-${version}/catalog/"
+    # shellcheck disable=SC2035
+    install -Dm644 *.dtd *.mod *.dcl -t "${PKG}/usr/share/sgml/${name}-${version}/"
+}
