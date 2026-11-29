@@ -1,0 +1,6 @@
+name = "libsysprof-capture"
+provider = "gnome"
+dedup_key = "sysprof"
+
+[source]
+package = "sysprof"

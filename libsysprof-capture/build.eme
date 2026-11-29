@@ -1,0 +1,28 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Kernel based performance profiler - capture library"
+homepage="https://apps.gnome.org/Sysprof/"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=libsysprof-capture
+version=51.0
+release=1
+source="https://gitlab.gnome.org/GNOME/sysprof/-/archive/${version}/sysprof-${version}.tar.gz"
+
+build() {
+    vylen-meson "sysprof-${version}" build \
+        -Dgtk=false \
+        -Dlibsysprof=false \
+        -Dsysprofd=none \
+        -Dtools=false \
+        -Dtests=false \
+        -Dexamples=false \
+        -Dhelp=false \
+        -Ddocs=false \
+        -Dintrospection=disabled \
+        -Dinstall-static=true
+
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
