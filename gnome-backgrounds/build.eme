@@ -1,0 +1,16 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Background images and data for GNOME"
+homepage="https://gitlab.gnome.org/GNOME/gnome-backgrounds"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gnome-backgrounds
+version=51.0.1
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}

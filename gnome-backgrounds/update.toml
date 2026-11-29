@@ -1,0 +1,8 @@
+name = "gnome-backgrounds"
+provider = "gnome"
+
+[source]
+package = "%(name)"
+
+[version.filter]
+exclude = ['^52.0.1$']
