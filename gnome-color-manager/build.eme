@@ -1,0 +1,19 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="GNOME Color Profile Tools"
+homepage="https://gitlab.gnome.org/GNOME/gnome-color-manager"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gnome-color-manager
+version=3.36.2
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    sed "/subdir('man')/d" -i "${name}-${version}/meson.build"
+
+    vylen-meson "${name}-${version}" build -Dtests=false
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}

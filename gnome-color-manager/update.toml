@@ -1,0 +1,5 @@
+name = "gnome-color-manager"
+provider = "gnome"
+
+[source]
+package = "%(name)"
