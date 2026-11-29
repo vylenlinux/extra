@@ -1,0 +1,36 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Unified contacts, tasks and calendar backend"
+homepage="https://gitlab.gnome.org/GNOME/evolution/-/wikis/home"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=evolution-data-server
+version=3.62.2
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    cmake -S "${name}-${version}" -B build -G Ninja \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_BUILD_TYPE=Release \
+        \
+        -DSYSCONF_INSTALL_DIR=/etc \
+        -DLIBEXEC_INSTALL_DIR=/usr/lib \
+        \
+        -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
+        -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
+        -DENABLE_INTROSPECTION=ON \
+        -DENABLE_VALA_BINDINGS=ON \
+        -DENABLE_GTK_DOC="$(emerald is-installed gtk-doc && printf 'ON' || printf 'OFF')" \
+        -DENABLE_GI_DOCGEN="$(emerald is-installed gi-docgen && printf 'ON' || printf 'OFF')" \
+        \
+        -DWITH_LIBDB=OFF \
+        -DWITH_PHONENUMBER=ON \
+        \
+        -Wno-author
+
+    cmake --build build
+    DESTDIR="${PKG}" cmake --install build
+}

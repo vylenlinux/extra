@@ -1,0 +1,5 @@
+name = "evolution-data-server"
+provider = "gnome"
+
+[source]
+package = "%(name)"
