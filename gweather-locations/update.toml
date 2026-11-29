@@ -1,0 +1,5 @@
+name = "gweather-locations"
+provider = "gnome"
+
+[source]
+package = "%(name)"
