@@ -1,0 +1,5 @@
+name = "libdex"
+provider = "gnome"
+
+[source]
+package = "%(name)"
