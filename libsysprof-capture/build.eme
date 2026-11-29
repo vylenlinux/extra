@@ -11,6 +11,8 @@ release=1
 source="https://gitlab.gnome.org/GNOME/sysprof/-/archive/${version}/sysprof-${version}.tar.gz"
 
 build() {
+    export CFLAGS="${CFLAGS} -ffat-lto-objects"
+
     vylen-meson "sysprof-${version}" build \
         -Dgtk=false \
         -Dlibsysprof=false \
