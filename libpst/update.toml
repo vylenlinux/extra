@@ -1,0 +1,9 @@
+name = "libpst"
+provider = "github"
+
+[source]
+owner = "pst-format"
+repo = "%(name)"
+
+[version.normalize]
+strip_prefix = "%(name)-"

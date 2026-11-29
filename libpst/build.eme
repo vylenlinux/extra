@@ -1,0 +1,47 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Outlook .pst file converter"
+homepage="https://www.five-ten-sg.com/libpst/"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=libpst
+version=0.6.76
+release=1
+
+source="https://github.com/pst-format/${name}/archive/${name}-${version}.tar.gz
+    https://github.com/pst-format/${name}/commit/df169eaeaa3a0aad7244c081497a01ceee15da72.patch
+    https://github.com/pst-format/${name}/commit/81252ea84b5a6a1e0d3cbcfaf4505729a1057018.patch
+    https://github.com/pst-format/${name}/commit/db5933678ac44f9153d0c3dd20a6cb91a6887096.patch
+    https://github.com/pst-format/${name}/commit/52adecb804f4d8fa1697692e177e972eb891fcb2.patch
+    https://github.com/pst-format/${name}/commit/b34d3d8eb679e3598dd9970bb35e6ab60fdd9805.patch
+    https://github.com/pst-format/${name}/commit/cc600ee98c4ed23b8ab0bc2cf6b6c6e9cb587e89.patch"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "${name}-${name}-${version}"
+
+    patch -Np1 -i "${SRC}/df169eaeaa3a0aad7244c081497a01ceee15da72.patch"
+    patch -Np1 -i "${SRC}/81252ea84b5a6a1e0d3cbcfaf4505729a1057018.patch"
+    patch -Np1 -i "${SRC}/db5933678ac44f9153d0c3dd20a6cb91a6887096.patch"
+    patch -Np1 -i "${SRC}/52adecb804f4d8fa1697692e177e972eb891fcb2.patch"
+    patch -Np1 -i "${SRC}/b34d3d8eb679e3598dd9970bb35e6ab60fdd9805.patch"
+    patch -Np1 -i "${SRC}/cc600ee98c4ed23b8ab0bc2cf6b6c6e9cb587e89.patch"
+
+    autoreconf -fi
+
+    ./configure \
+        --prefix=/usr \
+        --sysconfdir=/etc \
+        --mandir=/usr/share/man \
+        \
+        --enable-libpst-shared \
+        \
+        --disable-dii \
+        --disable-python \
+        --disable-static
+
+    make
+    make -C xml all
+    make DESTDIR="${PKG}" install
+}

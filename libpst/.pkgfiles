@@ -1,0 +1,29 @@
+drwxr-xr-x root/root    usr/
+drwxr-xr-x root/root    usr/bin/
+-rwxr-xr-x root/root    usr/bin/lspst
+-rwxr-xr-x root/root    usr/bin/nick2ldif
+-rwxr-xr-x root/root    usr/bin/pst2ldif
+-rwxr-xr-x root/root    usr/bin/readpst
+drwxr-xr-x root/root    usr/include/
+drwxr-xr-x root/root    usr/include/libpst-4/
+drwxr-xr-x root/root    usr/include/libpst-4/libpst/
+-rw-r--r-- root/root    usr/include/libpst-4/libpst/common.h
+-rw-r--r-- root/root    usr/include/libpst-4/libpst/libpst.h
+-rw-r--r-- root/root    usr/include/libpst-4/libpst/libstrfunc.h
+-rw-r--r-- root/root    usr/include/libpst-4/libpst/lzfu.h
+-rw-r--r-- root/root    usr/include/libpst-4/libpst/timeconv.h
+-rw-r--r-- root/root    usr/include/libpst-4/libpst/vbuf.h
+drwxr-xr-x root/root    usr/lib/
+lrwxrwxrwx root/root    usr/lib/libpst.so -> libpst.so.4.1.18
+lrwxrwxrwx root/root    usr/lib/libpst.so.4 -> libpst.so.4.1.18
+-rwxr-xr-x root/root    usr/lib/libpst.so.4.1.18
+drwxr-xr-x root/root    usr/lib/pkgconfig/
+-rw-r--r-- root/root    usr/lib/pkgconfig/libpst.pc
+drwxr-xr-x root/root    usr/share/
+drwxr-xr-x root/root    usr/share/man/
+drwxr-xr-x root/root    usr/share/man/man1/
+-rw-r--r-- root/root    usr/share/man/man1/lspst.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/pst2ldif.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/readpst.1.gz
+drwxr-xr-x root/root    usr/share/man/man5/
+-rw-r--r-- root/root    usr/share/man/man5/outlook.pst.5.gz
