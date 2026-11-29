@@ -1,0 +1,5 @@
+name = "gnome-session"
+provider = "gnome"
+
+[source]
+package = "%(name)"
