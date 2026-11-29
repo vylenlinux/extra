@@ -1,0 +1,29 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Manage your email, contacts and schedule"
+homepage="https://gitlab.gnome.org/GNOME/evolution/-/wikis/home"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=evolution
+version=3.62.2
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    cmake -S "${name}-${version}" -B build -G Ninja \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
+        \
+        -DLIBEXEC_INSTALL_DIR=/usr/lib \
+        -DSYSCONF_INSTALL_DIR=/etc \
+        \
+        -DENABLE_GTK_DOC="$(emerald is-installed gtk-doc && printf 'ON' || printf 'OFF')" \
+        -DENABLE_SMIME=ON \
+        \
+        -Wno-author
+
+    cmake --build build
+    DESTDIR="${PKG}" cmake --install build
+}

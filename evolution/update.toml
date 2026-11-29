@@ -1,0 +1,5 @@
+name = "evolution"
+provider = "gnome"
+
+[source]
+package = "%(name)"
