@@ -1,0 +1,5 @@
+name = "libgxps"
+provider = "gnome"
+
+[source]
+package = "%(name)"

@@ -1,0 +1,20 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="XPS Documents library"
+homepage="https://wiki.gnome.org/Projects/libgxps"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=libgxps
+version=0.3.2
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build \
+        -Denable-test=false \
+        -Denable-man=true
+
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
