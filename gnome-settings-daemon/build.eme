@@ -1,0 +1,18 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="GNOME Settings Daemon"
+homepage="https://gitlab.gnome.org/GNOME/gnome-settings-daemon"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gnome-settings-daemon
+version=51.1
+release=1
+backup="etc/xdg/Xwayland-session.d/00-xrdb"
+source="https://downloads.sourceforge.net/project/vylen/sources/${name}/${name}-${version}.tar.xz"
+
+build() {
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}

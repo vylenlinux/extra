@@ -1,0 +1,5 @@
+name = "gnome-settings-daemon"
+provider = "gnome"
+
+[source]
+package = "%(name)"
