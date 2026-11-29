@@ -1,0 +1,20 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Helper library for geocoding services"
+homepage="https://gitlab.gnome.org/GNOME/geocode-glib"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=geocode-glib
+version=3.26.4
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build \
+        -Denable-installed-tests=false \
+        -Dsoup2=false
+
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}

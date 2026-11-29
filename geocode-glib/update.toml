@@ -1,0 +1,5 @@
+name = "geocode-glib"
+provider = "gnome"
+
+[source]
+package = "%(name)"
