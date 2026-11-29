@@ -1,6 +1,6 @@
 bubblewrap
 gsettings-desktop-schemas
 gtk3
-iso-codes
+gtk4
 itstool
 libseccomp
