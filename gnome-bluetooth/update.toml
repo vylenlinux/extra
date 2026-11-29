@@ -1,0 +1,5 @@
+name = "gnome-bluetooth"
+provider = "gnome"
+
+[source]
+package = "%(name)"
