@@ -7,7 +7,7 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libical
 version=4.0.8
-release=1
+release=2
 source="https://github.com/${name}/${name}/releases/download/v${version}/${name}-${version}.tar.gz"
 
 build() {
@@ -15,12 +15,19 @@ build() {
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
         -DCMAKE_INSTALL_LIBEXECDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_DISABLE_FIND_PACKAGE_BerkeleyDB=true \
+        \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
         -DLIBICAL_JAVA_BINDINGS=OFF \
         -DLIBICAL_BUILD_DOCS=OFF \
         -DLIBICAL_GLIB_BUILD_DOCS=OFF \
+        -DLIBICAL_GOBJECT_INTROSPECTION=true \
+        -DLIBICAL_GLIB_VAPI=true \
+        \
         -Wno-author
 
     cmake --build build
