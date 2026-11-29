@@ -1,0 +1,11 @@
+dbus-python
+glycin
+gnome-settings-daemon
+libdisplay-info
+libei
+libinput
+libwacom
+python3-argcomplete
+startup-notification
+sysprof
+xwayland

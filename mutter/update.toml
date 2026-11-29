@@ -1,0 +1,5 @@
+name = "mutter"
+provider = "gnome"
+
+[source]
+package = "%(name)"
