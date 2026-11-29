@@ -1,0 +1,24 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="A simple image viewer for GNOME"
+homepage="https://apps.gnome.org/Loupe/"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=loupe
+version=51.2
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
+    cargo fetch --locked
+
+    export CARGO_PROFILE_RELEASE_LTO=true
+    export CARGO_PROFILE_RELEASE_CODEGEN_UNITS=1
+
+    vylen-meson build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
