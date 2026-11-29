@@ -14,4 +14,21 @@ build() {
     vylen-meson "${name}-${version}" build
     meson compile -C build
     DESTDIR="${PKG}" meson install --no-rebuild -C build
+
+    # moved to libsysprof-capture
+    rm -f "${PKG}/usr/lib/libsysprof-capture-4.a" \
+        "${PKG}/usr/lib/pkgconfig/sysprof-capture-4.pc" \
+        "${PKG}/usr/include/sysprof-6/sysprof-address.h" \
+        "${PKG}/usr/include/sysprof-6/sysprof-clock.h" \
+        "${PKG}/usr/include/sysprof-6/sysprof-capture-condition.h" \
+        "${PKG}/usr/include/sysprof-6/sysprof-capture-cursor.h" \
+        "${PKG}/usr/include/sysprof-6/sysprof-capture-reader.h" \
+        "${PKG}/usr/include/sysprof-6/sysprof-capture-types.h" \
+        "${PKG}/usr/include/sysprof-6/sysprof-capture-writer.h" \
+        "${PKG}/usr/include/sysprof-6/sysprof-collector.h" \
+        "${PKG}/usr/include/sysprof-6/sysprof-macros.h" \
+        "${PKG}/usr/include/sysprof-6/sysprof-platform.h" \
+        "${PKG}/usr/include/sysprof-6/sysprof-capture.h" \
+        "${PKG}/usr/include/sysprof-6/sysprof-version-macros.h" \
+        "${PKG}/usr/include/sysprof-6/sysprof-version.h"
 }

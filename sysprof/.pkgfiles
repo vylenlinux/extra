@@ -6,21 +6,12 @@ drwxr-xr-x root/root    usr/bin/
 -rwxr-xr-x root/root    usr/bin/sysprof-cli
 drwxr-xr-x root/root    usr/include/
 drwxr-xr-x root/root    usr/include/sysprof-6/
--rw-r--r-- root/root    usr/include/sysprof-6/sysprof-address.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-battery-charge.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-bundled-symbolizer.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-callgraph-frame.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-callgraph-symbol.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-callgraph.h
--rw-r--r-- root/root    usr/include/sysprof-6/sysprof-capture-condition.h
--rw-r--r-- root/root    usr/include/sysprof-6/sysprof-capture-cursor.h
--rw-r--r-- root/root    usr/include/sysprof-6/sysprof-capture-reader.h
--rw-r--r-- root/root    usr/include/sysprof-6/sysprof-capture-types.h
--rw-r--r-- root/root    usr/include/sysprof-6/sysprof-capture-writer.h
--rw-r--r-- root/root    usr/include/sysprof-6/sysprof-capture.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-category-summary.h
--rw-r--r-- root/root    usr/include/sysprof-6/sysprof-clock.h
--rw-r--r-- root/root    usr/include/sysprof-6/sysprof-collector.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-cpu-info.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-cpu-usage.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-dbus-monitor.h
@@ -56,7 +47,6 @@ drwxr-xr-x root/root    usr/include/sysprof-6/
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-instrument.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-jitmap-symbolizer.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-kallsyms-symbolizer.h
--rw-r--r-- root/root    usr/include/sysprof-6/sysprof-macros.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-malloc-tracing.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-mark-catalog.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-memory-usage.h
@@ -64,7 +54,6 @@ drwxr-xr-x root/root    usr/include/sysprof-6/
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-multi-symbolizer.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-network-usage.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-no-symbolizer.h
--rw-r--r-- root/root    usr/include/sysprof-6/sysprof-platform.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-power-profile.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-profiler.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-proxied-instrument.h
@@ -82,20 +71,16 @@ drwxr-xr-x root/root    usr/include/sysprof-6/
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-tracefd-consumer.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-tracer.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof-user-sampler.h
--rw-r--r-- root/root    usr/include/sysprof-6/sysprof-version-macros.h
--rw-r--r-- root/root    usr/include/sysprof-6/sysprof-version.h
 -rw-r--r-- root/root    usr/include/sysprof-6/sysprof.h
 drwxr-xr-x root/root    usr/lib/
 lrwxrwxrwx root/root    usr/lib/libsysprof-6.so -> libsysprof-6.so.6
 lrwxrwxrwx root/root    usr/lib/libsysprof-6.so.6 -> libsysprof-6.so.6.0.0
 -rwxr-xr-x root/root    usr/lib/libsysprof-6.so.6.0.0
--rw-r--r-- root/root    usr/lib/libsysprof-capture-4.a
 -rwxr-xr-x root/root    usr/lib/libsysprof-memory-6.so
 -rwxr-xr-x root/root    usr/lib/libsysprof-speedtrack-6.so
 -rwxr-xr-x root/root    usr/lib/libsysprof-tracer-6.so
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/sysprof-6.pc
--rw-r--r-- root/root    usr/lib/pkgconfig/sysprof-capture-4.pc
 -rwxr-xr-x root/root    usr/lib/sysprof-live-unwinder
 -rwxr-xr-x root/root    usr/lib/sysprofd
 drwxr-xr-x root/root    usr/lib/systemd/
