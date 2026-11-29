@@ -1,0 +1,5 @@
+name = "highlight"
+provider = "gitlab"
+
+[source]
+project = "saalen/%(name)"

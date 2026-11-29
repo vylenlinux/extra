@@ -1,0 +1,32 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Fast and flexible source code highlighter"
+homepage="http://www.andre-simon.de/doku/highlight/highlight.html"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=highlight
+version=4.22
+release=1
+backup="etc/${name}/filetypes.conf"
+
+source="${name}-${version}.tar.gz::https://gitlab.com/saalen/${name}/-/archive/v${version}/${name}-v${version}.tar.gz
+    use_gcc.patch"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "${name}-v${version}"
+    patch -Np1 -i "${SRC}/use_gcc.patch"
+
+    make QMAKE=qmake6
+    make QMAKE=qmake6 gui
+    make -C extras/swig perl
+
+    make DESTDIR="${PKG}" QMAKE=qmake6 install
+    make DESTDIR="${PKG}" QMAKE=qmake6 install-gui
+
+    _perl_path="$(perl -MConfig -e 'print $Config{vendorarch};')"
+
+    install -Dm644 "extras/swig/${name}.pm" -t "${PKG}/${_perl_path}/"
+    install -Dm755 "extras/swig/${name}.so" -t "${PKG}/${_perl_path}/auto/${name}/"
+}
