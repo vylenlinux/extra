@@ -16,8 +16,12 @@ drwxr-xr-x root/root    usr/lib/girepository-1.0/
 lrwxrwxrwx root/root    usr/lib/libcolord-gtk.so -> libcolord-gtk.so.1
 lrwxrwxrwx root/root    usr/lib/libcolord-gtk.so.1 -> libcolord-gtk.so.1.0.3
 -rwxr-xr-x root/root    usr/lib/libcolord-gtk.so.1.0.3
+lrwxrwxrwx root/root    usr/lib/libcolord-gtk4.so -> libcolord-gtk4.so.1
+lrwxrwxrwx root/root    usr/lib/libcolord-gtk4.so.1 -> libcolord-gtk4.so.1.0.3
+-rwxr-xr-x root/root    usr/lib/libcolord-gtk4.so.1.0.3
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/colord-gtk.pc
+-rw-r--r-- root/root    usr/lib/pkgconfig/colord-gtk4.pc
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/gir-1.0/
 -rw-r--r-- root/root    usr/share/gir-1.0/ColordGtk-1.0.gir
@@ -28,6 +32,9 @@ drwxr-xr-x root/root    usr/share/locale/en_GB/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/ka/
 drwxr-xr-x root/root    usr/share/locale/ka/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/colord-gtk.mo
+drwxr-xr-x root/root    usr/share/man/
+drwxr-xr-x root/root    usr/share/man/man1/
+-rw-r--r-- root/root    usr/share/man/man1/cd-convert.1.gz
 drwxr-xr-x root/root    usr/share/vala/
 drwxr-xr-x root/root    usr/share/vala/vapi/
 -rw-r--r-- root/root    usr/share/vala/vapi/colord-gtk.deps

@@ -1,20 +1,20 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="GTK support library for colord"
 homepage="https://www.freedesktop.org/software/colord/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=colord-gtk
 version=0.3.1
-release=1
-source="https://www.freedesktop.org/software/colord/releases/$name-$version.tar.xz"
+release=2
+source="https://github.com/hughsie/${name}/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
-vylen-meson $name-$version build \
-    -Dgtk2=false \
-    -Dgtk4=false \
-    -Dvapi=true \
-    -Dtests=true \
-    -Dman=false \
-    -Ddocs=false 
-meson compile -C build
-DESTDIR=$PKG meson install --no-rebuild -C build
+    vylen-meson "${name}-${version}" build \
+        -Dvapi=true \
+        -Dtests=false
+
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
