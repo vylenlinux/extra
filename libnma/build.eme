@@ -7,11 +7,14 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libnma
 version=1.10.6
-release=1
+release=2
 source="https://github.com/GNOME/${name}/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
-    vylen-meson "${name}-${version}" build -Dgtk_doc="$(emerald is-installed gtk-doc && printf 'true' || printf 'false')"
+    vylen-meson "${name}-${version}" build \
+        -Dgtk_doc="$(emerald is-installed gtk-doc && printf 'true' || printf 'false')" \
+        -Dlibnma_gtk4=true
+
     meson compile -C build
     DESTDIR="${PKG}" meson install --no-rebuild -C build
 
