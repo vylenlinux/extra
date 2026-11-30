@@ -1,0 +1,6 @@
+name = "libgdm"
+provider = "gnome"
+dedup_key = "gdm"
+
+[source]
+package = "gdm"

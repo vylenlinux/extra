@@ -1,0 +1,35 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Display manager and login screen - support library"
+homepage="https://gitlab.gnome.org/GNOME/gdm"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=libgdm
+version=51.2
+release=1
+source="https://gitlab.gnome.org/GNOME/gdm/-/archive/${version}/gdm-${version}.tar.gz"
+
+build() {
+    vylen-meson "gdm-${version}" build \
+        -Ddbus-sys=/usr/share/dbus-1/system.d \
+        -Ddefault-pam-config=lfs \
+        -Ddefault-path="/usr/local/bin:/usr/local/sbin:/usr/bin" \
+        -Dgdm-xsession=true \
+        -Dplymouth=disabled \
+        -Drun-dir=/run/gdm \
+        -Dselinux=disabled
+
+    meson compile -C build
+    DESTDIR="${PWD}/DESTDIR" meson install --no-rebuild -C build
+
+    install -dm755 "${PKG}/usr/lib" \
+        "${PKG}/usr/share"
+
+    mv DESTDIR/usr/include -t "${PKG}/usr/"
+    mv DESTDIR/usr/lib/pkgconfig -t "${PKG}/usr/lib/"
+    mv DESTDIR/usr/lib/girepository-1.0 -t "${PKG}/usr/lib/"
+    mv DESTDIR/usr/lib/libgdm.so* -t "${PKG}/usr/lib/"
+    mv DESTDIR/usr/share/gir-1.0 -t "${PKG}/usr/share/"
+    mv DESTDIR/usr/share/glib-2.0 -t "${PKG}/usr/share/"
+}
