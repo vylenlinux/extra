@@ -1,0 +1,6 @@
+name = "libmalcontent"
+provider = "freedesktop"
+dedup_key = "malcontent"
+
+[source]
+project = "pwithnall/malcontent"

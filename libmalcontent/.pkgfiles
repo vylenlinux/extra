@@ -1,0 +1,23 @@
+drwxr-xr-x root/root    usr/
+drwxr-xr-x root/root    usr/include/
+drwxr-xr-x root/root    usr/include/malcontent-0/
+drwxr-xr-x root/root    usr/include/malcontent-0/libmalcontent/
+-rw-r--r-- root/root    usr/include/malcontent-0/libmalcontent/app-filter.h
+-rw-r--r-- root/root    usr/include/malcontent-0/libmalcontent/enums.h
+-rw-r--r-- root/root    usr/include/malcontent-0/libmalcontent/malcontent.h
+-rw-r--r-- root/root    usr/include/malcontent-0/libmalcontent/manager.h
+-rw-r--r-- root/root    usr/include/malcontent-0/libmalcontent/session-limits.h
+-rw-r--r-- root/root    usr/include/malcontent-0/libmalcontent/user-manager.h
+-rw-r--r-- root/root    usr/include/malcontent-0/libmalcontent/user.h
+-rw-r--r-- root/root    usr/include/malcontent-0/libmalcontent/web-filter.h
+drwxr-xr-x root/root    usr/lib/
+drwxr-xr-x root/root    usr/lib/girepository-1.0/
+-rw-r--r-- root/root    usr/lib/girepository-1.0/Malcontent-0.typelib
+lrwxrwxrwx root/root    usr/lib/libmalcontent-0.so -> libmalcontent-0.so.0
+lrwxrwxrwx root/root    usr/lib/libmalcontent-0.so.0 -> libmalcontent-0.so.0.14.0
+-rwxr-xr-x root/root    usr/lib/libmalcontent-0.so.0.14.0
+drwxr-xr-x root/root    usr/lib/pkgconfig/
+-rw-r--r-- root/root    usr/lib/pkgconfig/malcontent-0.pc
+drwxr-xr-x root/root    usr/share/
+drwxr-xr-x root/root    usr/share/gir-1.0/
+-rw-r--r-- root/root    usr/share/gir-1.0/Malcontent-0.gir
