@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="The GNOME Terminal Emulator"
+homepage="https://gitlab.gnome.org/GNOME/gnome-terminal"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gnome-terminal
+version=3.60.0
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build -Db_lto=false
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
