@@ -5,13 +5,13 @@ description="Termcap file implementation for terminal emulators"
 homepage="https://gitlab.gnome.org/GNOME/vte"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
-name=vte3
+name=vte
 version=0.84.2
 release=1
-source="${name}-${version}.tar.gz::https://gitlab.gnome.org/GNOME/vte/-/archive/${version}/vte-${version}.tar.gz"
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
-    vylen-meson "vte-${version}" build -Db_lto=false
+    vylen-meson "${name}-${version}" build -Db_lto=false
     meson compile -C build
     DESTDIR="${PKG}" meson install --no-rebuild -C build
 
