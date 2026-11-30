@@ -1,0 +1,5 @@
+name = "gnome-logs"
+provider = "gnome"
+
+[source]
+package = "%(name)"

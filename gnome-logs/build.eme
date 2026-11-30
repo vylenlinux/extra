@@ -1,0 +1,27 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="A log viewer for the systemd journal"
+homepage="https://apps.gnome.org/Logs/"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gnome-logs
+version=50.0
+release=1
+
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/4a0bd586f076468329188d249f5d7b4c4738009f.patch
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/6e2c75a30f36ac42a699e547b1d5a33d9906ee0e.patch
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/cad65752b48b8bc99d9a1a21bc076c98573a4ee5.patch
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/bf33475f636eb22dedf2f4164034c32cde1abf9c.patch"
+
+build() {
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/4a0bd586f076468329188d249f5d7b4c4738009f.patch"
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/6e2c75a30f36ac42a699e547b1d5a33d9906ee0e.patch"
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/cad65752b48b8bc99d9a1a21bc076c98573a4ee5.patch"
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/bf33475f636eb22dedf2f4164034c32cde1abf9c.patch"
+
+    vylen-meson "${name}-${version}" build -Dman=true
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
