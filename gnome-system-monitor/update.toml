@@ -1,0 +1,5 @@
+name = "gnome-system-monitor"
+provider = "gnome"
+
+[source]
+package = "%(name)"

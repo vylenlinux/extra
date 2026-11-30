@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="View current processes and monitor system state"
+homepage="https://apps.gnome.org/SystemMonitor"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gnome-system-monitor
+version=51.1
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
