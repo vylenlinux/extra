@@ -1,0 +1,5 @@
+name = "gucharmap"
+provider = "gnome"
+
+[source]
+package = "%(name)"
