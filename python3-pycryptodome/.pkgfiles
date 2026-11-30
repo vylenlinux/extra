@@ -301,6 +301,11 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Protocol/__pycac
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Protocol/__pycache__/SecretSharing.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Protocol/__pycache__/__init__.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Protocol/__pycache__/__init__.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Protocol/__pycache__/_argon2.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Protocol/__pycache__/_argon2.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Protocol/_argon2.py
+-rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Protocol/_argon2_core.abi3-x86_64-linux-gnu.so
+-rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Protocol/_argon2_core_avx2_bmi2.abi3-x86_64-linux-gnu.so
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Protocol/_scrypt.abi3-x86_64-linux-gnu.so
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/PublicKey/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/PublicKey/DSA.py
@@ -592,6 +597,8 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protoco
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_KDF.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_SecretSharing.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_SecretSharing.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_argon2.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_argon2.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_ecdh.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_ecdh.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/__pycache__/test_rfc1751.cpython-315.opt-1.pyc
@@ -599,6 +606,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protoco
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/test_HPKE.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/test_KDF.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/test_SecretSharing.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/test_argon2.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/test_ecdh.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Protocol/test_rfc1751.py
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/
@@ -648,6 +656,8 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicK
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_RSA.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_SLHDSA.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_SLHDSA.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_openssh_cert.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_openssh_cert.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_passphrase.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_passphrase.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_DSA.py
@@ -671,6 +681,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicK
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_MLKEM.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_RSA.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_SLHDSA.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_openssh_cert.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_passphrase.py
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Random/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Random/__init__.py
@@ -720,6 +731,8 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/__
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_number.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_raw_api.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_raw_api.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_raw_api_ffi.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_raw_api_ffi.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_rfc1751.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_rfc1751.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/__pycache__/test_strxor.cpython-315.opt-1.pyc
@@ -732,6 +745,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/__
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_cpu_features.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_number.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_raw_api.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_raw_api_ffi.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_rfc1751.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_strxor.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Util/test_threads.py
@@ -802,6 +816,10 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Util/__pycache__
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/__pycache__/_file_system.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/__pycache__/_raw_api.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/__pycache__/_raw_api.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/__pycache__/_raw_api_ffi.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/__pycache__/_raw_api_ffi.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/__pycache__/_raw_api_ffi_build.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/__pycache__/_raw_api_ffi_build.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/__pycache__/_threads.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/__pycache__/_threads.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/__pycache__/_typing.cpython-315.opt-1.pyc
@@ -818,6 +836,8 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Util/__pycache__
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Util/_cpuid_c.abi3-x86_64-linux-gnu.so
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/_file_system.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/_raw_api.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/_raw_api_ffi.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/_raw_api_ffi_build.py
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Util/_strxor.abi3-x86_64-linux-gnu.so
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/_threads.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Util/_typing.py
@@ -829,9 +849,9 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/__pycache__/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/__pycache__/__init__.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/__pycache__/__init__.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/py.typed
-drwxr-xr-x root/root    usr/lib/python3.15/site-packages/pycryptodome-4.6.0-py3.15.egg-info/
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.6.0-py3.15.egg-info/PKG-INFO
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.6.0-py3.15.egg-info/SOURCES.txt
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.6.0-py3.15.egg-info/dependency_links.txt
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.6.0-py3.15.egg-info/requires.txt
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.6.0-py3.15.egg-info/top_level.txt
+drwxr-xr-x root/root    usr/lib/python3.15/site-packages/pycryptodome-4.7.0-py3.15.egg-info/
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.7.0-py3.15.egg-info/PKG-INFO
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.7.0-py3.15.egg-info/SOURCES.txt
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.7.0-py3.15.egg-info/dependency_links.txt
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.7.0-py3.15.egg-info/requires.txt
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.7.0-py3.15.egg-info/top_level.txt
