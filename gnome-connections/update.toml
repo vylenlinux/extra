@@ -1,0 +1,5 @@
+name = "gnome-connections"
+provider = "gnome"
+
+[source]
+package = "%(name)"

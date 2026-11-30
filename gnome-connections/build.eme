@@ -1,0 +1,23 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Remote desktop client for the GNOME desktop environment"
+homepage="https://apps.gnome.org/Connections/"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gnome-connections
+version=51.0
+release=1
+
+source="https://downloads.sourceforge.net/project/vylen/sources/${name}/${name}-${version}.tar.xz
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/188b8fb05f9710336be190eae9468fdbfc36fb73.patch
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/1bbd3e9068303c91f32442ab14813a198f56cd9a.patch"
+
+build() {
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/188b8fb05f9710336be190eae9468fdbfc36fb73.patch"
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/1bbd3e9068303c91f32442ab14813a198f56cd9a.patch"
+
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
