@@ -1,0 +1,31 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="System power information and statistics"
+homepage="https://gitlab.gnome.org/GNOME/gnome-power-manager"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gnome-power-manager
+version=50.0
+release=1
+
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/5b47a4b89800c95d814444f46cdc446d5d7d8d01.patch
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/3e822609835d3f5b7e757d959787f03bc7885dc2.patch
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/91f5a956b3c3a681d809675824409182831f3454.patch
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/4d9c41ce8aa6528d4837da6ef97e24841e59e182.patch"
+
+build() {
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/5b47a4b89800c95d814444f46cdc446d5d7d8d01.patch"
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/3e822609835d3f5b7e757d959787f03bc7885dc2.patch"
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/91f5a956b3c3a681d809675824409182831f3454.patch"
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/4d9c41ce8aa6528d4837da6ef97e24841e59e182.patch"
+
+    # Disable man-page generation: the system docbook2man cannot parse
+    # the project's legacy DocBook SGML source.
+    sed "/subdir('man')/d" -i "${name}-${version}/meson.build"
+
+    vylen-meson "${name}-${version}" build -Denable-tests=false
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
