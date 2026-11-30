@@ -1,0 +1,23 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Disk Management Utility for GNOME"
+homepage="https://apps.gnome.org/DiskUtility/"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gnome-disk-utility
+version=46.1
+release=1
+
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz
+    0001-Raise-existing-window-instead-of-opening-new-one-on-.patch
+    0002-Set-prgname-to-application-ID.patch"
+
+build() {
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/0001-Raise-existing-window-instead-of-opening-new-one-on-.patch"
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/0002-Set-prgname-to-application-ID.patch"
+
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}

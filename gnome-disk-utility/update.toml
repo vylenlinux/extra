@@ -1,0 +1,8 @@
+name = "gnome-disk-utility"
+provider = "gnome"
+
+[source]
+package = "%(name)"
+
+[version.filter]
+exclude = ['.*\.beta$']
