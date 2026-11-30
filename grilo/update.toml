@@ -1,0 +1,8 @@
+name = "grilo"
+provider = "gnome"
+
+[source]
+package = "%(name)"
+
+[version.normalize]
+strip_prefix = "%(name)-"

@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Framework that provides access to various sources of multimedia content"
+homepage="https://wiki.gnome.org/Projects/Grilo"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=grilo
+version=0.3.19
+release=1
+source="${name}-${version}.tar.gz::https://gitlab.gnome.org/GNOME/${name}/-/archive/${name}-${version}/${name}-${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${name}-${version}" build -Denable-test-ui=false
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
