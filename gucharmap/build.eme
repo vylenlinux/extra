@@ -1,0 +1,20 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Unicode Character Map"
+homepage="https://wiki.gnome.org/Apps/Gucharmap"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gucharmap
+version=18.0.0
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build \
+        -Db_lto=false \
+        -Ducd_path=/usr/share/unicode
+
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
