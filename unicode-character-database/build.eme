@@ -1,0 +1,19 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Unicode Character Database"
+homepage="https://home.unicode.org"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=unicode-character-database
+version=18.0.0
+release=1
+
+source="ucd-${version}.zip::https://www.unicode.org/Public/${version}/ucd/UCD.zip
+    unihan-${version}.zip::https://www.unicode.org/Public/${version}/ucd/Unihan.zip"
+
+build() {
+    install -d "${PKG}/usr/share/unicode"
+    # shellcheck disable=SC2035
+    mv * -t "${PKG}/usr/share/unicode/"
+}

@@ -1,0 +1,5 @@
+name = "unicode-character-database"
+provider = "repology"
+
+[source]
+package = "%(name)"
