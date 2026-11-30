@@ -1,0 +1,43 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Display manager and login screen"
+homepage="https://gitlab.gnome.org/GNOME/gdm"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gdm
+version=51.2
+release=1
+
+backup="etc/${name}/Xsession
+    etc/${name}/custom.conf"
+
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz
+    0001-Xsession-Don-t-start-ssh-agent-by-default.patch"
+
+build() {
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/0001-Xsession-Don-t-start-ssh-agent-by-default.patch"
+
+    vylen-meson "${name}-${version}" build \
+        -Ddbus-sys=/usr/share/dbus-1/system.d \
+        -Ddefault-pam-config=lfs \
+        -Ddefault-path="/usr/local/bin:/usr/local/sbin:/usr/bin" \
+        -Dgdm-xsession=true \
+        -Dplymouth=disabled \
+        -Drun-dir="/run/${name}" \
+        -Dselinux=disabled
+
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+
+    # moved to libgdm
+    rm -rf "${PKG}/usr/include/{name}" \
+        "${PKG}/usr/lib/pkgconfig" \
+        "${PKG}/usr/lib/girepository-1.0" \
+        "${PKG}/usr/lib"/libgdm.so* \
+        "${PKG}/usr/share/gir-1.0" \
+        "${PKG}/usr/share/glib-2.0"
+
+    do_sysusers "${name}"
+    install -d "${PKG}/var/lib/gdm"
+}

@@ -1,0 +1,5 @@
+name = "gdm"
+provider = "gnome"
+
+[source]
+package = "%(name)"
