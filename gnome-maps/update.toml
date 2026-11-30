@@ -1,0 +1,5 @@
+name = "gnome-maps"
+provider = "gnome"
+
+[source]
+package = "%(name)"
