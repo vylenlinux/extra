@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="DBus API that allows cloud storage sync clients to expose their services"
+homepage="https://gitlab.gnome.org/GNOME/libcloudproviders"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=libcloudproviders
+version=0.4.2
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build -Ddocumentation="$(emerald is-installed gi-docgen && printf 'true' || printf 'false')"
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}

@@ -1,0 +1,5 @@
+name = "libcloudproviders"
+provider = "gnome"
+
+[source]
+package = "%(name)"
