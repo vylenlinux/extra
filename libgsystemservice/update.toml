@@ -1,0 +1,5 @@
+name = "libgsystemservice"
+provider = "gnome"
+
+[source]
+package = "pwithnall/%(name)"

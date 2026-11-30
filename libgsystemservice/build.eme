@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Common components for building D-Bus system services"
+homepage="https://gitlab.gnome.org/pwithnall/libgsystemservice"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=libgsystemservice
+version=0.3.0
+release=1
+source="https://gitlab.gnome.org/pwithnall/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build -Dgtk_doc="$(emerald is-installed gtk-doc && printf 'true' || printf 'false')"
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}

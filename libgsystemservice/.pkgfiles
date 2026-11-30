@@ -1,0 +1,15 @@
+drwxr-xr-x root/root    usr/
+drwxr-xr-x root/root    usr/include/
+drwxr-xr-x root/root    usr/include/gsystemservice-0/
+drwxr-xr-x root/root    usr/include/gsystemservice-0/libgsystemservice/
+-rw-r--r-- root/root    usr/include/gsystemservice-0/libgsystemservice/config-file.h
+-rw-r--r-- root/root    usr/include/gsystemservice-0/libgsystemservice/peer-manager-dbus.h
+-rw-r--r-- root/root    usr/include/gsystemservice-0/libgsystemservice/peer-manager.h
+-rw-r--r-- root/root    usr/include/gsystemservice-0/libgsystemservice/service.h
+drwxr-xr-x root/root    usr/lib/
+lrwxrwxrwx root/root    usr/lib/libgsystemservice-0.so -> libgsystemservice-0.so.0
+lrwxrwxrwx root/root    usr/lib/libgsystemservice-0.so.0 -> libgsystemservice-0.so.0.3.0
+-rwxr-xr-x root/root    usr/lib/libgsystemservice-0.so.0.3.0
+drwxr-xr-x root/root    usr/lib/pkgconfig/
+-rw-r--r-- root/root    usr/lib/pkgconfig/gsystemservice-0.pc
+drwxr-xr-x root/root    usr/share/
