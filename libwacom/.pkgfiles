@@ -55,6 +55,7 @@ drwxr-xr-x root/root    usr/share/libwacom/
 -rw-r--r-- root/root    usr/share/libwacom/elan-42ab.tablet
 -rw-r--r-- root/root    usr/share/libwacom/elan-42ec.tablet
 -rw-r--r-- root/root    usr/share/libwacom/elan-5515.tablet
+-rw-r--r-- root/root    usr/share/libwacom/elan-9008.tablet
 -rw-r--r-- root/root    usr/share/libwacom/framework-laptop12.tablet
 -rw-r--r-- root/root    usr/share/libwacom/gaomon-1060pro.tablet
 -rw-r--r-- root/root    usr/share/libwacom/gaomon-1061pro.tablet
@@ -128,6 +129,7 @@ drwxr-xr-x root/root    usr/share/libwacom/
 -rw-r--r-- root/root    usr/share/libwacom/gaomon-wh850.tablet
 -rw-r--r-- root/root    usr/share/libwacom/gaomon-wh851.tablet
 -rw-r--r-- root/root    usr/share/libwacom/generic.tablet
+-rw-r--r-- root/root    usr/share/libwacom/h3c-megabook-14.tablet
 -rw-r--r-- root/root    usr/share/libwacom/hp-elite-chromebook-c1030.tablet
 -rw-r--r-- root/root    usr/share/libwacom/hp-pro-tablet-408.tablet
 -rw-r--r-- root/root    usr/share/libwacom/huion-420.tablet
@@ -417,6 +419,8 @@ drwxr-xr-x root/root    usr/share/libwacom/layouts/
 -rw-r--r-- root/root    usr/share/libwacom/lenovo.stylus
 -rw-r--r-- root/root    usr/share/libwacom/letsketch-wp9620.tablet
 -rw-r--r-- root/root    usr/share/libwacom/n-trig-pen.tablet
+-rw-r--r-- root/root    usr/share/libwacom/sambook3-360.tablet
+-rw-r--r-- root/root    usr/share/libwacom/samsung-galaxy-book-12.tablet
 -rw-r--r-- root/root    usr/share/libwacom/serial-wacf004.tablet
 -rw-r--r-- root/root    usr/share/libwacom/starlite-mk-v.tablet
 -rw-r--r-- root/root    usr/share/libwacom/surface-go-2.tablet
@@ -479,6 +483,8 @@ drwxr-xr-x root/root    usr/share/libwacom/layouts/
 -rw-r--r-- root/root    usr/share/libwacom/wacom-dtf-720.tablet
 -rw-r--r-- root/root    usr/share/libwacom/wacom-dth-1152.tablet
 -rw-r--r-- root/root    usr/share/libwacom/wacom-dth-134.tablet
+-rw-r--r-- root/root    usr/share/libwacom/wacom-dth-142.tablet
+-rw-r--r-- root/root    usr/share/libwacom/wacom-dth-142e.tablet
 -rw-r--r-- root/root    usr/share/libwacom/wacom-dth-2242.tablet
 -rw-r--r-- root/root    usr/share/libwacom/wacom-dth-2452.tablet
 -rw-r--r-- root/root    usr/share/libwacom/wacom-dth-246e.tablet
