@@ -6,12 +6,12 @@ homepage="https://github.com/ErikReider/SwayNotificationCenter"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=swaync
-version=0.12.6
+version=0.12.7
 release=1
-source="${name}-${version}.tar.gz::https://github.com/ErikReider/SwayNotificationCenter/archive/v${version}.tar.gz"
+source="https://github.com/ErikReider/SwayNotificationCenter/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
-    vylen-meson "SwayNotificationCenter-${version}" build -Dscripting=true
+    vylen-meson "SwayNotificationCenter-${version}" build
     meson compile -C build
     DESTDIR="${PKG}" meson install -C build
 }
