@@ -1,0 +1,6 @@
+name = "gnome-keybindings"
+provider = "gnome"
+dedup_key = "gnome-control-center"
+
+[source]
+package = "gnome-control-center"
