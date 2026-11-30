@@ -1,0 +1,21 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Take pictures and videos"
+homepage="https://apps.gnome.org/Snapshot"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=snapshot
+version=51.0
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
+    cargo fetch --locked
+
+    vylen-meson build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}

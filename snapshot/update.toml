@@ -1,0 +1,5 @@
+name = "snapshot"
+provider = "gnome"
+
+[source]
+package = "%(name)"
