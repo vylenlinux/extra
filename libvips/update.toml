@@ -2,8 +2,8 @@ name = "libvips"
 provider = "github"
 
 [source]
-owner = "libvips"
-repo = "libvips"
+owner = "%(name)"
+repo = "%(name)"
 
 [version.filter]
 exclude = ['^.*-rc.*$']
