@@ -1,0 +1,29 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Access current weather conditions and forecasts"
+homepage="https://apps.gnome.org/Weather"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gnome-weather
+version=50.0
+release=1
+
+source="https://downloads.sourceforge.net/project/vylen/sources/${name}/${name}-${version}.tar.xz
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/e7c637ae34751e46511500a29269ad7b8346a23d.patch
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/70889109b329517033dac8d9337c8f8d764bd9bd.patch
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/a02df2a4285e3c229ede5d093ce50dcd7b2a4c7f.patch
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/acb2639aacd31e0f20ddc798ed07418b3654191c.patch
+    ${name}-typescript-7.patch"
+
+build() {
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/e7c637ae34751e46511500a29269ad7b8346a23d.patch"
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/70889109b329517033dac8d9337c8f8d764bd9bd.patch"
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/a02df2a4285e3c229ede5d093ce50dcd7b2a4c7f.patch"
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/acb2639aacd31e0f20ddc798ed07418b3654191c.patch"
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/${name}-typescript-7.patch"
+
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
