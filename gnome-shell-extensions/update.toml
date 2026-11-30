@@ -1,0 +1,5 @@
+name = "gnome-shell-extensions"
+provider = "gnome"
+
+[source]
+package = "%(name)"
