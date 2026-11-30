@@ -1,0 +1,27 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Keybindings configuration for GNOME applications"
+homepage="https://apps.gnome.org/Settings/"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gnome-keybindings
+version=51.2.1
+release=1
+source="https://downloads.sourceforge.net/project/vylen/sources/gnome-control-center/gnome-control-center-${version}.tar.xz"
+
+build() {
+    vylen-meson "gnome-control-center-${version}" build \
+        --wrap-mode=default \
+        -Dmalcontent=true
+
+    meson compile -C build
+    DESTDIR="${PWD}/DESTDIR" meson install --no-rebuild -C build
+
+    install -dm755 "${PKG}/usr/share/gettext/its" \
+        "${PKG}/usr/share/gnome-control-center"
+
+    mv DESTDIR/usr/share/gettext/its/gnome-keybindings.* -t "${PKG}/usr/share/gettext/its/"
+    mv DESTDIR/usr/share/gnome-control-center/keybindings -t "${PKG}/usr/share/gnome-control-center/"
+    mv DESTDIR/usr/share/pkgconfig -t "${PKG}/usr/share/"
+}
