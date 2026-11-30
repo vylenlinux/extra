@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Freeware Advanced Audio Coder"
+homepage="https://github.com/FreewareAdvancedAudio/faac"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=faac
+version=3.0.1
+release=1
+source="https://github.com/FreewareAdvancedAudio/${name}/archive/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}

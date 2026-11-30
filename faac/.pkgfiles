@@ -1,0 +1,44 @@
+drwxr-xr-x root/root    usr/
+drwxr-xr-x root/root    usr/bin/
+-rwxr-xr-x root/root    usr/bin/faac
+-rwxr-xr-x root/root    usr/bin/faad
+-rwxr-xr-x root/root    usr/bin/faam
+-rwxr-xr-x root/root    usr/bin/faar
+drwxr-xr-x root/root    usr/include/
+-rw-r--r-- root/root    usr/include/faac.h
+-rw-r--r-- root/root    usr/include/faad3.h
+-rw-r--r-- root/root    usr/include/faam.h
+-rw-r--r-- root/root    usr/include/faar.h
+drwxr-xr-x root/root    usr/lib/
+drwxr-xr-x root/root    usr/lib/cmake/
+drwxr-xr-x root/root    usr/lib/cmake/faac/
+-rw-r--r-- root/root    usr/lib/cmake/faac/faacConfig.cmake
+-rw-r--r-- root/root    usr/lib/cmake/faac/faacConfigVersion.cmake
+-rw-r--r-- root/root    usr/lib/libfaac.a
+lrwxrwxrwx root/root    usr/lib/libfaac.so -> libfaac.so.3
+lrwxrwxrwx root/root    usr/lib/libfaac.so.3 -> libfaac.so.3.0.0
+-rwxr-xr-x root/root    usr/lib/libfaac.so.3.0.0
+-rw-r--r-- root/root    usr/lib/libfaad3.a
+lrwxrwxrwx root/root    usr/lib/libfaad3.so -> libfaad3.so.0
+lrwxrwxrwx root/root    usr/lib/libfaad3.so.0 -> libfaad3.so.0.0.0
+-rwxr-xr-x root/root    usr/lib/libfaad3.so.0.0.0
+-rw-r--r-- root/root    usr/lib/libfaam.a
+lrwxrwxrwx root/root    usr/lib/libfaam.so -> libfaam.so.0
+lrwxrwxrwx root/root    usr/lib/libfaam.so.0 -> libfaam.so.0.0.0
+-rwxr-xr-x root/root    usr/lib/libfaam.so.0.0.0
+-rw-r--r-- root/root    usr/lib/libfaar.a
+lrwxrwxrwx root/root    usr/lib/libfaar.so -> libfaar.so.0
+lrwxrwxrwx root/root    usr/lib/libfaar.so.0 -> libfaar.so.0.0.0
+-rwxr-xr-x root/root    usr/lib/libfaar.so.0.0.0
+drwxr-xr-x root/root    usr/lib/pkgconfig/
+-rw-r--r-- root/root    usr/lib/pkgconfig/faac.pc
+-rw-r--r-- root/root    usr/lib/pkgconfig/faad3.pc
+-rw-r--r-- root/root    usr/lib/pkgconfig/faam.pc
+-rw-r--r-- root/root    usr/lib/pkgconfig/faar.pc
+drwxr-xr-x root/root    usr/share/
+drwxr-xr-x root/root    usr/share/man/
+drwxr-xr-x root/root    usr/share/man/man1/
+-rw-r--r-- root/root    usr/share/man/man1/faac.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/faad.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/faam.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/faar.1.gz

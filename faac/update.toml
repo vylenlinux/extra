@@ -1,0 +1,12 @@
+name = "faac"
+provider = "github"
+
+[source]
+owner = "FreewareAdvancedAudio"
+repo = "%(name)"
+
+[version.normalize]
+strip_prefix = "%(name)-"
+
+[version.filter]
+include = ['faac-.*']
