@@ -17,4 +17,12 @@ build() {
 
     meson compile -C build
     DESTDIR="${PKG}" meson install --no-rebuild -C build
+
+    # moved to libnautilus-extension
+    rm -rf "${PKG}/usr/include" \
+        "${PKG}/usr/lib/girepository-1.0" \
+        "${PKG}/usr/lib/pkgconfig" \
+        "${PKG}/usr/share/gir-1.0"
+
+    rm -f "${PKG}/usr/lib"/libnautilus-extension.so*
 }

@@ -1,0 +1,6 @@
+name = "libnautilus-extension"
+provider = "gnome"
+dedup_key = "nautilus"
+
+[source]
+package = "nautilus"

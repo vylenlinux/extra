@@ -2,32 +2,11 @@ drwxr-xr-x root/root    usr/
 drwxr-xr-x root/root    usr/bin/
 -rwxr-xr-x root/root    usr/bin/nautilus
 -rwxr-xr-x root/root    usr/bin/nautilus-autorun-software
-drwxr-xr-x root/root    usr/include/
-drwxr-xr-x root/root    usr/include/nautilus/
-drwxr-xr-x root/root    usr/include/nautilus/libnautilus-extension/
--rw-r--r-- root/root    usr/include/nautilus/libnautilus-extension/nautilus-column-provider.h
--rw-r--r-- root/root    usr/include/nautilus/libnautilus-extension/nautilus-column.h
--rw-r--r-- root/root    usr/include/nautilus/libnautilus-extension/nautilus-extension-enum-types.h
--rw-r--r-- root/root    usr/include/nautilus/libnautilus-extension/nautilus-file-info.h
--rw-r--r-- root/root    usr/include/nautilus/libnautilus-extension/nautilus-info-provider.h
--rw-r--r-- root/root    usr/include/nautilus/libnautilus-extension/nautilus-menu-provider.h
--rw-r--r-- root/root    usr/include/nautilus/libnautilus-extension/nautilus-menu.h
--rw-r--r-- root/root    usr/include/nautilus/libnautilus-extension/nautilus-properties-item.h
--rw-r--r-- root/root    usr/include/nautilus/libnautilus-extension/nautilus-properties-model-provider.h
--rw-r--r-- root/root    usr/include/nautilus/libnautilus-extension/nautilus-properties-model.h
--rw-r--r-- root/root    usr/include/nautilus/nautilus-extension.h
 drwxr-xr-x root/root    usr/lib/
-drwxr-xr-x root/root    usr/lib/girepository-1.0/
--rw-r--r-- root/root    usr/lib/girepository-1.0/Nautilus-4.1.typelib
-lrwxrwxrwx root/root    usr/lib/libnautilus-extension.so -> libnautilus-extension.so.4
-lrwxrwxrwx root/root    usr/lib/libnautilus-extension.so.4 -> libnautilus-extension.so.4.1
--rwxr-xr-x root/root    usr/lib/libnautilus-extension.so.4.1
 drwxr-xr-x root/root    usr/lib/nautilus/
 drwxr-xr-x root/root    usr/lib/nautilus/extensions-4/
 -rwxr-xr-x root/root    usr/lib/nautilus/extensions-4/libnautilus-image-properties.so
 -rwxr-xr-x root/root    usr/lib/nautilus/extensions-4/libtotem-properties-page.so
-drwxr-xr-x root/root    usr/lib/pkgconfig/
--rw-r--r-- root/root    usr/lib/pkgconfig/libnautilus-extension-4.pc
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/applications/
 -rw-r--r-- root/root    usr/share/applications/nautilus-autorun-software.desktop
@@ -36,8 +15,6 @@ drwxr-xr-x root/root    usr/share/dbus-1/
 drwxr-xr-x root/root    usr/share/dbus-1/services/
 -rw-r--r-- root/root    usr/share/dbus-1/services/org.freedesktop.FileManager1.service
 -rw-r--r-- root/root    usr/share/dbus-1/services/org.gnome.Nautilus.service
-drwxr-xr-x root/root    usr/share/gir-1.0/
--rw-r--r-- root/root    usr/share/gir-1.0/Nautilus-4.1.gir
 drwxr-xr-x root/root    usr/share/glib-2.0/
 drwxr-xr-x root/root    usr/share/glib-2.0/schemas/
 -rw-r--r-- root/root    usr/share/glib-2.0/schemas/org.gnome.nautilus.gschema.xml
