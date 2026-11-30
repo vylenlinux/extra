@@ -1,0 +1,5 @@
+name = "gnome-tweaks"
+provider = "gnome"
+
+[source]
+package = "%(name)"
