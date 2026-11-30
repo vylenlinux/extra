@@ -1,0 +1,5 @@
+name = "gnome-control-center"
+provider = "gnome"
+
+[source]
+package = "%(name)"
