@@ -1,0 +1,5 @@
+name = "nautilus"
+provider = "gnome"
+
+[source]
+package = "%(name)"
