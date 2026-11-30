@@ -1,0 +1,5 @@
+name = "gnome-shell"
+provider = "gnome"
+
+[source]
+package = "%(name)"
