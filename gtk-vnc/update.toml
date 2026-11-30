@@ -1,0 +1,5 @@
+name = "gtk-vnc"
+provider = "gnome"
+
+[source]
+package = "gtk-vnc"
