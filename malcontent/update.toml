@@ -1,0 +1,5 @@
+name = "malcontent"
+provider = "freedesktop"
+
+[source]
+project = "pwithnall/%(name)"

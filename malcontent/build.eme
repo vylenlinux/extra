@@ -1,0 +1,25 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Parental control support for applications"
+homepage="https://gitlab.freedesktop.org/pwithnall/malcontent"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=malcontent
+version=0.14.0
+release=1
+source="https://downloads.sourceforge.net/project/vylen/sources/${name}/${name}-${version}.tar.xz"
+
+build() {
+    vylen-meson "${name}-${version}" build --wrap-mode=default
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+
+    # moved to libmalcontent
+    rm -f "${PKG}/usr/lib/girepository-1.0/Malcontent-0.typelib" \
+        "${PKG}/usr/lib"/libmalcontent-0.so* \
+        "${PKG}/usr/lib/pkgconfig/${name}-0.pc" \
+        "${PKG}/usr/share/gir-1.0/Malcontent-0.gir"
+
+    rm -rf "${PKG}/usr/include/${name}-0"
+}
