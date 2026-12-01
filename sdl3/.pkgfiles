@@ -93,13 +93,13 @@ drwxr-xr-x root/root    usr/lib/cmake/SDL3/
 -rw-r--r-- root/root    usr/lib/cmake/SDL3/SDL3Config.cmake
 -rw-r--r-- root/root    usr/lib/cmake/SDL3/SDL3ConfigVersion.cmake
 -rw-r--r-- root/root    usr/lib/cmake/SDL3/SDL3headersTargets.cmake
--rw-r--r-- root/root    usr/lib/cmake/SDL3/SDL3sharedTargets-none.cmake
+-rw-r--r-- root/root    usr/lib/cmake/SDL3/SDL3sharedTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/SDL3/SDL3sharedTargets.cmake
--rw-r--r-- root/root    usr/lib/cmake/SDL3/SDL3testTargets-none.cmake
+-rw-r--r-- root/root    usr/lib/cmake/SDL3/SDL3testTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/SDL3/SDL3testTargets.cmake
 lrwxrwxrwx root/root    usr/lib/libSDL3.so -> libSDL3.so.0
-lrwxrwxrwx root/root    usr/lib/libSDL3.so.0 -> libSDL3.so.0.4.20
--rwxr-xr-x root/root    usr/lib/libSDL3.so.0.4.20
+lrwxrwxrwx root/root    usr/lib/libSDL3.so.0 -> libSDL3.so.0.4.22
+-rwxr-xr-x root/root    usr/lib/libSDL3.so.0.4.22
 -rw-r--r-- root/root    usr/lib/libSDL3_test.a
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/sdl3.pc
