@@ -6,11 +6,11 @@ homepage="https://libvirt.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libvirt
-version=12.9.0
+version=12.10.0
 release=1
 
-backup="etc/libvirt/libvirtd.conf
-    etc/libvirt/qemu.conf"
+backup="etc/${name}/libvirtd.conf
+    etc/${name}/qemu.conf"
 
 source="https://libvirt.org/sources/${name}-${version}.tar.xz
     libvirtd.conf
@@ -21,8 +21,8 @@ build() {
         --libexecdir="/usr/lib/${name}" \
         -Drunstatedir=/run \
         -Ddriver_qemu=enabled \
-        -Dqemu_user=libvirt \
-        -Dqemu_group=libvirt \
+        -Dqemu_user="${name}" \
+        -Dqemu_group="${name}" \
         -Dtests=disabled \
         -Dnetcf=disabled \
         -Dopenwsman=disabled \
@@ -49,8 +49,8 @@ build() {
     do_sysusers "${name}-qemu"
     do_tmpfiles "${name}"
 
-    printf 'u! libvirt-qemu /var/lib/libvirt "Libvirt QEMU user"\n' >> "${PKG}/usr/lib/sysusers.d/libvirt.conf"
-    printf 'm libvirt-qemu kvm\n' >> "${PKG}/usr/lib/sysusers.d/libvirt.conf"
+    printf 'u! libvirt-qemu /var/lib/libvirt "Libvirt QEMU user"\n' >> "${PKG}/usr/lib/sysusers.d/${name}.conf"
+    printf 'm libvirt-qemu kvm\n' >> "${PKG}/usr/lib/sysusers.d/${name}.conf"
 
     install -Dm644 "${SRC}/libvirtd.conf" "${SRC}/qemu.conf" -t "${PKG}/etc/${name}/"
 
