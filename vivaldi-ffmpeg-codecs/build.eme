@@ -6,11 +6,11 @@ homepage="https://chromium.googlesource.com/chromium/third_party/ffmpeg"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=vivaldi-ffmpeg-codecs
-version=20261125+1
+version=20261201+1
 release=1
 
 _vivaldi_major_version=8.3
-commit=878e4c23c639a9ad862bf57852fbc6bb34f40c50
+commit=e9ffac384ab5bc6fc90015e04de23ee68ef92da3
 
 source="${name}-${version}.tar.gz::https://chromium.googlesource.com/chromium/third_party/ffmpeg/+archive/${commit}.tar.gz"
 IGNORE_CHECKSUM=yes
