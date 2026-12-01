@@ -3420,6 +3420,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/
 drwxr-xr-x root/root    usr/lib/node_modules/npm/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/.npmrc
 -rw-r--r-- root/root    usr/lib/node_modules/npm/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/bin/
 drwxr-xr-x root/root    usr/lib/node_modules/npm/bin/node-gyp-bin/
 -rwxr-xr-x root/root    usr/lib/node_modules/npm/bin/node-gyp-bin/node-gyp
@@ -3906,6 +3907,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/@npmcli/agent/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/@npmcli/agent/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/@npmcli/arborist/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/@npmcli/arborist/LICENSE.md
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/@npmcli/arborist/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/@npmcli/arborist/bin/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/@npmcli/arborist/bin/actual.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/@npmcli/arborist/bin/audit.js
@@ -3977,6 +3979,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/@npmcli/arborist/l
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/@npmcli/arborist/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/@npmcli/config/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/@npmcli/config/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/@npmcli/config/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/@npmcli/config/lib/
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/@npmcli/config/lib/definitions/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/@npmcli/config/lib/definitions/definition.js
@@ -4028,6 +4031,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/@npmcli/git/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/@npmcli/git/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/@npmcli/installed-package-contents/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/@npmcli/installed-package-contents/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/@npmcli/installed-package-contents/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/@npmcli/installed-package-contents/bin/
 -rwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/@npmcli/installed-package-contents/bin/index.js
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/@npmcli/installed-package-contents/lib/
@@ -4429,6 +4433,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/common-ancestor-pa
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/common-ancestor-path/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/cssesc/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/cssesc/LICENSE-MIT.txt
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/cssesc/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/cssesc/bin/
 -rwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/cssesc/bin/cssesc
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/cssesc/cssesc.js
@@ -4713,11 +4718,13 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/just-diff/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/just-diff/rollup.config.js
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmaccess/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmaccess/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmaccess/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmaccess/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmaccess/lib/index.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmaccess/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmdiff/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmdiff/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmdiff/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmdiff/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmdiff/lib/format-diff.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmdiff/lib/index.js
@@ -4727,6 +4734,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmdiff/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmdiff/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmexec/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmexec/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmexec/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmexec/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmexec/lib/file-exists.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmexec/lib/get-bin-from-manifest.js
@@ -4739,21 +4747,25 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmexec/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmexec/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmfund/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmfund/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmfund/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmfund/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmfund/lib/index.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmfund/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmorg/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmorg/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmorg/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmorg/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmorg/lib/index.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmorg/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmpack/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmpack/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmpack/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmpack/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmpack/lib/index.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmpack/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmpublish/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmpublish/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmpublish/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmpublish/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmpublish/lib/index.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmpublish/lib/provenance.js
@@ -4762,16 +4774,19 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmpublish/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmpublish/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmsearch/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmsearch/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmsearch/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmsearch/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmsearch/lib/index.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmsearch/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmteam/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmteam/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmteam/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmteam/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmteam/lib/index.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmteam/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmversion/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmversion/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmversion/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/libnpmversion/lib/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmversion/lib/commit.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/libnpmversion/lib/enforce-clean.js
@@ -4944,6 +4959,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/node-gyp/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/node-gyp/CODE_OF_CONDUCT.md
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/node-gyp/CONTRIBUTING.md
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/node-gyp/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/node-gyp/README.md
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/node-gyp/SECURITY.md
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/node-gyp/addon.gypi
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/node-gyp/bin/
@@ -4962,6 +4978,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/node-gyp/gyp/docs/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/node-gyp/gyp/docs/Hacking.md
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/node-gyp/gyp/docs/InputFormatReference.md
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/node-gyp/gyp/docs/LanguageSpecification.md
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/node-gyp/gyp/docs/README.md
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/node-gyp/gyp/docs/Testing.md
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/node-gyp/gyp/docs/UserDocumentation.md
 -rwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/node-gyp/gyp/gyp
@@ -5059,6 +5076,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/node-gyp/src/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/node-gyp/src/win_delay_load_hook.cc
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/nopt/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/nopt/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/nopt/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/nopt/bin/
 -rwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/nopt/bin/nopt.js
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/nopt/lib/
@@ -5137,6 +5155,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/p-map/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/p-map/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/pacote/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/pacote/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/pacote/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/pacote/bin/
 -rwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/pacote/bin/index.js
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/pacote/lib/
@@ -5243,6 +5262,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/promzard/lib/
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/qrcode-terminal/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/qrcode-terminal/.travis.yml
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/qrcode-terminal/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/qrcode-terminal/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/qrcode-terminal/bin/
 -rwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/qrcode-terminal/bin/qrcode-terminal.js
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/qrcode-terminal/example/
@@ -5289,6 +5309,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/safer-buffer/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/safer-buffer/tests.js
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/semver/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/semver/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/semver/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/semver/bin/
 -rwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/semver/bin/semver.js
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/semver/classes/
@@ -5330,6 +5351,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/semver/internal/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/semver/internal/lrucache.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/semver/internal/parse-options.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/semver/internal/re.js
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/semver/internal/trim-comparator-whitespace.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/semver/package.json
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/semver/preload.js
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/semver/range.bnf
@@ -5755,6 +5777,7 @@ drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/walk-up-path/dist/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/walk-up-path/package.json
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/which/
 -rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/which/LICENSE
+-rw-r--r-- root/root    usr/lib/node_modules/npm/node_modules/which/README.md
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/which/bin/
 -rwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/which/bin/which.js
 drwxr-xr-x root/root    usr/lib/node_modules/npm/node_modules/which/lib/
