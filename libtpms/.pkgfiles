@@ -9,9 +9,9 @@ drwxr-xr-x root/root    usr/include/libtpms/
 -rw-r--r-- root/root    usr/include/libtpms/tpm_types.h
 drwxr-xr-x root/root    usr/lib/
 -rw-r--r-- root/root    usr/lib/libtpms.a
-lrwxrwxrwx root/root    usr/lib/libtpms.so -> libtpms.so.0.10.2
-lrwxrwxrwx root/root    usr/lib/libtpms.so.0 -> libtpms.so.0.10.2
--rwxr-xr-x root/root    usr/lib/libtpms.so.0.10.2
+lrwxrwxrwx root/root    usr/lib/libtpms.so -> libtpms.so.0.10.3
+lrwxrwxrwx root/root    usr/lib/libtpms.so.0 -> libtpms.so.0.10.3
+-rwxr-xr-x root/root    usr/lib/libtpms.so.0.10.3
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/libtpms.pc
 drwxr-xr-x root/root    usr/share/
