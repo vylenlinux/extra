@@ -1,0 +1,17 @@
+--- a/lib/SPIRV/libSPIRV/SPIRVOpCode.h
++++ b/lib/SPIRV/libSPIRV/SPIRVOpCode.h
+@@ -45,6 +45,15 @@
+ #include "spirv_internal.hpp"
+ #include <string>
+
++// Compatibility with older SPIRV-Headers versions.
++namespace spv {
++static constexpr Op OpSubgroupBitcastShuffleINTEL = static_cast<Op>(6208);
++static constexpr Capability CapabilitySubgroupBitcastShuffleINTEL =
++    static_cast<Capability>(6207);
++static constexpr Capability CapabilityBFloat16ArithmeticEXT =
++    static_cast<Capability>(6226);
++} // namespace spv
++
+ using namespace spv;
+ namespace SPIRV {
