@@ -10,3 +10,4 @@ strip_prefix = "%(name)-"
 
 [version.filter]
 include = ['^%(name)-.*$']
+exclude = ['^%(name)-.*RC.*$']
