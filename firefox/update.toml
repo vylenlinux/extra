@@ -5,10 +5,11 @@ provider = "github"
 owner = "mozilla-%(name)"
 repo = "%(name)"
 
-[version.filter]
-include = ['^FIREFOX_[0-9]+(?:_[0-9]+){1,3}_RELEASE$']
-
 [version.normalize]
 strip_prefix = "FIREFOX_"
-strip_suffix = "_RELEASE"
+strip_suffix = "_BUILD*"
+remove = ["_RELEASE"]
 replace = { "_" = "." }
+
+[version.filter]
+include = ['^FIREFOX_[0-9]+(?:_[0-9]+)+(?:_RELEASE|_BUILD[0-9]+)$']
