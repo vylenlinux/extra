@@ -6,7 +6,7 @@ homepage="https://github.com/ebiggers/libdeflate"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libdeflate
-version=1.26
+version=1.27
 release=1
 source="https://github.com/ebiggers/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
@@ -16,6 +16,7 @@ build() {
         -DCMAKE_INSTALL_LIBDIR=lib \
         -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
+        -DLIBDEFLATE_BUILD_STATIC_LIB=OFF \
         -Wno-author
 
     cmake --build build
