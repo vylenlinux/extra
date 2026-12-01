@@ -2,11 +2,11 @@
 
 # shellcheck disable=SC2034
 description="A library for Linux that makes using posix capabilities easy"
-homepage="https://people.redhat.com/sgrubb/libcap-ng/"
+homepage="https://github.com/stevegrubb/libcap-ng/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libcap-ng
-version=0.9.6
+version=1.0
 release=1
 source="https://github.com/stevegrubb/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
@@ -23,9 +23,11 @@ build() {
         --sysconfdir=/etc \
         --mandir=/usr/share/man \
         --infodir=/usr/share/info \
+        \
+        --enable-static=no \
+        \
         --without-python \
-        --without-python3 \
-        --enable-static=no
+        --without-python3
 
     make
     make DESTDIR="${PKG}" install
