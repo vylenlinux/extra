@@ -6,7 +6,7 @@ homepage="https://docutils.sourceforge.io/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-docutils
-version=0.23
+version=0.23.1
 release=1
 source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/d/docutils/docutils-${version}.tar.gz"
 
@@ -15,7 +15,7 @@ build() {
     cd "docutils-${version}"
 
     # Remove include list https://github.com/pypa/wheel/issues/92
-    sed -i '/^include =/,/]/d' pyproject.toml
+    sed '/^include =/,/]/d' -i pyproject.toml
 
     python3 -m build \
         --wheel \
