@@ -50,6 +50,10 @@ drwxr-xr-x root/root    usr/include/PySide6/QtOpenGL/
 -rw-r--r-- root/root    usr/include/PySide6/QtOpenGL/pyside6_qtopengl_python.h
 drwxr-xr-x root/root    usr/include/PySide6/QtOpenGLWidgets/
 -rw-r--r-- root/root    usr/include/PySide6/QtOpenGLWidgets/pyside6_qtopenglwidgets_python.h
+drwxr-xr-x root/root    usr/include/PySide6/QtPdf/
+-rw-r--r-- root/root    usr/include/PySide6/QtPdf/pyside6_qtpdf_python.h
+drwxr-xr-x root/root    usr/include/PySide6/QtPdfWidgets/
+-rw-r--r-- root/root    usr/include/PySide6/QtPdfWidgets/pyside6_qtpdfwidgets_python.h
 drwxr-xr-x root/root    usr/include/PySide6/QtPositioning/
 -rw-r--r-- root/root    usr/include/PySide6/QtPositioning/pyside6_qtpositioning_python.h
 drwxr-xr-x root/root    usr/include/PySide6/QtPrintSupport/
@@ -92,6 +96,12 @@ drwxr-xr-x root/root    usr/include/PySide6/QtUiTools/
 -rw-r--r-- root/root    usr/include/PySide6/QtUiTools/pyside6_qtuitools_python.h
 drwxr-xr-x root/root    usr/include/PySide6/QtWebChannel/
 -rw-r--r-- root/root    usr/include/PySide6/QtWebChannel/pyside6_qtwebchannel_python.h
+drwxr-xr-x root/root    usr/include/PySide6/QtWebEngineCore/
+-rw-r--r-- root/root    usr/include/PySide6/QtWebEngineCore/pyside6_qtwebenginecore_python.h
+drwxr-xr-x root/root    usr/include/PySide6/QtWebEngineQuick/
+-rw-r--r-- root/root    usr/include/PySide6/QtWebEngineQuick/pyside6_qtwebenginequick_python.h
+drwxr-xr-x root/root    usr/include/PySide6/QtWebEngineWidgets/
+-rw-r--r-- root/root    usr/include/PySide6/QtWebEngineWidgets/pyside6_qtwebenginewidgets_python.h
 drwxr-xr-x root/root    usr/include/PySide6/QtWebSockets/
 -rw-r--r-- root/root    usr/include/PySide6/QtWebSockets/pyside6_qtwebsockets_python.h
 drwxr-xr-x root/root    usr/include/PySide6/QtWidgets/
@@ -232,12 +242,12 @@ drwxr-xr-x root/root    usr/lib/cmake/Shiboken6Tools/
 lrwxrwxrwx root/root    usr/lib/libpyside6.cpython-315-x86_64-linux-gnu.so -> libpyside6.cpython-315-x86_64-linux-gnu.so.6.12
 -rwxr-xr-x root/root    usr/lib/libpyside6.cpython-315-x86_64-linux-gnu.so.6.12
 lrwxrwxrwx root/root    usr/lib/libpyside6qml.cpython-315-x86_64-linux-gnu.so -> libpyside6qml.cpython-315-x86_64-linux-gnu.so.6.12
-lrwxrwxrwx root/root    usr/lib/libpyside6qml.cpython-315-x86_64-linux-gnu.so.6.12 -> libpyside6qml.cpython-315-x86_64-linux-gnu.so.6.12.0
--rwxr-xr-x root/root    usr/lib/libpyside6qml.cpython-315-x86_64-linux-gnu.so.6.12.0
+lrwxrwxrwx root/root    usr/lib/libpyside6qml.cpython-315-x86_64-linux-gnu.so.6.12 -> libpyside6qml.cpython-315-x86_64-linux-gnu.so.6.12.1
+-rwxr-xr-x root/root    usr/lib/libpyside6qml.cpython-315-x86_64-linux-gnu.so.6.12.1
 -rw-r--r-- root/root    usr/lib/libpyside6remoteobjects.a
 lrwxrwxrwx root/root    usr/lib/libshiboken6.cpython-315-x86_64-linux-gnu.so -> libshiboken6.cpython-315-x86_64-linux-gnu.so.6.12
-lrwxrwxrwx root/root    usr/lib/libshiboken6.cpython-315-x86_64-linux-gnu.so.6.12 -> libshiboken6.cpython-315-x86_64-linux-gnu.so.6.12.0
--rwxr-xr-x root/root    usr/lib/libshiboken6.cpython-315-x86_64-linux-gnu.so.6.12.0
+lrwxrwxrwx root/root    usr/lib/libshiboken6.cpython-315-x86_64-linux-gnu.so.6.12 -> libshiboken6.cpython-315-x86_64-linux-gnu.so.6.12.1
+-rwxr-xr-x root/root    usr/lib/libshiboken6.cpython-315-x86_64-linux-gnu.so.6.12.1
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/pyside6.pc
 -rw-r--r-- root/root    usr/lib/pkgconfig/shiboken6.pc
@@ -294,6 +304,10 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtAsyncio/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/QtOpenGL.pyi
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtOpenGLWidgets.cpython-315-x86_64-linux-gnu.so
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/QtOpenGLWidgets.pyi
+-rwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtPdf.cpython-315-x86_64-linux-gnu.so
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/QtPdf.pyi
+-rwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtPdfWidgets.cpython-315-x86_64-linux-gnu.so
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/QtPdfWidgets.pyi
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtPositioning.cpython-315-x86_64-linux-gnu.so
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/QtPositioning.pyi
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtPrintSupport.cpython-315-x86_64-linux-gnu.so
@@ -338,15 +352,23 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtAsyncio/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/QtUiTools.pyi
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtWebChannel.cpython-315-x86_64-linux-gnu.so
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/QtWebChannel.pyi
+-rwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtWebEngineCore.cpython-315-x86_64-linux-gnu.so
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/QtWebEngineCore.pyi
+-rwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtWebEngineQuick.cpython-315-x86_64-linux-gnu.so
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/QtWebEngineQuick.pyi
+-rwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtWebEngineWidgets.cpython-315-x86_64-linux-gnu.so
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/QtWebEngineWidgets.pyi
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtWebSockets.cpython-315-x86_64-linux-gnu.so
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/QtWebSockets.pyi
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtWidgets.cpython-315-x86_64-linux-gnu.so
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/QtWidgets.pyi
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/QtXml.cpython-315-x86_64-linux-gnu.so
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/QtXml.pyi
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/__feature__.pyi
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/__init__.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/_config.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/_git_pyside_version.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/py.typed
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/PySide6/support/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/support/__init__.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/PySide6/support/auto_property_helper.py
@@ -388,6 +410,7 @@ drwxr-xr-x root/root    usr/share/PySide6/doc/
 -rw-r--r-- root/root    usr/share/PySide6/doc/qtqml.rst
 -rw-r--r-- root/root    usr/share/PySide6/doc/qtquicktest.rst
 -rw-r--r-- root/root    usr/share/PySide6/doc/qtuitools.rst
+-rw-r--r-- root/root    usr/share/PySide6/doc/qtwebenginecore.rst
 drwxr-xr-x root/root    usr/share/PySide6/glue/
 -rw-r--r-- root/root    usr/share/PySide6/glue/qtcharts.cpp
 -rw-r--r-- root/root    usr/share/PySide6/glue/qtcore.cpp
@@ -410,6 +433,7 @@ drwxr-xr-x root/root    usr/share/PySide6/glue/
 -rw-r--r-- root/root    usr/share/PySide6/glue/qtstatemachine.cpp
 -rw-r--r-- root/root    usr/share/PySide6/glue/qttest.cpp
 -rw-r--r-- root/root    usr/share/PySide6/glue/qtuitools.cpp
+-rw-r--r-- root/root    usr/share/PySide6/glue/qtwebenginecore.cpp
 -rw-r--r-- root/root    usr/share/PySide6/glue/qtwidgets.cpp
 -rw-r--r-- root/root    usr/share/PySide6/glue/qtxml.cpp
 drwxr-xr-x root/root    usr/share/PySide6/typesystems/
@@ -475,6 +499,8 @@ drwxr-xr-x root/root    usr/share/PySide6/typesystems/glue/
 -rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_opengl_modifications4_5_core.xml
 -rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_opengl_modifications_va.xml
 -rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_openglwidgets.xml
+-rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_pdf.xml
+-rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_pdfwidgets.xml
 -rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_positioning.xml
 -rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_printsupport.xml
 -rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_printsupport_common.xml
@@ -497,6 +523,9 @@ drwxr-xr-x root/root    usr/share/PySide6/typesystems/glue/
 -rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_texttospeech.xml
 -rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_uitools.xml
 -rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_webchannel.xml
+-rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_webenginecore.xml
+-rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_webenginequick.xml
+-rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_webenginewidgets.xml
 -rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_websockets.xml
 -rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_widgets.xml
 -rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_widgets_common.xml
