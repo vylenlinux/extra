@@ -11,8 +11,8 @@ drwxr-xr-x root/root    usr/lib/kf6/kauth/
 -rwxr-xr-x root/root    usr/lib/kf6/kauth/discretegpuhelper
 -rwxr-xr-x root/root    usr/lib/kf6/kauth/wakeupsourcehelper
 lrwxrwxrwx root/root    usr/lib/libpowerdevilcore.so -> libpowerdevilcore.so.2
-lrwxrwxrwx root/root    usr/lib/libpowerdevilcore.so.2 -> libpowerdevilcore.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libpowerdevilcore.so.6.8.3
+lrwxrwxrwx root/root    usr/lib/libpowerdevilcore.so.2 -> libpowerdevilcore.so.6.8.4
+-rwxr-xr-x root/root    usr/lib/libpowerdevilcore.so.6.8.4
 -rwxr-xr-x root/root    usr/lib/org_kde_powerdevil
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
@@ -550,6 +550,7 @@ drwxr-xr-x root/root    usr/share/locale/sq/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sq/LC_MESSAGES/powerdevil.mo
 drwxr-xr-x root/root    usr/share/locale/sr/
 drwxr-xr-x root/root    usr/share/locale/sr/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/kcm_mobile_power.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/kcm_powerdevilprofilesconfig.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/plasma_applet_org.kde.plasma.battery.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/plasma_applet_org.kde.plasma.brightness.mo
@@ -557,6 +558,7 @@ drwxr-xr-x root/root    usr/share/locale/sr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/powerdevil.mo
 drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/
 drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/kcm_mobile_power.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/kcm_powerdevilprofilesconfig.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/plasma_applet_org.kde.plasma.battery.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/plasma_applet_org.kde.plasma.brightness.mo
@@ -564,6 +566,7 @@ drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/powerdevil.mo
 drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/
 drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kcm_mobile_power.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kcm_powerdevilprofilesconfig.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/plasma_applet_org.kde.plasma.battery.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/plasma_applet_org.kde.plasma.brightness.mo
@@ -571,6 +574,7 @@ drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/powerdevil.mo
 drwxr-xr-x root/root    usr/share/locale/sr@latin/
 drwxr-xr-x root/root    usr/share/locale/sr@latin/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/kcm_mobile_power.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/kcm_powerdevilprofilesconfig.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/plasma_applet_org.kde.plasma.battery.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/plasma_applet_org.kde.plasma.brightness.mo

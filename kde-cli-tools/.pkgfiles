@@ -818,6 +818,9 @@ drwxr-xr-x root/root    usr/share/locale/zh_TW/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/zh_TW/LC_MESSAGES/kstart.mo
 -rw-r--r-- root/root    usr/share/locale/zh_TW/LC_MESSAGES/plasma-open-settings.mo
 drwxr-xr-x root/root    usr/share/man/
+drwxr-xr-x root/root    usr/share/man/ar/
+drwxr-xr-x root/root    usr/share/man/ar/man1/
+-rw-r--r-- root/root    usr/share/man/ar/man1/kdesu.1.gz
 drwxr-xr-x root/root    usr/share/man/ca/
 drwxr-xr-x root/root    usr/share/man/ca/man1/
 -rw-r--r-- root/root    usr/share/man/ca/man1/kdesu.1.gz
