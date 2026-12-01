@@ -1,5 +1,5 @@
 a7bee196dec5164e08f4a012850e24f653df7a5f746caad1ed9c9039ed7b605c  10-nvidia-drm-outputclass.conf
-38fbb29efc1fa400bed43deda6049ce9a0f3a18756986ea54d694631a58ba9b9  nvidia-open-620.73.04.run
+b2b88225cf80d0b958cf5bfad74a78766eb848c801fdf11aee26ad1deed35c68  nvidia-open-620.85.02.run
 781cd65e65c451cd086ad897ddb454e1d95bdc147f025ce718e624aa714d503a  nvidia-utils.conf
 c7013fa8622fc5068839a86989ae28195de7c34009332627726ed65ffc798981  systemd-homed-override.conf
 02e29192ce9a201084d40970527ebcc10c7299a165aefe8c96410c8db31ba633  systemd-suspend-override.conf
