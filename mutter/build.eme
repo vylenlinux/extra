@@ -6,7 +6,7 @@ homepage="https://gitlab.gnome.org/GNOME/mutter"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mutter
-version=51.1
+version=51.2
 release=1
 source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
 
