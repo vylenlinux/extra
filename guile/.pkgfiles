@@ -67,6 +67,7 @@ drwxr-xr-x root/root    usr/include/guile/3.0/libguile/
 -rw-r--r-- root/root    usr/include/guile/3.0/libguile/iselect.h
 -rw-r--r-- root/root    usr/include/guile/3.0/libguile/jit.h
 -rw-r--r-- root/root    usr/include/guile/3.0/libguile/keywords.h
+-rw-r--r-- root/root    usr/include/guile/3.0/libguile/linux.h
 -rw-r--r-- root/root    usr/include/guile/3.0/libguile/list.h
 -rw-r--r-- root/root    usr/include/guile/3.0/libguile/load.h
 -rw-r--r-- root/root    usr/include/guile/3.0/libguile/loader.h
@@ -100,6 +101,7 @@ drwxr-xr-x root/root    usr/include/guile/3.0/libguile/
 -rw-r--r-- root/root    usr/include/guile/3.0/libguile/scmsigs.h
 -rw-r--r-- root/root    usr/include/guile/3.0/libguile/script.h
 -rw-r--r-- root/root    usr/include/guile/3.0/libguile/setjump-win.h
+-rw-r--r-- root/root    usr/include/guile/3.0/libguile/setjump.h
 -rw-r--r-- root/root    usr/include/guile/3.0/libguile/simpos.h
 -rw-r--r-- root/root    usr/include/guile/3.0/libguile/smob.h
 -rw-r--r-- root/root    usr/include/guile/3.0/libguile/snarf.h
@@ -148,6 +150,7 @@ drwxr-xr-x root/root    usr/lib/guile/3.0/ccache/ice-9/
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/ice-9/boot-9.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/ice-9/buffered-input.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/ice-9/calling.go
+-rw-r--r-- root/root    usr/lib/guile/3.0/ccache/ice-9/colors.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/ice-9/command-line.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/ice-9/common-list.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/ice-9/control.go
@@ -419,9 +422,14 @@ drwxr-xr-x root/root    usr/lib/guile/3.0/ccache/srfi/srfi-171/
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/srfi/srfi-197.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/srfi/srfi-2.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/srfi/srfi-207.go
+drwxr-xr-x root/root    usr/lib/guile/3.0/ccache/srfi/srfi-207/
+-rw-r--r-- root/root    usr/lib/guile/3.0/ccache/srfi/srfi-207/internal.go
+-rw-r--r-- root/root    usr/lib/guile/3.0/ccache/srfi/srfi-235.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/srfi/srfi-244.go
+-rw-r--r-- root/root    usr/lib/guile/3.0/ccache/srfi/srfi-253.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/srfi/srfi-26.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/srfi/srfi-27.go
+-rw-r--r-- root/root    usr/lib/guile/3.0/ccache/srfi/srfi-273.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/srfi/srfi-28.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/srfi/srfi-31.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/srfi/srfi-34.go
@@ -478,6 +486,7 @@ drwxr-xr-x root/root    usr/lib/guile/3.0/ccache/system/base/types/
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/system/foreign-library.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/system/foreign-object.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/system/foreign.go
+-rw-r--r-- root/root    usr/lib/guile/3.0/ccache/system/linux.go
 drwxr-xr-x root/root    usr/lib/guile/3.0/ccache/system/repl/
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/system/repl/command.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/system/repl/common.go
@@ -523,22 +532,15 @@ drwxr-xr-x root/root    usr/lib/guile/3.0/ccache/web/server/
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/web/server/http.go
 -rw-r--r-- root/root    usr/lib/guile/3.0/ccache/web/uri.go
 drwxr-xr-x root/root    usr/lib/guile/3.0/extensions/
-lrwxrwxrwx root/root    usr/lib/guile/3.0/extensions/guile-readline.so -> guile-readline.so.0.0.0
-lrwxrwxrwx root/root    usr/lib/guile/3.0/extensions/guile-readline.so.0 -> guile-readline.so.0.0.0
--rwxr-xr-x root/root    usr/lib/guile/3.0/extensions/guile-readline.so.0.0.0
-lrwxrwxrwx root/root    usr/lib/libguile-3.0.so -> libguile-3.0.so.1.7.1
-lrwxrwxrwx root/root    usr/lib/libguile-3.0.so.1 -> libguile-3.0.so.1.7.1
--rwxr-xr-x root/root    usr/lib/libguile-3.0.so.1.7.1
+-rwxr-xr-x root/root    usr/lib/guile/3.0/extensions/guile-readline.so
+lrwxrwxrwx root/root    usr/lib/libguile-3.0.so -> libguile-3.0.so.1.8.0
+lrwxrwxrwx root/root    usr/lib/libguile-3.0.so.1 -> libguile-3.0.so.1.8.0
+-rwxr-xr-x root/root    usr/lib/libguile-3.0.so.1.8.0
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/guile-3.0.pc
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/aclocal/
 -rw-r--r-- root/root    usr/share/aclocal/guile.m4
-drwxr-xr-x root/root    usr/share/gdb/
-drwxr-xr-x root/root    usr/share/gdb/auto-load/
-drwxr-xr-x root/root    usr/share/gdb/auto-load/usr/
-drwxr-xr-x root/root    usr/share/gdb/auto-load/usr/lib/
--rw-r--r-- root/root    usr/share/gdb/auto-load/usr/lib/libguile-3.0.so.1.7.1-gdb.scm
 drwxr-xr-x root/root    usr/share/guile/
 drwxr-xr-x root/root    usr/share/guile/3.0/
 -rw-r--r-- root/root    usr/share/guile/3.0/guile-procedures.txt
@@ -550,6 +552,7 @@ drwxr-xr-x root/root    usr/share/guile/3.0/ice-9/
 -rw-r--r-- root/root    usr/share/guile/3.0/ice-9/boot-9.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/ice-9/buffered-input.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/ice-9/calling.scm
+-rw-r--r-- root/root    usr/share/guile/3.0/ice-9/colors.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/ice-9/command-line.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/ice-9/common-list.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/ice-9/control.scm
@@ -828,12 +831,16 @@ drwxr-xr-x root/root    usr/share/guile/3.0/srfi/srfi-171/
 -rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-2.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-207.scm
 drwxr-xr-x root/root    usr/share/guile/3.0/srfi/srfi-207/
+-rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-207/internal.scm
 drwxr-xr-x root/root    usr/share/guile/3.0/srfi/srfi-207/upstream/
 -rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-207/upstream/base64.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-207/upstream/bytestrings-impl.scm
+-rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-235.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-244.scm
+-rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-253.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-26.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-27.scm
+-rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-273.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-28.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-31.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/srfi/srfi-34.scm
@@ -902,6 +909,7 @@ drwxr-xr-x root/root    usr/share/guile/3.0/system/base/types/
 -rw-r--r-- root/root    usr/share/guile/3.0/system/foreign-library.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/system/foreign-object.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/system/foreign.scm
+-rw-r--r-- root/root    usr/share/guile/3.0/system/linux.scm
 drwxr-xr-x root/root    usr/share/guile/3.0/system/repl/
 -rw-r--r-- root/root    usr/share/guile/3.0/system/repl/command.scm
 -rw-r--r-- root/root    usr/share/guile/3.0/system/repl/common.scm
@@ -963,4 +971,8 @@ drwxr-xr-x root/root    usr/share/info/
 -rw-r--r-- root/root    usr/share/info/r5rs.info.gz
 drwxr-xr-x root/root    usr/share/man/
 drwxr-xr-x root/root    usr/share/man/man1/
+-rw-r--r-- root/root    usr/share/man/man1/guild.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/guile-config.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/guile-snarf.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/guile-tools.1.gz
 -rw-r--r-- root/root    usr/share/man/man1/guile.1.gz
