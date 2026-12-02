@@ -6,7 +6,7 @@ homepage="https://www.gnupg.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libgpg-error
-version=1.61
+version=1.62
 release=1
 source="https://www.gnupg.org/ftp/gcrypt/${name}/${name}-${version}.tar.bz2"
 
@@ -15,14 +15,13 @@ build() {
     cd "${name}-${version}"
 
     # allow building with gawk-5.0
-    sed -i 's/namespace/pkg_&/' \
+    sed 's/namespace/pkg_&/' -i \
         src/Makefile.am \
         src/Makefile.in \
         src/mkstrtable.awk
 
     ./configure \
         --prefix=/usr \
-        --disable-nls \
         --enable-install-gpg-error-config
 
     make

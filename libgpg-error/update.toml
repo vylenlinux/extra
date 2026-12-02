@@ -1,5 +1,6 @@
 name = "libgpg-error"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "libgpg-error"
+[ftp]
+url = "https://www.gnupg.org/ftp/gcrypt/%(name)/"
+filename = "%(name)-%(version).tar.bz2"
