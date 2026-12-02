@@ -6,12 +6,11 @@ homepage="https://github.com/google/libphonenumber"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libphonenumber
-version=9.0.44
+version=9.0.45
 release=1
 
 source="https://github.com/google/${name}/archive/v${version}/${name}-${version}.tar.gz
     0001-Use-find_package-for-protobuf.patch
-    0002-Remove-Werror.patch
     0003-Fix-BUILD_STATIC_LIB-OFF.patch"
 
 build() {
@@ -19,7 +18,6 @@ build() {
     cd "${name}-${version}"
 
     patch -Np1 -i "${SRC}/0001-Use-find_package-for-protobuf.patch"
-    patch -Np1 -i "${SRC}/0002-Remove-Werror.patch"
     patch -Np1 -i "${SRC}/0003-Fix-BUILD_STATIC_LIB-OFF.patch"
 
     # shellcheck disable=SC2153
