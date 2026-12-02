@@ -6,7 +6,7 @@ homepage="https://w1.fi"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wpa_supplicant
-version=2.12
+version=2.12.1
 release=1
 
 source="https://w1.fi/releases/${name}-${version}.tar.gz

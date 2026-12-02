@@ -1,5 +1,6 @@
 name = "wpa_supplicant"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "wpa-supplicant"
+[ftp]
+url = "https://w1.fi/releases/"
+filename = "%(name)-%(version).tar.gz"
