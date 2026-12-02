@@ -1,15 +1,8 @@
 name = "firefox"
-provider = "github"
+provider = "html"
 
-[source]
-owner = "mozilla-%(name)"
-repo = "%(name)"
-
-[version.normalize]
-strip_prefix = "FIREFOX_"
-strip_suffix = "_BUILD*"
-remove = ["_RELEASE"]
-replace = { "_" = "." }
-
-[version.filter]
-include = ['^FIREFOX_[0-9]+(?:_[0-9]+)+(?:_RELEASE|_BUILD[0-9]+)$']
+[html]
+url = "https://archive.mozilla.org/pub/%(name)/releases/"
+selector = 'a[href^="/pub/%(name)/releases/"]'
+attribute = "href"
+version_regex = '^/pub/%(name)/releases/([0-9]+(?:\.[0-9]+)*)/$'
