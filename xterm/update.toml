@@ -2,5 +2,5 @@ name = "xterm"
 provider = "ftp"
 
 [ftp]
-url = "http://invisible-mirror.net/archives/%(name)/"
+url = "https://invisible-island.net/archives/%(name)/"
 filename = "%(name)-%(version).tgz"

@@ -6,10 +6,10 @@ homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xterm
-version=412
+version=413
 release=1
 
-source="http://invisible-mirror.net/archives/${name}/${name}-${version}.tgz
+source="https://invisible-island.net/archives/${name}/${name}-${version}.tgz
     XTerm"
 
 build() {
