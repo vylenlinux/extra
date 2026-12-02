@@ -3,5 +3,5 @@ brotli
 dbus-python
 json-glib
 libsoup
+libstemmer
 python3-tappy
-stemmer
