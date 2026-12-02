@@ -6,7 +6,7 @@ homepage="https://github.com/jstedfast/gmime"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gmime3
-version=3.2.15
+version=3.2.16
 release=1
 source="https://github.com/jstedfast/gmime/archive/${version}/${name}-${version}.tar.gz"
 
@@ -19,7 +19,7 @@ build() {
 
     ./configure \
         --prefix=/usr \
-        --program-prefix=gmime3 \
+        --program-prefix="${name}" \
         \
         --enable-smime \
         --enable-gtk-doc \
