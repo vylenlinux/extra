@@ -5,9 +5,11 @@ libxcomposite
 minizip
 nodejs
 nss
+openh264
 pciutils
 python3-html5lib
 python3-six
 qt6-tools
 qt6-webchannel
+re2
 snappy

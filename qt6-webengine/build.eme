@@ -7,10 +7,9 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=qt6-webengine
 version=6.140.0
-release=1
-#source="${name}-${version}.tar.xz::https://download.qt.io/official_releases/qt/${version%.*}/${version}/submodules/qtwebengine-everywhere-src-${version}.tar.xz"
+release=2
 
-source="${name}-${version}.tar.xz::https://download.qt.io/development_releases/qtwebengine/${version}-beta2/qtwebengine-everywhere-src-${version}-beta2.tar.xz
+source="${name}-${version}.tar.xz::https://download.qt.io/official_releases/qtwebengine/${version%.*}/${version}/src/qtwebengine-everywhere-src-${version}.tar.xz
     ${name}-icu79.patch"
 
 build() {
@@ -24,24 +23,26 @@ build() {
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
         -DCMAKE_INSTALL_LIBEXECDIR=lib \
-        -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
+        -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_MESSAGE_LOG_LEVEL=STATUS \
         -DCMAKE_TOOLCHAIN_FILE=/usr/lib/cmake/Qt6/qt.toolchain.cmake \
-        -DQT_BUILD_EXAMPLES_BY_DEFAULT=OFF \
+        \
         -DQT_FEATURE_qtpdf_build=ON \
+        \
         -DQT_FEATURE_webengine_embedded_build=OFF \
         -DQT_FEATURE_webengine_ozone_x11=ON \
         -DQT_FEATURE_webengine_proprietary_codecs=ON \
-        -DQT_FEATURE_webengine_system_ffmpeg=OFF \
+        -DQT_FEATURE_webengine_system_ffmpeg=ON \
         -DQT_FEATURE_webengine_system_icu=ON \
-        -DQT_FEATURE_webengine_system_libvpx=OFF \
-        -DQT_FEATURE_webengine_system_minizip=OFF \
-        -DQT_FEATURE_webengine_system_re2=OFF \
-        -DINSTALL_GN=OFF \
-        -DINSTALL_PUBLICBINDIR=bin \
-        -DWARNINGS_ARE_ERRORS=OFF \
+        -DQT_FEATURE_webengine_system_libvpx=ON \
+        -DQT_FEATURE_webengine_system_minizip=ON \
+        -DQT_FEATURE_webengine_system_re2=ON \
+        -DQT_FEATURE_webengine_system_openh264=ON \
+        \
         -Wno-author
 
     cmake --build build
