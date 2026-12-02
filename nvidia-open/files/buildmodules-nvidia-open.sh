@@ -14,7 +14,26 @@ dkms_install() {
 }
 
 dkms_remove() {
-    dkms remove -m nvidia --all
+    for dir in /var/lib/dkms/nvidia/[0-9]*; do
+        [ -d "$dir" ] || continue
+
+        version="${dir##*/}"
+        printf 'dkms: removing nvidia/%s...\n' "${version}"
+
+        [ -e "${dir}/source" ] || {
+            printf "dkms: broken entry, deleting %s\n" "${dir}"
+            rm -rf -- "${dir}"
+
+            continue
+        }
+
+        dkms remove -m "nvidia/${version}" --all || {
+            printf "dkms: removal failed, deleting stale entry %s\n" "${dir}"
+            rm -rf -- "${dir}"
+        }
+    done
+
+    rmdir /var/lib/dkms/nvidia 2>/dev/null || :
 }
 
 case "${1}" in
