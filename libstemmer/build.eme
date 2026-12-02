@@ -9,7 +9,7 @@ name=libstemmer
 version=3.2.1
 release=1
 
-source="stemmer-${version}.tar.gz::https://github.com/snowballstem/snowball/archive/v${version}.tar.gz
+source="https://github.com/snowballstem/snowball/archive/v${version}/stemmer-${version}.tar.gz
     share.patch"
 
 build() {
