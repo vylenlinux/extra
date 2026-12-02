@@ -2,6 +2,6 @@ bash-completion
 itstool
 libfyaml
 libsoup2
+libstemmer
 libvips
 libxmlb
-stemmer
