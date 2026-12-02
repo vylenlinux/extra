@@ -1,4 +1,4 @@
-name = "stemmer"
+name = "libstemmer"
 provider = "github"
 
 [source]
