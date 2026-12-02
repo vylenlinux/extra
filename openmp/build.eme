@@ -6,7 +6,7 @@ homepage="https://openmp.llvm.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=openmp
-version=23.1.6
+version=23.1.7
 release=1
 source="llvm-${version}.tar.xz::https://github.com/llvm/llvm-project/releases/download/llvmorg-${version}/llvm-project-${version}.src.tar.xz"
 
@@ -21,7 +21,7 @@ build() {
         -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
-        -DLLVM_ENABLE_RUNTIMES=openmp \
+        -DLLVM_ENABLE_RUNTIMES="${name}" \
         -DLIBOMP_INSTALL_ALIASES=OFF \
         -Wno-author
 
