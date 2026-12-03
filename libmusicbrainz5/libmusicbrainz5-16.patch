@@ -20,5 +20,5 @@ index 68c04e3..f7439d3 100644
 +	DEPENDS make-c-interface cinterface.xml c-int-medium-defines.inc c-int-query-source.inc c-int-source-funcs.inc
 +                c-int-medium-source.inc c-int-release-defines.inc c-int-query-defines.inc c-int-release-source.inc
  )
- 
+
  ADD_CUSTOM_TARGET(src_gen DEPENDS mb5_c.h)

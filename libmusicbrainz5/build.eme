@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Library That Provides Access to the MusicBrainz Server"
 homepage="https://musicbrainz.org/doc/libmusicbrainz"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,21 +8,27 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=libmusicbrainz5
 version=5.1.0
 release=1
-source="https://github.com/metabrainz/libmusicbrainz/releases/download/release-$version/libmusicbrainz-$version.tar.gz
-	16.patch"
+
+source="${name}-${version}.tar.gz::https://github.com/metabrainz/libmusicbrainz/releases/download/release-${version}/libmusicbrainz-${version}.tar.gz
+    ${name}-5.patch
+    ${name}-16.patch
+    ${name}-19.patch"
 
 build() {
-	patch -d libmusicbrainz-$version -Np1 -i $SRC/16.patch
+    patch -d "libmusicbrainz-${version}" -Np1 -i "${SRC}/${name}-5.patch"
+    patch -d "libmusicbrainz-${version}" -Np1 -i "${SRC}/${name}-16.patch"
+    patch -d "libmusicbrainz-${version}" -Np1 -i "${SRC}/${name}-19.patch"
 
-	cmake -S libmusicbrainz-$version -B build -G Ninja \
-	        -DCMAKE_INSTALL_PREFIX=/usr \
-		-DCMAKE_INSTALL_LIBDIR=lib \
-		-DCMAKE_INSTALL_LIBEXECDIR=lib \
-		-DCMAKE_BUILD_TYPE=Release \
-		-DCMAKE_C_FLAGS_RELEASE="$CFLAGS" \
-		-DCMAKE_CXX_FLAGS_RELEASE="$CXXFLAGS" \
-		-Wno-author
-	cmake --build build
-	DESTDIR=$PKG cmake --install build
+    cmake -S "libmusicbrainz-${version}" -B build -G Ninja \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
+        \
+        -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
+        -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
+        -Wno-author
+
+    cmake --build build
+    DESTDIR="${PKG}" cmake --install build
 }
-
