@@ -1,8 +1,8 @@
-name = "phonon-qt6-vlc"
+name = "phonon-backend-vlc"
 provider = "html"
 
 [html]
-url = "https://download.kde.org/Attic/phonon/phonon-backend-vlc/"
+url = "https://download.kde.org/Attic/phonon/%(name)/"
 selector = "a[href]"
 attribute = "href"
 version_regex = '^([0-9]+\.[0-9]+(?:\.[0-9]+)?)/$'
