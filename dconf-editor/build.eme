@@ -1,0 +1,21 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="GSettings editor for GNOME"
+homepage="https://apps.gnome.org/DconfEditor/"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=dconf-editor
+version=49.0
+release=1
+
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/0b7681eb4415d1a57679634309c64fb683ea33c4.patch"
+
+build() {
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/0b7681eb4415d1a57679634309c64fb683ea33c4.patch"
+
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
