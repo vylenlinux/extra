@@ -1,0 +1,5 @@
+name = "eog"
+provider = "gnome"
+
+[source]
+package = "%(name)"

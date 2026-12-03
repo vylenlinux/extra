@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Eye of Gnome: An image viewing and cataloging program"
+homepage="https://gitlab.gnome.org/GNOME/eog"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=eog
+version=50.4
+release=1
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
