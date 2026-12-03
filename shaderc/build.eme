@@ -11,12 +11,15 @@ release=1
 
 source="https://github.com/google/${name}/archive/v${version}/${name}-${version}.tar.gz
     no-vk14.patch
+    no-static.patch
     build-version.inc.in"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
+
     patch -Np1 -i "${SRC}/no-vk14.patch"
+    patch -Np1 -i "${SRC}/no-static.patch"
 
     # de-vendor libs and disable git versioning
     sed '/examples/d;/third_party/d' -i CMakeLists.txt
@@ -28,20 +31,20 @@ build() {
         -e "s|%GLSLANG%|$(emerald info --field=installed glslang)|g" \
     "${SRC}/build-version.inc.in" > glslc/src/build-version.inc
 
-    sed -i -e "s|\$<TARGET_FILE:spirv-dis>|spirv-dis|" glslc/test/CMakeLists.txt
-
     cmake -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
         -DSHADERC_SKIP_TESTS=ON \
+        -DSHADERC_ENABLE_STATIC_INSTALL=OFF \
+        \
         -Dglslang_SOURCE_DIR:PATH=/usr/include/glslang \
+        \
         -Wno-author
 
     cmake --build build
     DESTDIR="${PKG}" cmake --install build
-
-    # Remove unused shaderc_static.pc
-    rm "${PKG}/usr/lib/pkgconfig/shaderc_static.pc"
 }
