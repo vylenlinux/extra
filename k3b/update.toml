@@ -1,0 +1,5 @@
+name = "k3b"
+provider = "kde"
+
+[kde]
+product = "gear"
