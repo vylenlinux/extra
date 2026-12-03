@@ -6,14 +6,18 @@ homepage="https://github.com/dkaraush/tlottie"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=tlottie
-version=1.0.6
+version=1.0.7
 release=1
-source="${name}-${version}.tar.gz::https://github.com/dkaraush/${name}/archive/refs/tags/v${version}.tar.gz"
+
+source="https://github.com/dkaraush/${name}/archive/v${version}/${name}-${version}.tar.gz
+    https://github.com/dkaraush/${name}/commit/a6cfeca0eced229de6d84cb545e207f846d326bd.patch"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
-    cargo fetch --locked
+
+    patch -Np1 -i "${SRC}/a6cfeca0eced229de6d84cb545e207f846d326bd.patch"
+    cargo fetch #--locked
 
     cargo build \
         --release \
@@ -21,5 +25,5 @@ build() {
         --features c-api
 
     install -Dm755 target/release/libtlottie.so -t "${PKG}/usr/lib/"
-    install -Dm644 include/tlottie.h -t "${PKG}/usr/include/"
+    install -Dm644 "include/${name}.h" -t "${PKG}/usr/include/"
 }
