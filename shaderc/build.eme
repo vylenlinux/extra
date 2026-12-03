@@ -10,7 +10,7 @@ version=2026.5
 release=2
 
 source="https://github.com/google/${name}/archive/v${version}/${name}-${version}.tar.gz
-    https://github.com/google/shaderc/commit/e6f0960eea846b86d66467ddc8c5c3663157ee68.patch
+    https://github.com/google/${name}/commit/e6f0960eea846b86d66467ddc8c5c3663157ee68.patch
     no-vk14.patch
     build-version.inc.in"
 
