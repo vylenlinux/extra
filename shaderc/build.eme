@@ -7,11 +7,11 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=shaderc
 version=2026.5
-release=1
+release=2
 
 source="https://github.com/google/${name}/archive/v${version}/${name}-${version}.tar.gz
+    https://github.com/google/shaderc/commit/e6f0960eea846b86d66467ddc8c5c3663157ee68.patch
     no-vk14.patch
-    no-static.patch
     build-version.inc.in"
 
 build() {
@@ -19,7 +19,7 @@ build() {
     cd "${name}-${version}"
 
     patch -Np1 -i "${SRC}/no-vk14.patch"
-    patch -Np1 -i "${SRC}/no-static.patch"
+    patch -Np1 -i "${SRC}/e6f0960eea846b86d66467ddc8c5c3663157ee68.patch"
 
     # de-vendor libs and disable git versioning
     sed '/examples/d;/third_party/d' -i CMakeLists.txt
@@ -39,7 +39,7 @@ build() {
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
         \
         -DSHADERC_SKIP_TESTS=ON \
-        -DSHADERC_ENABLE_STATIC_INSTALL=OFF \
+        -DSHADERC_ENABLE_STATIC=OFF \
         \
         -Dglslang_SOURCE_DIR:PATH=/usr/include/glslang \
         \
