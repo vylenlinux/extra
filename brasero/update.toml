@@ -1,0 +1,5 @@
+name = "brasero"
+provider = "gnome"
+
+[source]
+package = "%(name)"
