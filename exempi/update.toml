@@ -1,0 +1,5 @@
+name = "exempi"
+provider = "freedesktop"
+
+[source]
+project = "libopenraw/%(name)"
