@@ -1,0 +1,5 @@
+name = "kmix"
+provider = "kde"
+
+[kde]
+product = "gear"
