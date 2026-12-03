@@ -1,0 +1,21 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="A graphical directory tree analyzer"
+homepage="https://apps.gnome.org/Baobab/"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=baobab
+version=50.0
+release=1
+
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/40fa8bee96ab6ad1fdc7f865adab263febb3521b.patch"
+
+build() {
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/40fa8bee96ab6ad1fdc7f865adab263febb3521b.patch"
+
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}

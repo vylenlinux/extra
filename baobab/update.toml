@@ -1,0 +1,5 @@
+name = "baobab"
+provider = "gnome"
+
+[source]
+package = "%(name)"
