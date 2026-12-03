@@ -6,7 +6,7 @@ homepage="https://poppler.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=poppler-glib
-version=26.11.0
+version=26.12.0
 release=1
 source="https://poppler.freedesktop.org/poppler-${version}.tar.xz"
 
@@ -15,10 +15,13 @@ build() {
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
         -DCMAKE_INSTALL_LIBEXECDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
         -DTESTDATADIR="${PWD}/testfiles" \
+        \
         -DENABLE_UNSTABLE_API_ABI_HEADERS=OFF \
         -DENABLE_GPGME=OFF \
         -DENABLE_UTILS=OFF \
@@ -27,6 +30,7 @@ build() {
         -DENABLE_QT5=OFF \
         -DENABLE_QT6=OFF \
         -DENABLE_BOOST=OFF \
+        \
         -Wno-author
  
     cmake --build build
