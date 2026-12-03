@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="GObject based plugins engine"
 homepage="https://wiki.gnome.org/Projects/Libpeas"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,13 +8,16 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=libpeas
 version=2.2.1
 release=1
-source="https://gitlab.gnome.org/GNOME/libpeas/-/archive/$version/$name-$version.tar.gz"
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
-	vylen-meson $name-$version build \
-		-Dgtk_doc=false \
-		-Dgjs=false \
-		-Dlua51=false
-	meson compile -C build
-	DESTDIR=$PKG meson install --no-rebuild -C build
+    export CFLAGS="${CFLAGS} -Wno-error=undef"
+
+    vylen-meson "${name}-${version}" build \
+        -Dgtk_doc=false \
+        -Dgjs=false \
+        -Dlua51=false
+
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
