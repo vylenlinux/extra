@@ -1,0 +1,5 @@
+name = "libkcddb"
+provider = "kde"
+
+[kde]
+product = "gear"
