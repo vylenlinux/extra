@@ -1,0 +1,6 @@
+drwxr-xr-x root/root    usr/
+drwxr-xr-x root/root    usr/include/
+drwxr-xr-x root/root    usr/include/tinyasr/
+-rw-r--r-- root/root    usr/include/tinyasr/tinyasr.h
+drwxr-xr-x root/root    usr/lib/
+-rwxr-xr-x root/root    usr/lib/libtinyasr.so
