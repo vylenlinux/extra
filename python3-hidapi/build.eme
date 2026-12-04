@@ -1,0 +1,25 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="A Cython interface to the hidapi from signal11/hidapi"
+homepage="https://github.com/trezor/cython-hidapi"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=python3-hidapi
+version=0.15.0
+release=1
+source="${name}-${version}.tar.gz::https://pypi.org/packages/source/h/hidapi/hidapi-${version}.tar.gz"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "hidapi-${version}"
+
+    export HIDAPI_WITH_HIDRAW=1
+    export HIDAPI_SYSTEM_HIDAPI=1
+
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
+
+    python3 -m installer -d "${PKG}" .dist/*.whl
+}
