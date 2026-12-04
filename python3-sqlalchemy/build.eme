@@ -6,16 +6,17 @@ homepage="https://www.sqlalchemy.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-sqlalchemy
-version=2.1.9
+version=2.1.10
 release=1
 source="${name}-${version}.tar.gz::https://pypi.org/packages/source/s/sqlalchemy/sqlalchemy-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
     cd "sqlalchemy-${version}"
-    python3 setup.py build
 
-    python3 setup.py install \
-        --root="${PKG}" \
-        --skip-build
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
+
+    python3 -m installer -d "${PKG}" .dist/*.whl
 }
