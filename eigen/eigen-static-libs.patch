@@ -1,0 +1,76 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 36912bc..8b51781 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -62,6 +62,7 @@ option(EIGEN_LEAVE_TEST_IN_ALL_TARGET "Leaves tests in the all target, needed by
+ # Determine if we should build BLAS/LAPACK implementations.
+ option(EIGEN_BUILD_BLAS "Toggles the building of the Eigen Blas library" ${PROJECT_IS_TOP_LEVEL})
+ option(EIGEN_BUILD_LAPACK "Toggles the building of the included Eigen LAPACK library" ${PROJECT_IS_TOP_LEVEL})
++option(EIGEN_BUILD_STATIC_LIBS "Build static BLAS/LAPACK libraries" ON)
+ if (EIGEN_BUILD_BLAS OR EIGEN_BUILD_LAPACK)
+   # Determine if we should build shared libraries for BLAS/LAPACK on this platform.
+   if (NOT EIGEN_BUILD_SHARED_LIBS)
+diff --git a/bench/spbench/CMakeLists.txt b/bench/spbench/CMakeLists.txt
+index 75c36b0..ba549b1 100644
+--- a/bench/spbench/CMakeLists.txt
++++ b/bench/spbench/CMakeLists.txt
+@@ -1,9 +1,19 @@
+
+
+-set(BLAS_FOUND EIGEN_BUILD_BLAS)
+-set(LAPACK_FOUND EIGEN_BUILD_LAPACK)
+-set(BLAS_LIBRARIES eigen_blas_static)
+-set(LAPACK_LIBRARIES eigen_lapack_static)
++if(EIGEN_BUILD_STATIC_LIBS)
++  set(BLAS_FOUND EIGEN_BUILD_BLAS)
++  set(LAPACK_FOUND EIGEN_BUILD_LAPACK)
++  set(BLAS_LIBRARIES eigen_blas_static)
++  set(LAPACK_LIBRARIES eigen_lapack_static)
++elseif(EIGEN_BUILD_SHARED_LIBS)
++  set(BLAS_FOUND EIGEN_BUILD_BLAS)
++  set(LAPACK_FOUND EIGEN_BUILD_LAPACK)
++  set(BLAS_LIBRARIES eigen_blas)
++  set(LAPACK_LIBRARIES eigen_lapack)
++else()
++  set(BLAS_FOUND OFF)
++  set(LAPACK_FOUND OFF)
++endif()
+
+ set(SPARSE_LIBS "")
+
+diff --git a/blas/CMakeLists.txt b/blas/CMakeLists.txt
+index 45488d7..8cfa535 100644
+--- a/blas/CMakeLists.txt
++++ b/blas/CMakeLists.txt
+@@ -15,8 +15,10 @@ set(EigenBlas_SRCS  single.cpp double.cpp complex_single.cpp complex_double.cpp
+
+ set(EIGEN_BLAS_TARGETS "")
+
+-add_library(eigen_blas_static STATIC ${EigenBlas_SRCS})
+-list(APPEND EIGEN_BLAS_TARGETS eigen_blas_static)
++if(EIGEN_BUILD_STATIC_LIBS)
++  add_library(eigen_blas_static STATIC ${EigenBlas_SRCS})
++  list(APPEND EIGEN_BLAS_TARGETS eigen_blas_static)
++endif()
+
+ if (EIGEN_BUILD_SHARED_LIBS)
+   add_library(eigen_blas SHARED ${EigenBlas_SRCS} "eigen_blas.def")
+diff --git a/lapack/CMakeLists.txt b/lapack/CMakeLists.txt
+index d837fff..00d43b4 100644
+--- a/lapack/CMakeLists.txt
++++ b/lapack/CMakeLists.txt
+@@ -101,9 +101,11 @@ endif()
+
+ set(EIGEN_LAPACK_TARGETS "")
+
+-add_library(eigen_lapack_static STATIC ${EigenLapack_SRCS} ${ReferenceLapack_SRCS})
+-target_link_libraries(eigen_lapack_static  eigen_blas_static)
+-list(APPEND EIGEN_LAPACK_TARGETS eigen_lapack_static)
++if(EIGEN_BUILD_STATIC_LIBS)
++  add_library(eigen_lapack_static STATIC ${EigenLapack_SRCS} ${ReferenceLapack_SRCS})
++  target_link_libraries(eigen_lapack_static  eigen_blas_static)
++  list(APPEND EIGEN_LAPACK_TARGETS eigen_lapack_static)
++endif()
+
+ if (EIGEN_BUILD_SHARED_LIBS)
+   add_library(eigen_lapack SHARED ${EigenLapack_SRCS} ${EIGEN_LAPACK_DEF})

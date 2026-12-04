@@ -7,17 +7,26 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=eigen
 version=5.0.1
-release=1
-source="https://gitlab.com/libeigen/${name}/-/archive/$version/${name}-${version}.tar.gz"
+release=2
+
+source="https://gitlab.com/libeigen/${name}/-/archive/${version}/${name}-${version}.tar.gz
+    ${name}-static-libs.patch"
 
 build() {
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/${name}-static-libs.patch"
+
     cmake -S "${name}-${version}" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
         -DCMAKE_INSTALL_LIBEXECDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
+        -DEIGEN_BUILD_STATIC_LIBS=OFF \
+        \
         -Wno-author
 
     cmake --build build
