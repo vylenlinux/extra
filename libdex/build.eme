@@ -6,7 +6,7 @@ homepage="https://gitlab.gnome.org/GNOME/libdex"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libdex
-version=1.2.0
+version=1.2.1
 release=1
 source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
 

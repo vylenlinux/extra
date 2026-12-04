@@ -3,3 +3,6 @@ provider = "gnome"
 
 [source]
 package = "%(name)"
+
+[version.filter]
+exclude = ['.*\.alpha$']
