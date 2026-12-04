@@ -3,3 +3,13 @@ drwxr-xr-x root/root    usr/bin/
 -rwxr-xr-x root/root    usr/bin/vkcube
 -rwxr-xr-x root/root    usr/bin/vkcubepp
 -rwxr-xr-x root/root    usr/bin/vulkaninfo
+drwxr-xr-x root/root    usr/share/
+drwxr-xr-x root/root    usr/share/applications/
+-rw-r--r-- root/root    usr/share/applications/vkcube.desktop
+-rw-r--r-- root/root    usr/share/applications/vkcubepp.desktop
+drwxr-xr-x root/root    usr/share/icons/
+drwxr-xr-x root/root    usr/share/icons/hicolor/
+drwxr-xr-x root/root    usr/share/icons/hicolor/256x256/
+drwxr-xr-x root/root    usr/share/icons/hicolor/256x256/apps/
+-rw-r--r-- root/root    usr/share/icons/hicolor/256x256/apps/vkcube.png
+-rw-r--r-- root/root    usr/share/icons/hicolor/256x256/apps/vkcubepp.png
