@@ -1,5 +1,6 @@
 name = "python3-zstandard"
-provider = "pypi"
+provider = "github"
 
 [source]
-package = "zstandard"
+owner = "indygreg"
+repo = "python-zstandard"
