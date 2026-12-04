@@ -1,0 +1,5 @@
+name = "seahorse"
+provider = "gnome"
+
+[source]
+package = "%(name)"

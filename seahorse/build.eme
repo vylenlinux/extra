@@ -1,0 +1,23 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="GNOME application for managing PGP keys"
+homepage="https://wiki.gnome.org/Apps/Seahorse"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=seahorse
+version=47.0.1
+release=1
+
+source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/1f8b06631b01a069475f7826f1ed719647685ad8.patch
+    https://gitlab.gnome.org/GNOME/${name}/-/commit/aa68522cc696fa491ccfdff735b77bcf113168d0.patch"
+
+build() {
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/1f8b06631b01a069475f7826f1ed719647685ad8.patch"
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/aa68522cc696fa491ccfdff735b77bcf113168d0.patch"
+
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
