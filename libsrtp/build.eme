@@ -6,15 +6,12 @@ homepage="https://github.com/cisco/libsrtp"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libsrtp
-version=2.8.2
+version=2.8.3
 release=1
 source="https://github.com/cisco/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
-    # shellcheck disable=SC2164
-    cd "${name}-${version}"
-    ./configure --prefix=/usr
-
-    make
-    make DESTDIR="${PKG}" install
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
