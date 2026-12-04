@@ -1,5 +1,6 @@
 name = "mpg123"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "mpg123"
+[ftp]
+url = "https://mpg123.de/download/"
+filename = "%(name)-%(version).tar.bz2"
