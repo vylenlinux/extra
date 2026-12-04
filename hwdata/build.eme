@@ -6,7 +6,7 @@ homepage="https://github.com/vcrhonek/hwdata"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=hwdata
-version=0.413
+version=0.414
 release=1
 source="https://github.com/vcrhonek/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
@@ -16,8 +16,6 @@ build() {
 
     ./configure \
         --prefix=/usr \
-        --sysconfdir=/etc \
-        --datadir=/usr/share \
         --disable-blacklist
 
     make DESTDIR="${PKG}" install
