@@ -8,7 +8,6 @@ drwxr-xr-x root/root    usr/bin/
 drwxr-xr-x root/root    usr/include/
 -rw-r--r-- root/root    usr/include/lmdb.h
 drwxr-xr-x root/root    usr/lib/
--rw-r--r-- root/root    usr/lib/liblmdb.a
 lrwxrwxrwx root/root    usr/lib/liblmdb.so -> liblmdb.so.1.0
 lrwxrwxrwx root/root    usr/lib/liblmdb.so.1 -> liblmdb.so.1.0
 -rwxr-xr-x root/root    usr/lib/liblmdb.so.1.0

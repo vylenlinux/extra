@@ -6,15 +6,16 @@ homepage="https://git.openldap.org/openldap/openldap"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lmdb
-version=1.0.3
+version=1.0.4
 release=1
-source="${name}-${version}.tar.gz::https://git.openldap.org/openldap/openldap/-/archive/LMDB_${version}/openldap-LMDB_${version}.tar.gz"
+source="https://downloads.sourceforge.net/project/vylen/sources/${name}/${name}-${version}.tar.xz"
 
 build() {
     # shellcheck disable=SC2164
-    cd "openldap-LMDB_${version}/libraries/liblmdb"
-
+    cd "${name}-${version}/libraries/liblmdb"
     make
+
+    sed 's| liblmdb.a||' -i Makefile
     make prefix="${PKG}/usr" install
 
     install -Dm644 "${name}.pc" -t "${PKG}/usr/lib/pkgconfig/"
