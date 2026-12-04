@@ -1,0 +1,5 @@
+name = "file-roller"
+provider = "gnome"
+
+[source]
+package = "%(name)"
