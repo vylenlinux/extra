@@ -1,0 +1,6 @@
+name = "gmm"
+provider = "ftp"
+
+[ftp]
+url = "https://download.savannah.nongnu.org/releases/getfem/stable/"
+filename = "%(name)-%(version).tar.gz"
