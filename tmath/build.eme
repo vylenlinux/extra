@@ -1,0 +1,34 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="LaTeX math layout engine for Telegram Desktop, with C interface and Qt replay"
+homepage="https://github.com/desktop-app/tmath"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=tmath
+version=20261203+1
+release=1
+
+commit=07d318749f99f6fb876d94191fb816595eb32eb3
+source="https://github.com/desktop-app/${name}/archive/${commit}/${name}-${version}.tar.gz"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "${name}-${commit}"
+    cargo fetch --locked
+
+    cargo rustc \
+        -p "${name}-c" \
+        \
+        --release \
+        --frozen \
+        --crate-type cdylib
+
+    install -Dm755 target/release/libtmath_c.so -t "${PKG}/usr/lib/"
+	install -Dm644 "include/${name}.h" "${PKG}/usr/include/${name}/"
+	install -Dm644 replay/${name}_replay.cpp -t "${PKG}/usr/include/${name}/"
+	install -Dm644 replay/${name}_replay.h -t "${PKG}/usr/include/${name}/"
+	install -Dm644 "replay/${name}_fonts.qrc" -t "${PKG}/usr/include/${name}/"
+
+	mv replay/fonts -t "${PKG}/usr/include/${name}/"
+}
