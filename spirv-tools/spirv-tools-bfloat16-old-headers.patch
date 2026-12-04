@@ -1,0 +1,78 @@
+From: Vylen Linux Team <wonkru-dev@proton.me>
+Date: Fri, 04 Dec 2026 14:17:22 +0100
+Subject: [PATCH] spirv-tools: support older SPIR-V headers
+
+---
+diff -ruN a/source/val/spirv_capability_compat.h b/source/val/spirv_capability_compat.h
+--- a/source/val/spirv_capability_compat.h	1970-01-01 00:00:00.000000000 +0000
++++ b/source/val/spirv_capability_compat.h	2026-12-04 13:14:31.787717506 +0000
+@@ -0,0 +1,18 @@
++// Compatibility for SPIRV-Headers versions that predate the generated enum
++// member for SPV_EXT_bfloat16_arithmetic.
++#ifndef SOURCE_VAL_SPIRV_CAPABILITY_COMPAT_H_
++#define SOURCE_VAL_SPIRV_CAPABILITY_COMPAT_H_
++
++#include "spirv/unified1/spirv.hpp"
++
++namespace spvtools {
++namespace val {
++
++// SPV_EXT_bfloat16_arithmetic assigns BFloat16ArithmeticEXT the value 6226.
++constexpr spv::Capability kCapabilityBFloat16ArithmeticEXT =
++    static_cast<spv::Capability>(6226);
++
++}  // namespace val
++}  // namespace spvtools
++
++#endif  // SOURCE_VAL_SPIRV_CAPABILITY_COMPAT_H_
+diff -ruN a/source/val/validate_extensions.cpp b/source/val/validate_extensions.cpp
+--- a/source/val/validate_extensions.cpp	2026-11-24 15:16:05.000000000 +0000
++++ b/source/val/validate_extensions.cpp	2026-12-04 13:14:31.788386049 +0000
+@@ -30,6 +30,7 @@
+ #include "source/spirv_constant.h"
+ #include "source/table2.h"
+ #include "source/val/instruction.h"
++#include "source/val/spirv_capability_compat.h"
+ #include "source/val/validate.h"
+ #include "source/val/validation_state.h"
+ #include "spirv-tools/libspirv.h"
+@@ -172,7 +173,7 @@
+                                           spv_ext_inst_type_t ext_inst_type) {
+   const bool bfloat16_arithmetic_allowed =
+       ext_inst_type == SPV_EXT_INST_TYPE_OPENCL_STD &&
+-      _.HasCapability(spv::Capability::BFloat16ArithmeticEXT);
++      _.HasCapability(kCapabilityBFloat16ArithmeticEXT);
+   auto check = [&](uint32_t type_id) -> spv_result_t {
+     if (!bfloat16_arithmetic_allowed && _.IsBfloat16Type(type_id)) {
+       return _.diag(SPV_ERROR_INVALID_DATA, inst)
+diff -ruN a/source/val/validate_invalid_type.cpp b/source/val/validate_invalid_type.cpp
+--- a/source/val/validate_invalid_type.cpp	2026-11-24 15:16:05.000000000 +0000
++++ b/source/val/validate_invalid_type.cpp	2026-12-04 13:14:31.788779253 +0000
+@@ -18,6 +18,7 @@
+ 
+ #include "source/opcode.h"
+ #include "source/val/instruction.h"
++#include "source/val/spirv_capability_compat.h"
+ #include "source/val/validate.h"
+ #include "source/val/validation_state.h"
+ 
+@@ -105,7 +106,7 @@
+                                                uint32_t type_id) {
+   const spv::Op opcode = inst->opcode();
+   const bool bfloat16_arithmetic_allowed =
+-      _.HasCapability(spv::Capability::BFloat16ArithmeticEXT) &&
++      _.HasCapability(kCapabilityBFloat16ArithmeticEXT) &&
+       IsBfloat16ArithmeticInstruction(opcode);
+   if (!bfloat16_arithmetic_allowed &&
+       IsBfloat16ScalarOrCompositeType(_, type_id)) {
+@@ -257,7 +258,7 @@
+     case spv::Op::OpSignBitSet: {
+       const uint32_t operand_type = _.GetOperandTypeId(inst, 2);
+       const bool bfloat16_arithmetic_allowed =
+-          _.HasCapability(spv::Capability::BFloat16ArithmeticEXT) &&
++          _.HasCapability(kCapabilityBFloat16ArithmeticEXT) &&
+           IsBfloat16ArithmeticInstruction(opcode);
+       if (!bfloat16_arithmetic_allowed && _.IsBfloat16Type(operand_type)) {
+         return _.diag(SPV_ERROR_INVALID_DATA, inst)
+---
+2.51.0
