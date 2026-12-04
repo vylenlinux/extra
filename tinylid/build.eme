@@ -1,0 +1,28 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Tiny on-device spoken language identification library"
+homepage="https://github.com/dkaraush/tinylid"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=tinylid
+version=20261202+1
+release=1
+
+commit=5fea3f090665ecec763589a5b1c5af43595e3e6d
+source="https://github.com/dkaraush/${name}/archive/${commit}/${name}-${version}.tar.gz"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "${name}-${commit}"
+    cargo fetch --locked
+
+    cargo rustc \
+        --release \
+        --frozen \
+        --features c-api \
+        --crate-type cdylib
+
+    install -Dm755 target/release/libtinylid.so -t "${PKG}/usr/lib/"
+    install -Dm644 "include/${name}.h" -t "${PKG}/usr/include/${name}/"
+}

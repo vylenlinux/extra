@@ -1,0 +1,5 @@
+name = "tinylid"
+provider = "git"
+
+[source]
+url = "https://github.com/dkaraush/%(name).git"
