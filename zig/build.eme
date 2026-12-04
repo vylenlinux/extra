@@ -8,16 +8,19 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=zig
 version=0.17.1
 release=1
-source="${name}-${version}.tar.xz::https://ziglang.org/download/${version}/${name}-x86_64-linux-${version}.tar.xz"
+source="${name}-${version}.tar.xz::https://ziglang.org/download/${version}/${name}-bootstrap-${version}.tar.xz"
 
 build() {
     # shellcheck disable=SC2164
-    cd "${name}-x86_64-linux-${version}"
-    install -Dm755 "${name}" -t "${PKG}/usr/bin/"
+    cd "${name}-bootstrap-${version}"
+    unset CFLAGS CXXFLAGS CPPFLAGS LDFLAGS
 
-    install -d "${PKG}/usr/lib/${name}/"
-    cp -r lib/* -t "${PKG}/usr/lib/${name}/"
+    ./build x86_64-linux-gnu native
+    install -Dm755 "out/${name}-x86_64-linux-gnu-native/${name}" -t "${PKG}/usr/bin/"
 
-    install -d "${PKG}/usr/include/"
-    ln -srf "${PKG}/usr/lib/${name}/${name}.h" -t "${PKG}/usr/include/"
+    install -dm755 "${PKG}/usr/lib" \
+        "${PKG}/usr/include"
+
+    mv "out/${name}-x86_64-linux-gnu-native/lib" "${PKG}/usr/lib/${name}"
+    ln -s "../lib/${name}/${name}.h" -t "${PKG}/usr/include/"
 }
