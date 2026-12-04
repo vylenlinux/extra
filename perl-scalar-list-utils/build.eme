@@ -6,7 +6,7 @@ homepage="https://metacpan.org/release/Scalar-List-Utils"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=perl-scalar-list-utils
-version=1.70
+version=1.71
 release=1
 source="${name}-${version}.tar.gz::https://search.cpan.org/CPAN/authors/id/P/PE/PEVANS/Scalar-List-Utils-${version}.tar.gz"
 
