@@ -6,4 +6,7 @@ owner = "microsoft"
 repo = "%(name)"
 
 [version.filter]
-exclude = ['.*-beta$']
+exclude = [
+    '.*-beta$',
+    '.*-rc$'
+]
