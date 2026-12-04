@@ -1,6 +1,0 @@
-name = "libvirt-python"
-provider = "github"
-
-[source]
-owner = "libvirt"
-repo = "%(name)"
