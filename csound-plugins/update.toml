@@ -1,0 +1,6 @@
+name = "csound-plugins"
+provider = "github"
+
+[source]
+owner = "csound"
+repo = "plugins"
