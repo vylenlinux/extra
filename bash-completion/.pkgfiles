@@ -805,6 +805,8 @@ lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/argo.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/asdf.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/atlas.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/atmos.bash -> golangci-lint.bash
+lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/awless.bash -> golangci-lint.bash
+-rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/aws.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/bao.bash -> vault.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/bashbot.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/black.bash -> pipenv.bash
@@ -856,6 +858,7 @@ lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/dive.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/dlv.bash -> golangci-lint.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/dmesg.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/docker.bash -> golangci-lint.bash
+lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/dockerfmt.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/dpkg-deb.bash -> dpkg.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/dpkg-query.bash -> dpkg.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/dpkg-source.bash
@@ -871,6 +874,7 @@ lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/etcdctl.b
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/etcdutl.bash -> golangci-lint.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/flamegraph.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/flask.bash -> pipenv.bash
+-rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/flutter.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/flux.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/furyctl.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/fx.bash -> vault.bash
@@ -890,6 +894,7 @@ lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/glances.b
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/glen.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/glow.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/go-licenses.bash -> golangci-lint.bash
+-rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/go.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/gomarklint.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/gopass.bash -> golangci-lint.bash
@@ -901,6 +906,8 @@ lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/gup.bash 
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/hd.bash -> hexdump.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/helm.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/helmfile.bash -> golangci-lint.bash
+lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/herdr.bash -> golangci-lint.bash
+lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/hermes.bash -> golangci-lint.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/hexdump.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/hostctl.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/httpx.bash -> pipenv.bash
@@ -986,7 +993,9 @@ lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/nerdctl.b
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/nfpm.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/ngrok.bash -> gaiacli.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/nmcli.bash
+-rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/node.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/nomad.bash -> vault.bash
+lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/nono.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/notation.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/nova.bash -> golangci-lint.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/nox.bash
@@ -997,18 +1006,23 @@ lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/odo.bash 
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/okteto.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/op.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/opa.bash -> golangci-lint.bash
-lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/opencode.bash -> gaiacli.bash
+-rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/opencode.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/oras.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/ory.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/packer.bash -> vault.bash
+-rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/pandoc.bash
+lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/pass-cli.bash -> mdbook.bash
+-rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/pew.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/pip.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/pip3.bash -> pip.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/pipenv.bash
+lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/pipx.bash -> nox.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/pitchfork.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/pluto.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/pnpm.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/polygon-edge.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/popeye.bash -> golangci-lint.bash
+-rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/prek.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/pulumi.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/px.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/qrpc.bash -> golangci-lint.bash
@@ -1029,6 +1043,7 @@ lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/rumdl.bas
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/runuser.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/rustic.bash -> mdbook.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/rustup.bash
+lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/sbx.bash -> golangci-lint.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/secret-tool.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/sentry-cli.bash -> mdbook.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/shtab.bash
@@ -1050,11 +1065,13 @@ lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/steampipe
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/svn.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/svnadmin.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/svnlook.bash
+lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/svu.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/syft.bash -> golangci-lint.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/syncthing.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/talhelper.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/tanzu-core.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/tanzu.bash -> golangci-lint.bash
+lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/taplo.bash -> mdbook.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/task.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/tctl.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/tendermint.bash -> gaiacli.bash
@@ -1068,6 +1085,7 @@ lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/tldr.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/todoist.bash -> sops.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/tofu.bash -> vault.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/tokio-console.bash
+-rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/topgrade.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/tox.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/trash-empty.bash -> keyring.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/trash-list.bash -> keyring.bash
@@ -1095,6 +1113,7 @@ lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/watchexec
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/waydroid.bash -> nox.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/write.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/xc.bash -> vault.bash
+lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/xh.bash -> rg.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/xm.bash
 -rw-r--r-- root/root    usr/share/bash-completion/completions-fallback/yq.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/ytt.bash -> golangci-lint.bash
@@ -1102,6 +1121,7 @@ lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/ytt.bash 
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/zarf.bash -> golangci-lint.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/zed.bash -> flamegraph.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/zitadel.bash -> golangci-lint.bash
+lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/zizmor.bash -> flamegraph.bash
 lrwxrwxrwx root/root    usr/share/bash-completion/completions-fallback/zola.bash -> golangci-lint.bash
 drwxr-xr-x root/root    usr/share/bash-completion/completions/
 -rw-r--r-- root/root    usr/share/bash-completion/completions/README.md
