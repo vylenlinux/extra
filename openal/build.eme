@@ -7,10 +7,12 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=openal
 version=1.25.2
-release=1
+release=2
 source="https://github.com/kcat/${name}-soft/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
+    sed 's/-Werror=undef/-Wno-error=undef/' -i "${name}-soft-${version}/CMakeLists.txt"
+
     cmake -S "${name}-soft-${version}" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
