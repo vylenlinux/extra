@@ -5,7 +5,7 @@ description="Python bindings for libvirt"
 homepage="https://libvirt.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
-name=python3-libvirt
+name=python3-libvirt-python
 version=12.10.0
 release=1
 source="${name}-${version}.tar.gz::https://gitlab.com/libvirt/libvirt-python/-/archive/v${version}/libvirt-python-v${version}.tar.gz"

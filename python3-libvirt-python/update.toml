@@ -1,4 +1,4 @@
-name = "python3-libvirt"
+name = "python3-libvirt-python"
 provider = "github"
 
 [source]
