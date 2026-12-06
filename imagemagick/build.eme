@@ -6,7 +6,7 @@ homepage="https://imagemagick.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=imagemagick
-version=7.1.2.36
+version=7.1.2.37
 release=1
 
 _version="${version%.*}-${version##*.}"
@@ -21,10 +21,14 @@ build() {
     ./configure \
         --prefix=/usr \
         --sysconfdir=/etc \
+        \
         --enable-hdri \
+        \
         --with-modules \
         --with-perl \
+        \
         --disable-static \
+        \
         --without-openexr
 
     make
