@@ -1,0 +1,6 @@
+name = "libwireplumber"
+provider = "freedesktop"
+dedup_key = "wireplumber"
+
+[source]
+project = "pipewire/wireplumber"
