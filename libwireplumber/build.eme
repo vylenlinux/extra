@@ -1,0 +1,31 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Session / policy manager implementation for PipeWire - client library"
+homepage="https://gitlab.freedesktop.org/pipewire/wireplumber"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=libwireplumber
+version=0.5.19
+release=1
+source="https://gitlab.freedesktop.org/pipewire/wireplumber/-/archive/${version}/wireplumber-${version}.tar.gz"
+
+build() {
+    vylen-meson "wireplumber-${version}" build \
+        -Dsystem-lua=true \
+        -Delogind=disabled \
+        -Dsystemd-system-service=true \
+        -Dtests=false
+
+    meson compile -C build
+    DESTDIR="${PWD}/DESTDIR" meson install --no-rebuild -C build
+
+    install -dm755 "${PKG}/usr/lib" \
+        "${PKG}/usr/share"
+
+    mv DESTDIR/usr/lib/libwireplumber-*.so* -t "${PKG}/usr/lib/"
+    mv DESTDIR/usr/lib/girepository-1.0 -t "${PKG}/usr/lib/"
+    mv DESTDIR/usr/lib/pkgconfig -t "${PKG}/usr/lib/"
+    mv DESTDIR/usr/include -t "${PKG}/usr/"
+    mv DESTDIR/usr/share/gir-1.0 -t "${PKG}/usr/share/"
+}
