@@ -2,19 +2,19 @@
 
 # shellcheck disable=SC2034
 description="A fully functional X client library for Python programs"
-homepage="https://salsa.debian.org/python-team/packages/python-xlib"
+homepage="https://github.com/Avasam/python-xlib"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-xlib
-version=1.0
+version=1.1
 release=1
 
-source="${name}-${version}.tar.gz::https://salsa.debian.org/python-team/packages/python-xlib/-/archive/upstream/${version}/python-xlib-upstream-${version}.tar.gz
+source="https://github.com/Avasam/python-xlib/archive/${version}/${name}-${version}.tar.gz
     avoid-uv.patch"
 
 build() {
     # shellcheck disable=SC2164
-    cd "python-xlib-upstream-${version}"
+    cd "python-xlib-${version}"
     patch -Np1 -i "${SRC}/avoid-uv.patch"
 
     gpep517 build-wheel \
