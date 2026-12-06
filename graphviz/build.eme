@@ -21,7 +21,9 @@ build() {
         --prefix=/usr \
         \
         --enable-python3=yes \
-        --disable-python
+        \
+        --disable-python \
+        --disable-php
 
     make
     make DESTDIR="${PKG}" install
