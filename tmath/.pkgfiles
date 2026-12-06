@@ -42,6 +42,7 @@ drwxrwxr-x root/root    usr/include/tmath/fonts/maths/optional/
 -rw-rw-r-- root/root    usr/include/tmath/fonts/maths/rsfs10.ttf
 -rw-rw-r-- root/root    usr/include/tmath/fonts/maths/special.ttf
 -rw-rw-r-- root/root    usr/include/tmath/fonts/maths/stmary10.ttf
+-rw-r--r-- root/root    usr/include/tmath/tmath.h
 -rw-r--r-- root/root    usr/include/tmath/tmath_fonts.qrc
 -rw-r--r-- root/root    usr/include/tmath/tmath_replay.cpp
 -rw-r--r-- root/root    usr/include/tmath/tmath_replay.h
