@@ -7,11 +7,14 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=pango
 version=1.59.0
-release=2
+release=3
 source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
-    vylen-meson "${name}-${version}" build -Dintrospection=enabled
+    vylen-meson "${name}-${version}" build \
+        -Dintrospection=enabled \
+        -Dman-pages=true
+
     meson compile -C build
     DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
