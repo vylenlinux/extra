@@ -6,9 +6,9 @@ homepage="https://www.intel.com/content/www/us/en/developer/topic-technology/ope
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libva-intel
-version=2.4.5
+version=2.4.6
 release=1
-source="${name}-${version}.tar.gz::https://github.com/irql-notlessorequal/intel-vaapi-driver/archive/refs/tags/${version}.tar.gz"
+source="https://github.com/irql-notlessorequal/intel-vaapi-driver/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
     vylen-meson "intel-vaapi-driver-${version}" build
