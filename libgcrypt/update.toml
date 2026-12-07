@@ -1,5 +1,6 @@
 name = "libgcrypt"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "libgcrypt"
+[ftp]
+url = "https://gnupg.org/ftp/gcrypt/%(name)/"
+filename = "%(name)-%(version).tar.gz"
