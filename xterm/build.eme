@@ -6,7 +6,7 @@ homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xterm
-version=413
+version=414
 release=1
 
 source="https://invisible-island.net/archives/${name}/${name}-${version}.tgz
