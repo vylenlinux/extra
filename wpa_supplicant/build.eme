@@ -6,17 +6,16 @@ homepage="https://w1.fi"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wpa_supplicant
-version=2.12.1
+version=2.12.2
 release=1
+backup="etc/${name}.conf"
 
 source="https://w1.fi/releases/${name}-${version}.tar.gz
     nl80211-add-extra-ies-only-if-allowed-by-driver.patch
     0004-Tweak-D-Bus-systemd-service-activation-configuration.patch
     0006-Add-reload-support-to-the-systemd-unit-files.patch
-    wpa_supplicant.conf
+    ${name}.conf
     config"
-
-backup="etc/wpa_supplicant.conf"
 
 build() {
     # shellcheck disable=SC2164
@@ -26,10 +25,10 @@ build() {
     patch -Np1 -i "${SRC}/0004-Tweak-D-Bus-systemd-service-activation-configuration.patch"
     patch -Np1 -i "${SRC}/0006-Add-reload-support-to-the-systemd-unit-files.patch"
 
-    install -Dm644 "${SRC}/config" wpa_supplicant/.config
-
     # shellcheck disable=SC2164
     cd "${name}"
+
+    install -Dm644 "${SRC}/config" .config
     make BINDIR=/usr/bin LIBDIR=/usr/lib
 
     for xx in cli passphrase supplicant; do
@@ -37,11 +36,11 @@ build() {
         install -Dm644 "doc/docbook/wpa_${xx}.8" -t "${PKG}/usr/share/man/man8/"
     done
 
-    install -Dm644 doc/docbook/wpa_supplicant.conf.5 -t "${PKG}/usr/share/man/man5/"
+    install -Dm644 "doc/docbook/${name}.conf.5" -t "${PKG}/usr/share/man/man5/"
     install -Dm644 dbus/fi.w1.wpa_supplicant1.service -t "${PKG}/usr/share/dbus-1/system-services/"
-    install -Dm644 dbus/dbus-wpa_supplicant.conf "${PKG}/etc/dbus-1/system.d/wpa_supplicant.conf"
+    install -Dm644 dbus/dbus-wpa_supplicant.conf "${PKG}/etc/dbus-1/system.d/${name}.conf"
 
     # wpa_supplicant.conf
-    install -Dm600 "${SRC}/wpa_supplicant.conf" -t "${PKG}/etc/"
+    install -Dm600 "${SRC}/${name}.conf" -t "${PKG}/etc/"
     install -Dm644 systemd/*.service -t "${PKG}/usr/lib/systemd/system/"
 }
