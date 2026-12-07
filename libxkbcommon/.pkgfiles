@@ -12,14 +12,14 @@ drwxr-xr-x root/root    usr/include/xkbcommon/
 -rw-r--r-- root/root    usr/include/xkbcommon/xkbregistry.h
 drwxr-xr-x root/root    usr/lib/
 lrwxrwxrwx root/root    usr/lib/libxkbcommon-x11.so -> libxkbcommon-x11.so.0
-lrwxrwxrwx root/root    usr/lib/libxkbcommon-x11.so.0 -> libxkbcommon-x11.so.0.13.2
--rwxr-xr-x root/root    usr/lib/libxkbcommon-x11.so.0.13.2
+lrwxrwxrwx root/root    usr/lib/libxkbcommon-x11.so.0 -> libxkbcommon-x11.so.0.13.3
+-rwxr-xr-x root/root    usr/lib/libxkbcommon-x11.so.0.13.3
 lrwxrwxrwx root/root    usr/lib/libxkbcommon.so -> libxkbcommon.so.0
-lrwxrwxrwx root/root    usr/lib/libxkbcommon.so.0 -> libxkbcommon.so.0.13.2
--rwxr-xr-x root/root    usr/lib/libxkbcommon.so.0.13.2
+lrwxrwxrwx root/root    usr/lib/libxkbcommon.so.0 -> libxkbcommon.so.0.13.3
+-rwxr-xr-x root/root    usr/lib/libxkbcommon.so.0.13.3
 lrwxrwxrwx root/root    usr/lib/libxkbregistry.so -> libxkbregistry.so.0
-lrwxrwxrwx root/root    usr/lib/libxkbregistry.so.0 -> libxkbregistry.so.0.13.2
--rwxr-xr-x root/root    usr/lib/libxkbregistry.so.0.13.2
+lrwxrwxrwx root/root    usr/lib/libxkbregistry.so.0 -> libxkbregistry.so.0.13.3
+-rwxr-xr-x root/root    usr/lib/libxkbregistry.so.0.13.3
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/xkbcommon-x11.pc
 -rw-r--r-- root/root    usr/lib/pkgconfig/xkbcommon.pc
@@ -41,3 +41,16 @@ drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/bash-completion/
 drwxr-xr-x root/root    usr/share/bash-completion/completions/
 -rw-r--r-- root/root    usr/share/bash-completion/completions/xkbcli
+drwxr-xr-x root/root    usr/share/man/
+drwxr-xr-x root/root    usr/share/man/man1/
+-rw-r--r-- root/root    usr/share/man/man1/xkbcli-compile-compose.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/xkbcli-compile-keymap.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/xkbcli-dump-keymap-wayland.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/xkbcli-dump-keymap-x11.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/xkbcli-how-to-type.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/xkbcli-info.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/xkbcli-interactive-evdev.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/xkbcli-interactive-wayland.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/xkbcli-interactive-x11.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/xkbcli-list.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/xkbcli.1.gz
