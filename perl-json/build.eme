@@ -6,7 +6,7 @@ homepage="https://metacpan.org/pod/JSON"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=perl-json
-version=4.11
+version=4.12
 release=1
 source="${name}-${version}.tar.gz::https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/JSON-${version}.tar.gz"
 
@@ -17,10 +17,4 @@ build() {
 
     make
     make DESTDIR="${PKG}" install
-
-    # shellcheck disable=SC2038
-    find "${PKG}" \( \
-        -name README -o \
-        -name '*.bs' \
-    \) -delete
 }
