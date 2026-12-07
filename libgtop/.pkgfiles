@@ -48,10 +48,9 @@ drwxr-xr-x root/root    usr/include/libgtop-2.0/glibtop/
 drwxr-xr-x root/root    usr/lib/
 drwxr-xr-x root/root    usr/lib/girepository-1.0/
 -rw-r--r-- root/root    usr/lib/girepository-1.0/GTop-2.0.typelib
--rw-r--r-- root/root    usr/lib/libgtop-2.0.a
-lrwxrwxrwx root/root    usr/lib/libgtop-2.0.so -> libgtop-2.0.so.11.1.1
-lrwxrwxrwx root/root    usr/lib/libgtop-2.0.so.11 -> libgtop-2.0.so.11.1.1
--rwxr-xr-x root/root    usr/lib/libgtop-2.0.so.11.1.1
+lrwxrwxrwx root/root    usr/lib/libgtop-2.0.so -> libgtop-2.0.so.11.1.2
+lrwxrwxrwx root/root    usr/lib/libgtop-2.0.so.11 -> libgtop-2.0.so.11.1.2
+-rwxr-xr-x root/root    usr/lib/libgtop-2.0.so.11.1.2
 -rwxr-xr-x root/root    usr/lib/libgtop_daemon2
 -rwsr-xr-x root/root    usr/lib/libgtop_server2
 drwxr-xr-x root/root    usr/lib/pkgconfig/
