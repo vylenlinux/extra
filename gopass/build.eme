@@ -6,7 +6,7 @@ homepage="https://github.com/gopasspw/gopass"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gopass
-version=1.17.6
+version=1.17.7
 release=1
 source="https://github.com/gopasspw/${name}/releases/download/v${version}/${name}-${version}.tar.gz"
 
@@ -17,12 +17,6 @@ build() {
         -ldflags=-linkmode=external \
         -mod=readonly \
         -modcacherw"
-
-    # shellcheck disable=SC2016
-    sed \
-        -e 's|-gcflags="-trimpath=$(GOPATH)" -asmflags="-trimpath=$(GOPATH)"||' \
-        -e 's|CGO_ENABLED=0||' \
-    -i Makefile
 
     make DESTDIR="${PKG}" PREFIX=/usr install
 }
