@@ -4,3 +4,6 @@ provider = "github"
 [source]
 owner = "uxlfoundation"
 repo = "onetbb"
+
+[version.filter]
+exclude = ['.*-rc.*']
