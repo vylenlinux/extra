@@ -6,10 +6,10 @@ homepage="https://github.com/dkaraush/tinyasr"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=tinyasr
-version=20261206+2
+version=20261207+1
 release=1
 
-commit=e4faba513ab85def7327b09df39feb0edb06e3d6
+commit=4171b3adb0b5fbeb99864435910d21cc40057652
 source="https://github.com/dkaraush/${name}/archive/${commit}/${name}-${version}.tar.gz"
 
 build() {
