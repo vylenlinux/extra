@@ -6,17 +6,20 @@ homepage="https://telegram.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=telegram-desktop
-version=7.5.1
+version=7.5.2
 release=1
 source="${name}-${version}.tar.gz::https://github.com/telegramdesktop/tdesktop/releases/download/v${version}/tdesktop-${version}-full.tar.gz"
 
 build() {
     cmake -S "tdesktop-${version}-full" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
+        \
         -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_VERBOSE_MAKEFILE=ON \
+        \
         -DTDESKTOP_API_ID=611335 \
         -DTDESKTOP_API_HASH=d524b414d21f4d37f08684c1df41ac9c \
+        \
         -Wno-author
 
     cmake --build build
