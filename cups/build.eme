@@ -6,9 +6,9 @@ homepage="https://openprinting.github.io/cups/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=cups
-version=2.4.20
+version=2.4.21
 release=1
-source="${name}-${version}.tar.gz::https://github.com/OpenPrinting/${name}/archive/v${version}/${name}-${version}-source.tar.gz"
+source="https://github.com/OpenPrinting/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
@@ -20,26 +20,25 @@ build() {
         --libdir=/usr/lib \
         --sysconfdir=/etc \
         --localstatedir=/var \
-        --with-menudir=/usr/share/applications \
-        --with-icondir=/usr/share/icons \
-        --with-logdir=/var/log/cups \
-        --with-docdir=/usr/share/cups \
-        --with-rundir=/run/cups \
-        --with-cupsd-file-perm=0755 \
-        --with-cups-user=lp \
-        --with-cups-group=lp \
-        --with-domainsocket=/run/cups/cups.sock \
-        --disable-launchd \
+        \
         --enable-acl \
         --enable-dbus \
-        --with-dbusdir=/usr/share/dbus-1 \
-        --enable-gnutls \
         --enable-libusb \
         --enable-raw-printing \
         --enable-relro \
-        --enable-ssl=yes \
+        \
+        --with-menudir=/usr/share/applications \
+        --with-icondir=/usr/share/icons \
+        --with-logdir="/var/log/${name}" \
+        --with-docdir="/usr/share/${name}" \
+        --with-rundir="/run/${name}" \
+        --with-cupsd-file-perm=0755 \
+        --with-cups-user=lp \
+        --with-cups-group=lp \
+        --with-domainsocket="/run/${name}/${name}.sock" \
+        --with-dbusdir=/usr/share/dbus-1 \
         --with-optim="${CFLAGS}" \
-        --without-php \
+        \
         --without-rcdir
 
     make
@@ -47,7 +46,7 @@ build() {
 
     # this one we ship in the libcups pkg
     # remove client.conf man page
-    rm -f "${PKG}/usr/bin/cups-config" \
+    rm -f "${PKG}/usr/bin/${name}-config" \
         "${PKG}/usr/share/man/man5/client.conf.5"
 
     # cleanup
@@ -57,8 +56,8 @@ build() {
         "${PKG}/etc/pam.d"
 
     ## no longer works since CUPS >= 1.6 (http://www.cups.org/str.php?L4120)
-    rm -rf "${PKG}/usr/share/cups/banners"/* \
-        "${PKG}/usr/share/cups/data/testprint"
+    rm -rf "${PKG}/usr/share/${name}/banners"/* \
+        "${PKG}/usr/share/${name}/data/testprint"
 
     chmod -R +w "${PKG}"
 
