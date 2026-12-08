@@ -10,3 +10,4 @@ strip_prefix = "grub-"
 
 [version.filter]
 include = ['^grub-.*$']
+exclude = ['^grub-.*-rc.*$']
