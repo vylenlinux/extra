@@ -7,3 +7,6 @@ repo = "%(name)"
 
 [version.normalize]
 strip_prefix = "%(name)-"
+
+[version.filter]
+exclude = ['.*-rc.*']
