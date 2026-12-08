@@ -1,20 +1,24 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Simplifies the drawing of beautiful curves"
 homepage="https://github.com/fontforge/libspiro"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libspiro
-version=20240903
+version=20261208
 release=1
-source="$name-$version.tar.gz::https://github.com/fontforge/$name/releases/download/$version/$name-dist-$version.tar.gz"
+source="https://github.com/fontforge/${name}/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
-	cd $name-$version
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
+    autoreconf -fi
 
-	autoreconf -i
-	automake --foreign -Wall
+    ./configure \
+        --prefix=/usr \
+        --disable-static
 
-	export LDFLAGS=
-	./configure --prefix=/usr
-	make
-	make DESTDIR=$PKG install
+    make
+    make DESTDIR="${PKG}" install
 }
