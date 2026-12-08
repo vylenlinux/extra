@@ -1,0 +1,37 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -158,5 +158,5 @@
+   set(TDUTILS_USE_EXTERNAL_DEPENDENCIES OFF CACHE BOOL "" FORCE)
+ endif()
+-set(TDUTILS_ENABLE_INSTALL ${TD_INSTALL_STATIC_LIBRARIES} CACHE BOOL "" FORCE)
++set(TDUTILS_ENABLE_INSTALL ${TD_INSTALL_SHARED_LIBRARIES} CACHE BOOL "" FORCE)
+ add_subdirectory(tdutils)
+
+@@ -189,5 +189,5 @@
+ endif()
+
+-set(TDE2E_ENABLE_INSTALL ${TD_INSTALL_STATIC_LIBRARIES} CACHE BOOL "" FORCE)
++set(TDE2E_ENABLE_INSTALL ${TD_INSTALL_SHARED_LIBRARIES} CACHE BOOL "" FORCE)
+ set(TDE2E_INSTALL_INCLUDES ${TD_E2E_ONLY} CACHE BOOL "" FORCE)
+ add_subdirectory(tde2e)
+diff --git a/tdutils/CMakeLists.txt b/tdutils/CMakeLists.txt
+--- a/tdutils/CMakeLists.txt
++++ b/tdutils/CMakeLists.txt
+@@ -357,5 +357,5 @@
+ )
+
+-add_library(tdutils STATIC ${TDUTILS_SOURCE})
++add_library(tdutils SHARED ${TDUTILS_SOURCE})
+
+ if (NOT CMAKE_CROSSCOMPILING AND TDUTILS_MIME_TYPE)
+diff --git a/tde2e/CMakeLists.txt b/tde2e/CMakeLists.txt
+--- a/tde2e/CMakeLists.txt
++++ b/tde2e/CMakeLists.txt
+@@ -67,5 +67,5 @@
+ set(TDE2E_TEST_SOURCE "${TDE2E_TEST_SOURCE}" PARENT_SCOPE)
+
+-add_library(tde2e STATIC ${TDE2E_SOURCE})
++add_library(tde2e SHARED ${TDE2E_SOURCE})
+ if (NOT CMAKE_CROSSCOMPILING)
+   add_dependencies(tde2e tl_generate_common)

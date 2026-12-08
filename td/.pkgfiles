@@ -11,8 +11,8 @@ drwxr-xr-x root/root    usr/lib/cmake/tde2e/
 -rw-r--r-- root/root    usr/lib/cmake/tde2e/tde2eConfigVersion.cmake
 -rw-r--r-- root/root    usr/lib/cmake/tde2e/tde2eStaticTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/tde2e/tde2eStaticTargets.cmake
--rw-r--r-- root/root    usr/lib/libtde2e.a
--rw-r--r-- root/root    usr/lib/libtdutils.a
+-rwxr-xr-x root/root    usr/lib/libtde2e.so
+-rwxr-xr-x root/root    usr/lib/libtdutils.so
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/tde2e.pc
 -rw-r--r-- root/root    usr/lib/pkgconfig/tdutils.pc

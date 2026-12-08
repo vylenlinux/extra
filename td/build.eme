@@ -6,20 +6,28 @@ homepage="https://core.telegram.org/tdlib"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=td
-version=1.8.71
-release=6
+version=1.8.72
+release=1
 
-commit=d18edaa2992e9caf2968d44b5fb8bec52ebd1e66
-source="https://github.com/tdlib/${name}/archive/${commit}/${name}-${commit}.tar.gz"
+commit=13dc0eb1222c037858df722cb0141ec436bb23b2
+
+source="https://github.com/tdlib/${name}/archive/${commit}/${name}-${commit}.tar.gz
+    tde2e-shared.patch"
 
 build() {
+    patch -d "${name}-${commit}" -Np1 -i "${SRC}/tde2e-shared.patch"
+
     cmake -S "${name}-${commit}" -B build \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
         -DTD_E2E_ONLY=ON \
+        \
         -Wno-author
 
     cmake --build build
