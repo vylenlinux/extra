@@ -6,10 +6,10 @@ homepage="https://github.com/desktop-app/tg_owt"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=tg_owt
-version=20261207+2
+version=20261208+1
 release=1
 
-commit=8d2bb7cdd798a327f224c8410e0e14c249766f50
+commit=3c0cd50d09e268004a9b83702692760da415e3e4
 source="https://downloads.sourceforge.net/project/vylen/sources/${name}/${name}-${version}.tar.xz"
 
 build() {
