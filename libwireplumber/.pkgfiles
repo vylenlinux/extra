@@ -49,8 +49,8 @@ drwxr-xr-x root/root    usr/lib/
 drwxr-xr-x root/root    usr/lib/girepository-1.0/
 -rw-r--r-- root/root    usr/lib/girepository-1.0/Wp-0.5.typelib
 lrwxrwxrwx root/root    usr/lib/libwireplumber-0.5.so -> libwireplumber-0.5.so.0
-lrwxrwxrwx root/root    usr/lib/libwireplumber-0.5.so.0 -> libwireplumber-0.5.so.0.519.0
--rwxr-xr-x root/root    usr/lib/libwireplumber-0.5.so.0.519.0
+lrwxrwxrwx root/root    usr/lib/libwireplumber-0.5.so.0 -> libwireplumber-0.5.so.0.520.0
+-rwxr-xr-x root/root    usr/lib/libwireplumber-0.5.so.0.520.0
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/wireplumber-0.5.pc
 drwxr-xr-x root/root    usr/share/
