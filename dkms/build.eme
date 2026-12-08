@@ -6,7 +6,7 @@ homepage="https://github.com/dkms-project/dkms"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=dkms
-version=3.5.0
+version=3.5.1
 release=1
 backup="etc/${name}/framework.conf"
 

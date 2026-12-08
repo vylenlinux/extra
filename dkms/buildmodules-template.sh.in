@@ -12,7 +12,12 @@ dkms_install() {
 }
 
 dkms_remove() {
-    dkms remove -m "${MODULE}" --all
+    for dir in "/var/lib/dkms/${MODULE}"/[0-9]*; do
+        [ -d "${dir}" ] || continue
+        dkms remove -m "${MODULE}/${dir##*/}" --all || :
+    done
+
+    rm -rf -- "/var/lib/dkms/${MODULE}"
 }
 
 case "${1}" in
