@@ -6,7 +6,7 @@ owner = "ArtifexSoftware"
 repo = "ghostpdl-downloads"
 
 [version]
-local_format = "{{_version}}"
+local_format = "{{_version}}" # 10080 -> 10.08.0
 
 [version.normalize]
 strip_prefix = "gs"

@@ -6,7 +6,7 @@ homepage="https://www.ghostscript.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=ghostscript
-version=10.08.0
+version=10.08.1
 release=1
 
 _version="$(printf "%s" "${version}" | sed 's/\.//g')"
@@ -21,11 +21,14 @@ build() {
 
     ./configure \
         --prefix=/usr \
+        \
         --enable-cups \
+        \
         --disable-gtk \
+        \
         --with-drivers=ALL \
         --with-ijs \
-        --with-fontpath=/usr/share/ghostscript/fonts:/usr/share/fonts
+        --with-fontpath="/usr/share/${name}/fonts:/usr/share/fonts"
 
     make so all
     make DESTDIR="${PKG}" install-so install
@@ -36,14 +39,16 @@ build() {
 
     ./configure \
         --prefix=/usr \
-        --enable-shared
+        \
+        --enable-shared \
+        --disable-static
 
     make
     make DESTDIR="${PKG}" install
 
-    cp -r "${SRC}/fonts" -t "${PKG}/usr/share/ghostscript/"
+    mv "${SRC}/fonts" -t "${PKG}/usr/share/${name}/"
 
-    rm "${PKG}/usr/share/ghostscript/fonts"/[CRT]* \
+    rm "${PKG}/usr/share/${name}/fonts"/[CRT]* \
         "${PKG}/usr/bin/ijs_client_example" \
         "${PKG}/usr/bin/ijs_server_example"
 }
