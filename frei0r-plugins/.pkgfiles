@@ -9,6 +9,7 @@ drwxr-xr-x root/root    usr/include/frei0r/
 -rw-r--r-- root/root    usr/include/frei0r/cfc.h
 -rw-r--r-- root/root    usr/include/frei0r/colorspace.h
 -rw-r--r-- root/root    usr/include/frei0r/math.h
+-rw-r--r-- root/root    usr/include/frei0r/rgba.h
 drwxr-xr-x root/root    usr/lib/
 drwxr-xr-x root/root    usr/lib/frei0r-1/
 -rwxr-xr-x root/root    usr/lib/frei0r-1/3dflippo.so

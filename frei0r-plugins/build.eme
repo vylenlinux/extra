@@ -6,7 +6,7 @@ homepage="https://dyne.org/frei0r/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=frei0r-plugins
-version=3.8.0
+version=3.8.1
 release=1
 source="https://github.com/dyne/frei0r/archive/v${version}/${name}-${version}.tar.gz"
 
