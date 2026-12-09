@@ -7,9 +7,10 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=ffmpeg
 version=9.1
-release=1
+release=2
 
 source="https://ffmpeg.org/releases/${name}-${version}.tar.xz
+    https://github.com/${name}/${name}/commit/8538c65284488a4d6fb16e1a2f1624269b98e7bc.patch
     add-av_stream_get_first_dts-for-chromium.patch
     ${name}-x264-10bit"
 
@@ -33,20 +34,11 @@ build() {
 
     # Adds an API necessary for some packages to build
     patch -Np1 -i "${SRC}/add-av_stream_get_first_dts-for-chromium.patch"
-
-    # adds the ALSA library to the Flite LDFLAGS variable and
-    # enables the discovery of Flite
-    sed 's/-lflite"/-lflite -lasound"/' -i configure
+    patch -Np1 -i "${SRC}/8538c65284488a4d6fb16e1a2f1624269b98e7bc.patch"
 
     # shellcheck disable=SC2086
     ./configure \
         --prefix=/usr \
-        \
-        --disable-static \
-        --disable-debug \
-        --disable-optimizations \
-        --disable-stripping \
-        --disable-doc \
         \
         --enable-gpl \
         --enable-gnutls \
@@ -71,14 +63,20 @@ build() {
         --enable-libdav1d \
         --enable-nvenc \
         \
+        --disable-static \
+        --disable-debug \
+        --disable-optimizations \
+        --disable-stripping \
+        \
         ${_opt}
 
     make
     make tools/qt-faststart
 
     make DESTDIR="${PKG}" install
-    install -m755 tools/qt-faststart -t "${PKG}/usr/bin/"
 
-    [ -e /usr/lib/pkgconfig/x264.pc ] && install -Dm755 "${SRC}/${name}-x264-10bit" -t "${PKG}/usr/bin/"
+    install -Dm755 tools/qt-faststart -t "${PKG}/usr/bin/"
+    install -Dm755 "${SRC}/${name}-x264-10bit" -t "${PKG}/usr/bin/"
+
     rm -r "${PKG}/usr/share/${name}/examples"
 }
