@@ -6,7 +6,7 @@ homepage="https://vivaldi.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=vivaldi
-version=8.3.4191.52+1
+version=8.3.4191.55+1
 release=1
 
 _version="$(printf '%s' "${version}" | tr '+' '-')"
@@ -19,7 +19,7 @@ build() {
         cp -a --parents "${dir}" "${PKG}"
     done
 
-    patch -p1 -i "${SRC}/0001-add-support-for-user-flags.patch" "${PKG}/opt/${name}/${name}"
+    patch -Np1 -i "${SRC}/0001-add-support-for-user-flags.patch" "${PKG}/opt/${name}/${name}"
     chmod 4755 "${PKG}/opt/${name}/${name}-sandbox"
 
     ln -s vivaldi-stable "${PKG}/usr/bin/${name}"
