@@ -1,6 +1,11 @@
 name = "db"
-provider = "repology"
-skip_update = true # Repology is the only reliable version source
+provider = "html"
 
-[source]
-package = "%(name)"
+[html]
+url = "https://www.oracle.com/database/technologies/related/berkeleydb-downloads.html"
+selector = 'a[href*="otndocs/products/berkeleydb/html/changelog_"]'
+attribute = "href"
+version_regex = 'changelog_(.*)\.html'
+
+[version.normalize]
+replace = { "_" = "." }
