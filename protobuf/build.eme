@@ -6,20 +6,28 @@ homepage="https://protobuf.dev/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=protobuf
-version=36.2
+version=37.0
 release=1
-source="https://github.com/protocolbuffers/${name}/archive/v${version}/${name}-${version}.tar.gz"
+
+source="https://github.com/protocolbuffers/${name}/archive/v${version}/${name}-${version}.tar.gz
+    ${name}-libupb-shared.patch"
 
 build() {
+    patch -d "${name}-${version}" -Np1 -i "${SRC}/${name}-libupb-shared.patch"
+
     cmake -S "${name}-${version}" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
         -DCMAKE_INSTALL_LIBEXECDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
         -Dprotobuf_BUILD_SHARED_LIBS=ON \
         -Dprotobuf_BUILD_TESTS=OFF \
+        \
         -Wno-author
 
     cmake --build build

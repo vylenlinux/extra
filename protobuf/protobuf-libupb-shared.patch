@@ -1,0 +1,35 @@
+--- a/cmake/libupb.cmake
++++ b/cmake/libupb.cmake
+@@ -17,9 +17,14 @@ set(bootstrap_sources
+   ${bootstrap_cmake_dir}/google/protobuf/json_enumvalue_options.upb_minitable.c
+ )
+
+-# Note: upb does not support shared library builds, and is intended to be
+-# statically linked as a private dependency.
+-add_library(libupb STATIC
++# Build libupb as a shared library when protobuf itself is built shared.
++# Keep it static for static protobuf builds.
++if (protobuf_BUILD_SHARED_LIBS)
++  set(libupb_library_type SHARED)
++else ()
++  set(libupb_library_type STATIC)
++endif ()
++add_library(libupb ${libupb_library_type}
+   ${libupb_srcs}
+   ${libupb_hdrs}
+   ${bootstrap_sources}
+@@ -42,14 +47,10 @@ if (MSVC)
+   )
+ endif()
+
+ set_target_properties(libupb PROPERTIES
+     VERSION ${protobuf_VERSION}
+     OUTPUT_NAME ${LIB_PREFIX}upb
+     DEBUG_POSTFIX "${protobuf_DEBUG_POSTFIX}"
+-    # For -fvisibility=hidden and -fvisibility-inlines-hidden
+-    C_VISIBILITY_PRESET hidden
+-    CXX_VISIBILITY_PRESET hidden
+-    VISIBILITY_INLINES_HIDDEN ON
+ )
+ add_library(protobuf::libupb ALIAS libupb)
+ target_link_libraries(libupb PRIVATE utf8_range)
