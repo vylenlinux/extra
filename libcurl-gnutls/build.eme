@@ -6,7 +6,7 @@ homepage="https://curl.se/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libcurl-gnutls
-version=8.23.0
+version=8.24.0
 release=1
 source="https://curl.haxx.se/download/curl-${version}.tar.xz"
 
@@ -18,17 +18,20 @@ build() {
 
     ./configure \
         --prefix=/usr \
+        \
+        --enable-ipv6 \
+        --enable-threaded-resolver \
+        \
         --disable-ldap \
         --disable-ldaps \
         --disable-manual \
         --disable-versioned-symbols \
-        --enable-ipv6 \
-        --enable-threaded-resolver \
+        \
+        --with-gnutls=/usr \
+        --with-ca-bundle=/etc/ssl/ca-bundle.crt \
+        \
         --without-gssapi \
         --without-libidn \
-        --with-gnutls=/usr \
-        --with-random=/dev/urandom \
-        --with-ca-bundle=/etc/ssl/ca-bundle.crt
 
     make -C lib
     make -C lib DESTDIR="${PKG}" install
