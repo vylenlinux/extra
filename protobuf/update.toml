@@ -6,4 +6,7 @@ owner = "protocolbuffers"
 repo = "protobuf"
 
 [version.filter]
-exclude = ['^v.*-rc.*$']
+exclude = [
+    '^v.*-rc.*$',
+    '^v.*-dev$'
+]
