@@ -6,18 +6,24 @@ homepage="https://mate-desktop.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mate-panel
-version=1.29.2
+version=1.29.3
 release=1
-source="https://github.com/mate-desktop/${name}/releases/download/v${version}/${name}-${version}.tar.xz"
+
+source="https://github.com/mate-desktop/${name}/releases/download/v${version}/${name}-${version}.tar.xz
+    ${name}-calendar-libical4.patch"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
 
+    patch -Np1 -i "${SRC}/${name}-calendar-libical4.patch"
+    ./autogen.sh
+
     ./configure \
         --prefix=/usr \
         --libexecdir="/usr/lib/${name}" \
-        --disable-nls
+        \
+        --disable-static
 
     make
     make DESTDIR="${PKG}" install

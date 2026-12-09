@@ -12,7 +12,6 @@ drwxr-xr-x root/root    usr/include/mate-panel-4.0/libmate-panel-applet/
 drwxr-xr-x root/root    usr/lib/
 drwxr-xr-x root/root    usr/lib/girepository-1.0/
 -rw-r--r-- root/root    usr/lib/girepository-1.0/MatePanelApplet-4.0.typelib
--rw-r--r-- root/root    usr/lib/libmate-panel-applet-4.a
 lrwxrwxrwx root/root    usr/lib/libmate-panel-applet-4.so -> libmate-panel-applet-4.so.2.0.0
 lrwxrwxrwx root/root    usr/lib/libmate-panel-applet-4.so.2 -> libmate-panel-applet-4.so.2.0.0
 -rwxr-xr-x root/root    usr/lib/libmate-panel-applet-4.so.2.0.0
