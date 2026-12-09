@@ -6,7 +6,7 @@ homepage="https://gnupg.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gnupg
-version=2.5.24
+version=2.5.25
 release=1
 source="https://gnupg.org/ftp/gcrypt/${name}/${name}-${version}.tar.bz2"
 
@@ -18,15 +18,15 @@ build() {
         --prefix=/usr \
         --sbindir=/usr/bin \
         --libexecdir="/usr/lib/${name}" \
+        \
         --disable-ldap \
-        --disable-nls \
         --disable-tests
 
     make
     make DESTDIR="${PKG}" install
 
-    rm -f "${PKG}/usr/share/gnupg/FAQ" \
-        "${PKG}/usr/share/gnupg/faq.html" \
-        "${PKG}/usr/share/gnupg/qualified.txt" \
-        "${PKG}/usr/share/gnupg"/help*
+    rm -f "${PKG}/usr/share/${name}/FAQ" \
+        "${PKG}/usr/share/${name}/faq.html" \
+        "${PKG}/usr/share/${name}/qualified.txt" \
+        "${PKG}/usr/share/${name}"/help*
 }
