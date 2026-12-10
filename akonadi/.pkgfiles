@@ -352,9 +352,6 @@ drwxr-xr-x root/root    usr/include/KPim6/AkonadiXml/akonadi/
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiXml/akonadi/xmlreader.h
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiXml/akonadi/xmlwritejob.h
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiXml/akonadi/xmlwriter.h
-drwxr-xr-x root/root    usr/include/PySide6/
-drwxr-xr-x root/root    usr/include/PySide6/AkonadiCore/
--rw-r--r-- root/root    usr/include/PySide6/AkonadiCore/akonadicore_python.h
 drwxr-xr-x root/root    usr/lib/
 drwxr-xr-x root/root    usr/lib/cmake/
 drwxr-xr-x root/root    usr/lib/cmake/KPim6Akonadi/
@@ -363,27 +360,24 @@ drwxr-xr-x root/root    usr/lib/cmake/KPim6Akonadi/
 -rw-r--r-- root/root    usr/lib/cmake/KPim6Akonadi/KPim6AkonadiTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6Akonadi/KPim6AkonadiTargets.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6Akonadi/KPimAkonadiMacros.cmake
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiAgentBase.so -> libKPim6AkonadiAgentBase.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiAgentBase.so.6 -> libKPim6AkonadiAgentBase.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6AkonadiAgentBase.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiAgentWidgetBase.so -> libKPim6AkonadiAgentWidgetBase.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiAgentWidgetBase.so.6 -> libKPim6AkonadiAgentWidgetBase.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6AkonadiAgentWidgetBase.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiCore.so -> libKPim6AkonadiCore.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiCore.so.6 -> libKPim6AkonadiCore.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6AkonadiCore.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiPrivate.so -> libKPim6AkonadiPrivate.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiPrivate.so.6 -> libKPim6AkonadiPrivate.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6AkonadiPrivate.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiWidgets.so -> libKPim6AkonadiWidgets.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiWidgets.so.6 -> libKPim6AkonadiWidgets.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6AkonadiWidgets.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiXml.so -> libKPim6AkonadiXml.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiXml.so.6 -> libKPim6AkonadiXml.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6AkonadiXml.so.6.8.3
-drwxr-xr-x root/root    usr/lib/python3.15/
-drwxr-xr-x root/root    usr/lib/python3.15/site-packages/
--rwxr-xr-x root/root    usr/lib/python3.15/site-packages/AkonadiCore.cpython-315-x86_64-linux-gnu.so
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiAgentBase.so -> libKPim6AkonadiAgentBase.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiAgentBase.so.6.9 -> libKPim6AkonadiAgentBase.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6AkonadiAgentBase.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiAgentWidgetBase.so -> libKPim6AkonadiAgentWidgetBase.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiAgentWidgetBase.so.6.9 -> libKPim6AkonadiAgentWidgetBase.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6AkonadiAgentWidgetBase.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiCore.so -> libKPim6AkonadiCore.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiCore.so.6.9 -> libKPim6AkonadiCore.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6AkonadiCore.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiPrivate.so -> libKPim6AkonadiPrivate.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiPrivate.so.6.9 -> libKPim6AkonadiPrivate.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6AkonadiPrivate.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiWidgets.so -> libKPim6AkonadiWidgets.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiWidgets.so.6.9 -> libKPim6AkonadiWidgets.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6AkonadiWidgets.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiXml.so -> libKPim6AkonadiXml.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiXml.so.6.9 -> libKPim6AkonadiXml.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6AkonadiXml.so.6.9.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/designer/
@@ -410,9 +404,6 @@ drwxr-xr-x root/root    usr/lib/systemd/
 drwxr-xr-x root/root    usr/lib/systemd/user/
 -rw-r--r-- root/root    usr/lib/systemd/user/akonadi_control.service
 drwxr-xr-x root/root    usr/share/
-drwxr-xr-x root/root    usr/share/PySide6/
-drwxr-xr-x root/root    usr/share/PySide6/typesystems/
--rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_akonadi.xml
 drwxr-xr-x root/root    usr/share/akonadi/
 drwxr-xr-x root/root    usr/share/akonadi/agents/
 -rw-r--r-- root/root    usr/share/akonadi/agents/knutresource.desktop
@@ -463,7 +454,7 @@ drwxr-xr-x root/root    usr/share/icons/hicolor/64x64/apps/
 -rw-r--r-- root/root    usr/share/icons/hicolor/64x64/apps/akonadi.png
 drwxr-xr-x root/root    usr/share/icons/hicolor/scalable/
 drwxr-xr-x root/root    usr/share/icons/hicolor/scalable/apps/
--rw-r--r-- root/root    usr/share/icons/hicolor/scalable/apps/akonadi.svgz
+-rw-r--r-- root/root    usr/share/icons/hicolor/scalable/apps/akonadi.svg
 drwxr-xr-x root/root    usr/share/kdevappwizard/
 drwxr-xr-x root/root    usr/share/kdevappwizard/templates/
 -rw-r--r-- root/root    usr/share/kdevappwizard/templates/akonadiresource.tar.bz2

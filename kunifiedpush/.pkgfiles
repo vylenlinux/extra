@@ -23,8 +23,8 @@ drwxr-xr-x root/root    usr/lib/cmake/KUnifiedPush/
 -rw-r--r-- root/root    usr/lib/cmake/KUnifiedPush/KUnifiedPushTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KUnifiedPush/KUnifiedPushTargets.cmake
 lrwxrwxrwx root/root    usr/lib/libKUnifiedPush.so -> libKUnifiedPush.so.1
-lrwxrwxrwx root/root    usr/lib/libKUnifiedPush.so.1 -> libKUnifiedPush.so.26.08.3
--rwxr-xr-x root/root    usr/lib/libKUnifiedPush.so.26.08.3
+lrwxrwxrwx root/root    usr/lib/libKUnifiedPush.so.1 -> libKUnifiedPush.so.26.12.0
+-rwxr-xr-x root/root    usr/lib/libKUnifiedPush.so.26.12.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/plasma/
@@ -148,6 +148,18 @@ drwxr-xr-x root/root    usr/share/locale/sk/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/sl/
 drwxr-xr-x root/root    usr/share/locale/sl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/kcm_push_notifications.mo
+drwxr-xr-x root/root    usr/share/locale/sr/
+drwxr-xr-x root/root    usr/share/locale/sr/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/kcm_push_notifications.mo
+drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/
+drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/kcm_push_notifications.mo
+drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/
+drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kcm_push_notifications.mo
+drwxr-xr-x root/root    usr/share/locale/sr@latin/
+drwxr-xr-x root/root    usr/share/locale/sr@latin/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/kcm_push_notifications.mo
 drwxr-xr-x root/root    usr/share/locale/sv/
 drwxr-xr-x root/root    usr/share/locale/sv/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sv/LC_MESSAGES/kcm_push_notifications.mo

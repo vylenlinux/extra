@@ -136,9 +136,9 @@ drwxr-xr-x root/root    usr/lib/cmake/KPim6IMAP/
 -rw-r--r-- root/root    usr/lib/cmake/KPim6IMAP/KPim6IMAPConfigVersion.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6IMAP/KPim6IMAPTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6IMAP/KPim6IMAPTargets.cmake
-lrwxrwxrwx root/root    usr/lib/libKPim6IMAP.so -> libKPim6IMAP.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6IMAP.so.6 -> libKPim6IMAP.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6IMAP.so.6.8.3
+lrwxrwxrwx root/root    usr/lib/libKPim6IMAP.so -> libKPim6IMAP.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6IMAP.so.6.9 -> libKPim6IMAP.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6IMAP.so.6.9.0
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/locale/
 drwxr-xr-x root/root    usr/share/locale/ar/
@@ -147,6 +147,9 @@ drwxr-xr-x root/root    usr/share/locale/ar/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/ast/
 drwxr-xr-x root/root    usr/share/locale/ast/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ast/LC_MESSAGES/libkimap6.mo
+drwxr-xr-x root/root    usr/share/locale/bg/
+drwxr-xr-x root/root    usr/share/locale/bg/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/libkimap6.mo
 drwxr-xr-x root/root    usr/share/locale/bs/
 drwxr-xr-x root/root    usr/share/locale/bs/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/bs/LC_MESSAGES/libkimap6.mo

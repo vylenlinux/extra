@@ -6,6 +6,7 @@ drwxr-xr-x root/root    usr/include/KPim6/Gravatar/Gravatar/
 -rw-r--r-- root/root    usr/include/KPim6/Gravatar/Gravatar/GravatarCache
 -rw-r--r-- root/root    usr/include/KPim6/Gravatar/Gravatar/GravatarConfigureSettingsDialog
 -rw-r--r-- root/root    usr/include/KPim6/Gravatar/Gravatar/GravatarConfigureSettingsWidget
+-rw-r--r-- root/root    usr/include/KPim6/Gravatar/Gravatar/GravatarDownloadPixmapDialog
 -rw-r--r-- root/root    usr/include/KPim6/Gravatar/Gravatar/GravatarDownloadPixmapWidget
 -rw-r--r-- root/root    usr/include/KPim6/Gravatar/Gravatar/GravatarResolvUrlJob
 drwxr-xr-x root/root    usr/include/KPim6/Gravatar/gravatar/
@@ -13,6 +14,7 @@ drwxr-xr-x root/root    usr/include/KPim6/Gravatar/gravatar/
 -rw-r--r-- root/root    usr/include/KPim6/Gravatar/gravatar/gravatarcache.h
 -rw-r--r-- root/root    usr/include/KPim6/Gravatar/gravatar/gravatarconfiguresettingsdialog.h
 -rw-r--r-- root/root    usr/include/KPim6/Gravatar/gravatar/gravatarconfiguresettingswidget.h
+-rw-r--r-- root/root    usr/include/KPim6/Gravatar/gravatar/gravatardownloadpixmapdialog.h
 -rw-r--r-- root/root    usr/include/KPim6/Gravatar/gravatar/gravatardownloadpixmapwidget.h
 -rw-r--r-- root/root    usr/include/KPim6/Gravatar/gravatar/gravatarresolvurljob.h
 -rw-r--r-- root/root    usr/include/KPim6/Gravatar/gravatar/gravatarsettings.h
@@ -24,9 +26,9 @@ drwxr-xr-x root/root    usr/lib/cmake/KPim6Gravatar/
 -rw-r--r-- root/root    usr/lib/cmake/KPim6Gravatar/KPim6GravatarConfigVersion.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6Gravatar/KPim6GravatarTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6Gravatar/KPim6GravatarTargets.cmake
-lrwxrwxrwx root/root    usr/lib/libKPim6Gravatar.so -> libKPim6Gravatar.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6Gravatar.so.6 -> libKPim6Gravatar.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6Gravatar.so.6.8.3
+lrwxrwxrwx root/root    usr/lib/libKPim6Gravatar.so -> libKPim6Gravatar.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6Gravatar.so.6.9 -> libKPim6Gravatar.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6Gravatar.so.6.9.0
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/locale/
 drwxr-xr-x root/root    usr/share/locale/ar/
@@ -119,6 +121,9 @@ drwxr-xr-x root/root    usr/share/locale/lt/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/lv/
 drwxr-xr-x root/root    usr/share/locale/lv/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/lv/LC_MESSAGES/libgravatar6.mo
+drwxr-xr-x root/root    usr/share/locale/nb/
+drwxr-xr-x root/root    usr/share/locale/nb/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/nb/LC_MESSAGES/libgravatar6.mo
 drwxr-xr-x root/root    usr/share/locale/nl/
 drwxr-xr-x root/root    usr/share/locale/nl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/libgravatar6.mo

@@ -44,10 +44,10 @@ lrwxrwxrwx root/root    usr/lib/libKF6KonqSettings.so -> libKF6KonqSettings.so.7
 -rwxr-xr-x root/root    usr/lib/libKF6KonqSettings.so.5.97.0
 lrwxrwxrwx root/root    usr/lib/libKF6KonqSettings.so.7 -> libKF6KonqSettings.so.5.97.0
 lrwxrwxrwx root/root    usr/lib/libkonqsidebarplugin.so -> libkonqsidebarplugin.so.6
--rwxr-xr-x root/root    usr/lib/libkonqsidebarplugin.so.26.08.3
-lrwxrwxrwx root/root    usr/lib/libkonqsidebarplugin.so.6 -> libkonqsidebarplugin.so.26.08.3
--rwxr-xr-x root/root    usr/lib/libkonquerorprivate.so.26.08.3
-lrwxrwxrwx root/root    usr/lib/libkonquerorprivate.so.5 -> libkonquerorprivate.so.26.08.3
+-rwxr-xr-x root/root    usr/lib/libkonqsidebarplugin.so.26.12.0
+lrwxrwxrwx root/root    usr/lib/libkonqsidebarplugin.so.6 -> libkonqsidebarplugin.so.26.12.0
+-rwxr-xr-x root/root    usr/lib/libkonquerorprivate.so.26.12.0
+lrwxrwxrwx root/root    usr/lib/libkonquerorprivate.so.5 -> libkonquerorprivate.so.26.12.0
 -rwxr-xr-x root/root    usr/lib/libkwebenginepart.so
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
@@ -84,7 +84,9 @@ drwxr-xr-x root/root    usr/lib/qt6/plugins/konqueror_kcms/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/konqueror_kcms/kcm_bookmarks.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/konqueror_kcms/kcm_history.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/konqueror_kcms/kcm_konq.so
+-rwxr-xr-x root/root    usr/lib/qt6/plugins/konqueror_kcms/kcm_konq_filetypes.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/konqueror_kcms/kcm_performance.so
+-rwxr-xr-x root/root    usr/lib/qt6/plugins/konqueror_kcms/kcm_permissions.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/konqueror_kcms/kcm_speeddial.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/konqueror_kcms/khtml_appearance.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/konqueror_kcms/khtml_behavior.so
@@ -116,6 +118,8 @@ drwxr-xr-x root/root    usr/share/akregator/pics/
 drwxr-xr-x root/root    usr/share/applications/
 -rw-r--r-- root/root    usr/share/applications/bookmarks.desktop
 -rw-r--r-- root/root    usr/share/applications/kcm_bookmarks.desktop
+-rw-r--r-- root/root    usr/share/applications/kcm_konq_filetypes.desktop
+-rw-r--r-- root/root    usr/share/applications/kcm_permissions.desktop
 -rw-r--r-- root/root    usr/share/applications/kcm_speeddial.desktop
 -rwxr-xr-x root/root    usr/share/applications/kfmclient.desktop
 -rwxr-xr-x root/root    usr/share/applications/kfmclient_dir.desktop
@@ -123,6 +127,7 @@ drwxr-xr-x root/root    usr/share/applications/
 -rwxr-xr-x root/root    usr/share/applications/kfmclient_war.desktop
 -rwxr-xr-x root/root    usr/share/applications/konqbrowser.desktop
 -rw-r--r-- root/root    usr/share/applications/org.kde.konqueror.desktop
+-rw-r--r-- root/root    usr/share/applications/permissions.desktop
 -rw-r--r-- root/root    usr/share/applications/speeddial.desktop
 drwxr-xr-x root/root    usr/share/config.kcfg/
 -rw-r--r-- root/root    usr/share/config.kcfg/kcreatewebarchive.kcfg
@@ -278,6 +283,7 @@ drwxr-xr-x root/root    usr/share/locale/ar/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/kcmkonqhtml.mo
@@ -360,6 +366,7 @@ drwxr-xr-x root/root    usr/share/locale/bg/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/kcmkonqhtml.mo
@@ -451,6 +458,7 @@ drwxr-xr-x root/root    usr/share/locale/ca/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/kcmkonqhtml.mo
@@ -478,6 +486,7 @@ drwxr-xr-x root/root    usr/share/locale/ca@valencia/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/kcmkonqhtml.mo
@@ -585,6 +594,7 @@ drwxr-xr-x root/root    usr/share/locale/de/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/kcmkonqhtml.mo
@@ -684,6 +694,7 @@ drwxr-xr-x root/root    usr/share/locale/es/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/kcmkonqhtml.mo
@@ -811,6 +822,7 @@ drwxr-xr-x root/root    usr/share/locale/fr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/kcmkonqhtml.mo
@@ -924,6 +936,7 @@ drwxr-xr-x root/root    usr/share/locale/he/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/kcmkonqhtml.mo
@@ -1128,6 +1141,7 @@ drwxr-xr-x root/root    usr/share/locale/it/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/kcmkonqhtml.mo
@@ -1179,6 +1193,7 @@ drwxr-xr-x root/root    usr/share/locale/ka/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/kcmkonqhtml.mo
@@ -1566,6 +1581,7 @@ drwxr-xr-x root/root    usr/share/locale/nl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/kcmkonqhtml.mo
@@ -1723,6 +1739,7 @@ drwxr-xr-x root/root    usr/share/locale/pt_BR/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/kcmkonqhtml.mo
@@ -1773,6 +1790,7 @@ drwxr-xr-x root/root    usr/share/locale/ru/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/kcmkonqhtml.mo
@@ -1859,6 +1877,7 @@ drwxr-xr-x root/root    usr/share/locale/sk/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/kcmkonqhtml.mo
@@ -1886,6 +1905,7 @@ drwxr-xr-x root/root    usr/share/locale/sl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/kcmkonqhtml.mo
@@ -1933,6 +1953,7 @@ drwxr-xr-x root/root    usr/share/locale/sr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/kcmkonqhtml.mo
@@ -1942,11 +1963,15 @@ drwxr-xr-x root/root    usr/share/locale/sr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/khtmlsettingsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/khtmltts.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/kio6_bookmarks.mo
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/konqsidebar.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/konqueror.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/kshellcmdplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/libkonq.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/searchbarplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/speeddial.mo
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/temporarysavedir.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/uachangerplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/webarchiver.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/webenginepart.mo
 drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/
 drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/
@@ -1956,6 +1981,7 @@ drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/kcmkonqhtml.mo
@@ -1965,11 +1991,15 @@ drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/khtmlsettingsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/khtmltts.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/kio6_bookmarks.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/konqsidebar.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/konqueror.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/kshellcmdplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/libkonq.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/searchbarplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/speeddial.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/temporarysavedir.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/uachangerplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/webarchiver.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/webenginepart.mo
 drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/
 drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/
@@ -1979,6 +2009,7 @@ drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kcmkonqhtml.mo
@@ -1988,11 +2019,15 @@ drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/khtmlsettingsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/khtmltts.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kio6_bookmarks.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/konqsidebar.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/konqueror.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kshellcmdplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/libkonq.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/searchbarplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/speeddial.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/temporarysavedir.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/uachangerplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/webarchiver.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/webenginepart.mo
 drwxr-xr-x root/root    usr/share/locale/sr@latin/
 drwxr-xr-x root/root    usr/share/locale/sr@latin/LC_MESSAGES/
@@ -2002,6 +2037,7 @@ drwxr-xr-x root/root    usr/share/locale/sr@latin/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/kcmkonqhtml.mo
@@ -2011,11 +2047,15 @@ drwxr-xr-x root/root    usr/share/locale/sr@latin/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/khtmlsettingsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/khtmltts.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/kio6_bookmarks.mo
+-rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/konqsidebar.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/konqueror.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/kshellcmdplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/libkonq.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/searchbarplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/speeddial.mo
+-rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/temporarysavedir.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/uachangerplugin.mo
+-rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/webarchiver.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/webenginepart.mo
 drwxr-xr-x root/root    usr/share/locale/sv/
 drwxr-xr-x root/root    usr/share/locale/sv/LC_MESSAGES/
@@ -2185,6 +2225,7 @@ drwxr-xr-x root/root    usr/share/locale/uk/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/kcmkonqhtml.mo
@@ -2309,6 +2350,7 @@ drwxr-xr-x root/root    usr/share/locale/zh_CN/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/dirfilterplugin.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/fsview.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/imgalleryplugin.mo
+-rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/kcm_konq_filetypes.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/kcmbookmarks.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/kcmkonq.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/kcmkonqhtml.mo

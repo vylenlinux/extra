@@ -19,8 +19,8 @@ drwxr-xr-x root/root    usr/lib/cmake/KSaneCore6/
 -rw-r--r-- root/root    usr/lib/cmake/KSaneCore6/KSaneCore6Targets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KSaneCore6/KSaneCore6Targets.cmake
 lrwxrwxrwx root/root    usr/lib/libKSaneCore6.so -> libKSaneCore6.so.1
-lrwxrwxrwx root/root    usr/lib/libKSaneCore6.so.1 -> libKSaneCore6.so.26.08.3
--rwxr-xr-x root/root    usr/lib/libKSaneCore6.so.26.08.3
+lrwxrwxrwx root/root    usr/lib/libKSaneCore6.so.1 -> libKSaneCore6.so.26.12.0
+-rwxr-xr-x root/root    usr/lib/libKSaneCore6.so.26.12.0
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/locale/
 drwxr-xr-x root/root    usr/share/locale/ar/
@@ -98,6 +98,9 @@ drwxr-xr-x root/root    usr/share/locale/lt/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/lv/
 drwxr-xr-x root/root    usr/share/locale/lv/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/lv/LC_MESSAGES/ksanecore.mo
+drwxr-xr-x root/root    usr/share/locale/nb/
+drwxr-xr-x root/root    usr/share/locale/nb/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/nb/LC_MESSAGES/ksanecore.mo
 drwxr-xr-x root/root    usr/share/locale/nl/
 drwxr-xr-x root/root    usr/share/locale/nl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/ksanecore.mo

@@ -34,17 +34,16 @@ drwxr-xr-x root/root    usr/lib/cmake/KPim6AddressbookImportExport/
 -rw-r--r-- root/root    usr/lib/cmake/KPim6AddressbookImportExport/KPim6AddressbookImportExportTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6AddressbookImportExport/KPim6AddressbookImportExportTargets.cmake
 lrwxrwxrwx root/root    usr/lib/libKPim6AddressbookImportExport.so -> libKPim6AddressbookImportExport.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6AddressbookImportExport.so.6 -> libKPim6AddressbookImportExport.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6AddressbookImportExport.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libkaddressbookprivate.so.6 -> libkaddressbookprivate.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libkaddressbookprivate.so.6.8.3
+lrwxrwxrwx root/root    usr/lib/libKPim6AddressbookImportExport.so.6 -> libKPim6AddressbookImportExport.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6AddressbookImportExport.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libkaddressbookprivate.so.6 -> libkaddressbookprivate.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libkaddressbookprivate.so.6.9.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/kaddressbookpart.so
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/kaddressbook/
--rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/kaddressbook/kaddressbook_config_activities.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/kaddressbook/kaddressbook_config_ldap.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/kaddressbook/kaddressbook_config_plugins.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/kaddressbook/kaddressbook_config_userfeedback.so

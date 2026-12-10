@@ -6,7 +6,7 @@ homepage="https://kontact.kde.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=akonadiconsole
-version=26.08.3
+version=26.12.0
 release=1
 source="https://download.kde.org/stable/release-service/$version/src/$name-$version.tar.xz"
 
@@ -14,10 +14,15 @@ build() {
     cmake -S "${name}-${version}" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
+        \
         -DBUILD_TESTING=OFF \
+        -DBUILD_PYTHON_BINDINGS="$(emerald is-installed pyside6 && printf "ON" || printf "OFF")" \
+        \
         -Wno-author
 
     cmake --build build

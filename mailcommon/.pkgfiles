@@ -53,6 +53,7 @@ drwxr-xr-x root/root    usr/include/KPim6/MailCommon/MailCommon/
 -rw-r--r-- root/root    usr/include/KPim6/MailCommon/MailCommon/SnippetWidget
 -rw-r--r-- root/root    usr/include/KPim6/MailCommon/MailCommon/SnippetsManager
 -rw-r--r-- root/root    usr/include/KPim6/MailCommon/MailCommon/SnippetsModel
+-rw-r--r-- root/root    usr/include/KPim6/MailCommon/MailCommon/SnoozeAttribute
 -rw-r--r-- root/root    usr/include/KPim6/MailCommon/MailCommon/Tag
 -rw-r--r-- root/root    usr/include/KPim6/MailCommon/MailCommon/TagWidget
 drwxr-xr-x root/root    usr/include/KPim6/MailCommon/mailcommon/
@@ -110,6 +111,7 @@ drwxr-xr-x root/root    usr/include/KPim6/MailCommon/mailcommon/
 -rw-r--r-- root/root    usr/include/KPim6/MailCommon/mailcommon/snippetsmodel.h
 -rw-r--r-- root/root    usr/include/KPim6/MailCommon/mailcommon/snippettreeview.h
 -rw-r--r-- root/root    usr/include/KPim6/MailCommon/mailcommon/snippetwidget.h
+-rw-r--r-- root/root    usr/include/KPim6/MailCommon/mailcommon/snoozeattribute.h
 -rw-r--r-- root/root    usr/include/KPim6/MailCommon/mailcommon/tag.h
 -rw-r--r-- root/root    usr/include/KPim6/MailCommon/mailcommon/tagwidget.h
 -rw-r--r-- root/root    usr/include/KPim6/MailCommon/mailcommon_version.h
@@ -120,13 +122,21 @@ drwxr-xr-x root/root    usr/lib/cmake/KPim6MailCommon/
 -rw-r--r-- root/root    usr/lib/cmake/KPim6MailCommon/KPim6MailCommonConfigVersion.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6MailCommon/KPim6MailCommonTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6MailCommon/KPim6MailCommonTargets.cmake
-lrwxrwxrwx root/root    usr/lib/libKPim6MailCommon.so -> libKPim6MailCommon.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6MailCommon.so.6 -> libKPim6MailCommon.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6MailCommon.so.6.8.3
+lrwxrwxrwx root/root    usr/lib/libKPim6MailCommon.so -> libKPim6MailCommon.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6MailCommon.so.6.9 -> libKPim6MailCommon.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6MailCommon.so.6.9.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/designer/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/designer/mailcommon6widgets.so
+drwxr-xr-x root/root    usr/lib/qt6/qml/
+drwxr-xr-x root/root    usr/lib/qt6/qml/org/
+drwxr-xr-x root/root    usr/lib/qt6/qml/org/kde/
+drwxr-xr-x root/root    usr/lib/qt6/qml/org/kde/mailcommon/
+-rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/mailcommon/kde-qmlmodule.version
+-rwxr-xr-x root/root    usr/lib/qt6/qml/org/kde/mailcommon/libmailcommon_quick_plugin.so
+-rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/mailcommon/mailcommon_quick_plugin.qmltypes
+-rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/mailcommon/qmldir
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/locale/
 drwxr-xr-x root/root    usr/share/locale/ar/

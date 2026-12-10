@@ -42,9 +42,9 @@ drwxr-xr-x root/root    usr/lib/cmake/Okular6/
 -rw-r--r-- root/root    usr/lib/cmake/Okular6/Okular6ConfigVersion.cmake
 -rw-r--r-- root/root    usr/lib/cmake/Okular6/Okular6Targets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/Okular6/Okular6Targets.cmake
-lrwxrwxrwx root/root    usr/lib/libOkular6Core.so -> libOkular6Core.so.4
-lrwxrwxrwx root/root    usr/lib/libOkular6Core.so.4 -> libOkular6Core.so.4.0.0
--rwxr-xr-x root/root    usr/lib/libOkular6Core.so.4.0.0
+lrwxrwxrwx root/root    usr/lib/libOkular6Core.so -> libOkular6Core.so.5
+lrwxrwxrwx root/root    usr/lib/libOkular6Core.so.5 -> libOkular6Core.so.5.0.0
+-rwxr-xr-x root/root    usr/lib/libOkular6Core.so.5.0.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/kf6/
@@ -1111,8 +1111,10 @@ drwxr-xr-x root/root    usr/share/locale/sr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/okular_markdown.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/okular_mobi.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/okular_poppler.mo
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/okular_tiff.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/okular_txt.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/okular_xps.mo
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/org.kde.active.documentviewer.mo
 drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/
 drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/okular.mo
@@ -1127,8 +1129,10 @@ drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/okular_markdown.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/okular_mobi.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/okular_poppler.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/okular_tiff.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/okular_txt.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/okular_xps.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/org.kde.active.documentviewer.mo
 drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/
 drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/okular.mo
@@ -1143,8 +1147,10 @@ drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/okular_markdown.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/okular_mobi.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/okular_poppler.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/okular_tiff.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/okular_txt.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/okular_xps.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/org.kde.active.documentviewer.mo
 drwxr-xr-x root/root    usr/share/locale/sr@latin/
 drwxr-xr-x root/root    usr/share/locale/sr@latin/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/okular.mo
@@ -1159,8 +1165,10 @@ drwxr-xr-x root/root    usr/share/locale/sr@latin/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/okular_markdown.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/okular_mobi.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/okular_poppler.mo
+-rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/okular_tiff.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/okular_txt.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/okular_xps.mo
+-rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/org.kde.active.documentviewer.mo
 drwxr-xr-x root/root    usr/share/locale/sv/
 drwxr-xr-x root/root    usr/share/locale/sv/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sv/LC_MESSAGES/okular.mo

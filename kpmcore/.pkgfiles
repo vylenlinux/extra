@@ -18,6 +18,8 @@ drwxr-xr-x root/root    usr/include/kpmcore/core/
 -rw-r--r-- root/root    usr/include/kpmcore/core/partitionrole.h
 -rw-r--r-- root/root    usr/include/kpmcore/core/partitiontable.h
 -rw-r--r-- root/root    usr/include/kpmcore/core/smartattribute.h
+-rw-r--r-- root/root    usr/include/kpmcore/core/smartdetails.h
+-rw-r--r-- root/root    usr/include/kpmcore/core/smartnvmehealth.h
 -rw-r--r-- root/root    usr/include/kpmcore/core/smartstatus.h
 -rw-r--r-- root/root    usr/include/kpmcore/core/softwareraid.h
 -rw-r--r-- root/root    usr/include/kpmcore/core/volumemanagerdevice.h
@@ -36,6 +38,7 @@ drwxr-xr-x root/root    usr/include/kpmcore/fs/
 -rw-r--r-- root/root    usr/include/kpmcore/fs/fat32.h
 -rw-r--r-- root/root    usr/include/kpmcore/fs/filesystem.h
 -rw-r--r-- root/root    usr/include/kpmcore/fs/filesystemfactory.h
+-rw-r--r-- root/root    usr/include/kpmcore/fs/filesystemproperty.h
 -rw-r--r-- root/root    usr/include/kpmcore/fs/freebsdswap.h
 -rw-r--r-- root/root    usr/include/kpmcore/fs/hfs.h
 -rw-r--r-- root/root    usr/include/kpmcore/fs/hfsplus.h
@@ -84,8 +87,10 @@ drwxr-xr-x root/root    usr/include/kpmcore/ops/
 -rw-r--r-- root/root    usr/include/kpmcore/ops/setpartflagsoperation.h
 -rw-r--r-- root/root    usr/include/kpmcore/ops/setpartlabeloperation.h
 -rw-r--r-- root/root    usr/include/kpmcore/ops/takeownershipoperation.h
+-rw-r--r-- root/root    usr/include/kpmcore/ops/trimoperation.h
 drwxr-xr-x root/root    usr/include/kpmcore/util/
 -rw-r--r-- root/root    usr/include/kpmcore/util/capacity.h
+-rw-r--r-- root/root    usr/include/kpmcore/util/devicereadbenchmark.h
 -rw-r--r-- root/root    usr/include/kpmcore/util/externalcommand.h
 -rw-r--r-- root/root    usr/include/kpmcore/util/globallog.h
 -rw-r--r-- root/root    usr/include/kpmcore/util/helpers.h
@@ -100,9 +105,9 @@ drwxr-xr-x root/root    usr/lib/cmake/KPMcore/
 -rw-r--r-- root/root    usr/lib/cmake/KPMcore/KPMcoreTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPMcore/KPMcoreTargets.cmake
 -rwxr-xr-x root/root    usr/lib/kpmcore_externalcommand
-lrwxrwxrwx root/root    usr/lib/libkpmcore.so -> libkpmcore.so.13
-lrwxrwxrwx root/root    usr/lib/libkpmcore.so.13 -> libkpmcore.so.26.08.3
--rwxr-xr-x root/root    usr/lib/libkpmcore.so.26.08.3
+lrwxrwxrwx root/root    usr/lib/libkpmcore.so -> libkpmcore.so.14
+lrwxrwxrwx root/root    usr/lib/libkpmcore.so.14 -> libkpmcore.so.26.12.0
+-rwxr-xr-x root/root    usr/lib/libkpmcore.so.26.12.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/kpmcore/

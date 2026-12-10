@@ -37,6 +37,9 @@ drwxr-xr-x root/root    usr/share/locale/cs/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/de/
 drwxr-xr-x root/root    usr/share/locale/de/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/kio6_admin.mo
+drwxr-xr-x root/root    usr/share/locale/el/
+drwxr-xr-x root/root    usr/share/locale/el/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/el/LC_MESSAGES/kio6_admin.mo
 drwxr-xr-x root/root    usr/share/locale/en_GB/
 drwxr-xr-x root/root    usr/share/locale/en_GB/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/en_GB/LC_MESSAGES/kio6_admin.mo
@@ -91,6 +94,9 @@ drwxr-xr-x root/root    usr/share/locale/ko/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/lt/
 drwxr-xr-x root/root    usr/share/locale/lt/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/lt/LC_MESSAGES/kio6_admin.mo
+drwxr-xr-x root/root    usr/share/locale/nb/
+drwxr-xr-x root/root    usr/share/locale/nb/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/nb/LC_MESSAGES/kio6_admin.mo
 drwxr-xr-x root/root    usr/share/locale/nl/
 drwxr-xr-x root/root    usr/share/locale/nl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/kio6_admin.mo

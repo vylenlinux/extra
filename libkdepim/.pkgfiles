@@ -33,9 +33,9 @@ drwxr-xr-x root/root    usr/lib/cmake/KPim6Libkdepim/
 -rw-r--r-- root/root    usr/lib/cmake/KPim6Libkdepim/KPim6LibkdepimTargets.cmake
 drwxr-xr-x root/root    usr/lib/cmake/KPim6MailTransportDBusService/
 -rw-r--r-- root/root    usr/lib/cmake/KPim6MailTransportDBusService/KPim6MailTransportDBusServiceConfig.cmake
-lrwxrwxrwx root/root    usr/lib/libKPim6Libkdepim.so -> libKPim6Libkdepim.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6Libkdepim.so.6 -> libKPim6Libkdepim.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6Libkdepim.so.6.8.3
+lrwxrwxrwx root/root    usr/lib/libKPim6Libkdepim.so -> libKPim6Libkdepim.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6Libkdepim.so.6.9 -> libKPim6Libkdepim.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6Libkdepim.so.6.9.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/designer/

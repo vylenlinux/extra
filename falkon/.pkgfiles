@@ -2,13 +2,14 @@ drwxr-xr-x root/root    usr/
 drwxr-xr-x root/root    usr/bin/
 -rwxr-xr-x root/root    usr/bin/falkon
 drwxr-xr-x root/root    usr/lib/
--rwxr-xr-x root/root    usr/lib/libFalkonPrivate.so.26.08.3
-lrwxrwxrwx root/root    usr/lib/libFalkonPrivate.so.3 -> libFalkonPrivate.so.26.08.3
+-rwxr-xr-x root/root    usr/lib/libFalkonPrivate.so.26.12.0
+lrwxrwxrwx root/root    usr/lib/libFalkonPrivate.so.3 -> libFalkonPrivate.so.26.12.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/falkon/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/falkon/AutoScroll.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/falkon/FlashCookieManager.so
+-rwxr-xr-x root/root    usr/lib/qt6/plugins/falkon/GnomeKeyringPasswords.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/falkon/GreaseMonkey.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/falkon/KDEFrameworksIntegration.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/falkon/MouseGestures.so
@@ -982,10 +983,14 @@ drwxr-xr-x root/root    usr/share/locale/sr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_autoscroll_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_flashcookiemanager_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_greasemonkey_qt.qm
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_hellopython.mo
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_helloqml.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_kdeframeworksintegration_qt.qm
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_middleclickloader.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_mousegestures_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_pim_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_qt.qm
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_runaction.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_statusbaricons_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_tabmanager_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/falkon_testplugin_qt.qm
@@ -994,10 +999,14 @@ drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_autoscroll_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_flashcookiemanager_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_greasemonkey_qt.qm
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_hellopython.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_helloqml.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_kdeframeworksintegration_qt.qm
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_middleclickloader.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_mousegestures_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_pim_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_qt.qm
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_runaction.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_statusbaricons_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_tabmanager_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/falkon_testplugin_qt.qm
@@ -1006,10 +1015,14 @@ drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_autoscroll_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_flashcookiemanager_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_greasemonkey_qt.qm
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_hellopython.mo
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_helloqml.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_kdeframeworksintegration_qt.qm
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_middleclickloader.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_mousegestures_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_pim_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_qt.qm
+-rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_runaction.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_statusbaricons_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_tabmanager_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/falkon_testplugin_qt.qm
@@ -1018,10 +1031,14 @@ drwxr-xr-x root/root    usr/share/locale/sr@latin/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_autoscroll_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_flashcookiemanager_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_greasemonkey_qt.qm
+-rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_hellopython.mo
+-rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_helloqml.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_kdeframeworksintegration_qt.qm
+-rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_middleclickloader.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_mousegestures_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_pim_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_qt.qm
+-rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_runaction.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_statusbaricons_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_tabmanager_qt.qm
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/falkon_testplugin_qt.qm

@@ -199,6 +199,18 @@ drwxr-xr-x root/root    usr/include/KPim6/MessageCore/MessageCore/
 -rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/AutocryptStorage
 -rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/AutocryptUtils
 -rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/ColorUtil
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/DKIMCheckPolicy
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/DKIMCheckSignatureJob
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/DKIMHeaderParser
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/DKIMInfo
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/DKIMKeyRecord
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/DKIMManager
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/DKIMManagerAuthenticationServer
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/DKIMManagerKey
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/DKIMManagerRules
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/DKIMRule
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/DMARCInfo
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/DMARCPolicyJob
 -rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/DateFormatter
 -rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/ImageCollector
 -rw-r--r-- root/root    usr/include/KPim6/MessageCore/MessageCore/MailingList
@@ -218,6 +230,18 @@ drwxr-xr-x root/root    usr/include/KPim6/MessageCore/messagecore/
 -rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/autocryptutils.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/colorutil.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/dateformatter.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/dkimcheckpolicy.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/dkimchecksignaturejob.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/dkimheaderparser.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/dkiminfo.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/dkimkeyrecord.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/dkimmanager.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/dkimmanagerauthenticationserver.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/dkimmanagerkey.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/dkimmanagerrules.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/dkimrule.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/dmarcinfo.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/dmarcpolicyjob.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/globalsettings_messagecore.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/imagecollector.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore/mailinglist.h
@@ -228,11 +252,14 @@ drwxr-xr-x root/root    usr/include/KPim6/MessageCore/messagecore/
 -rw-r--r-- root/root    usr/include/KPim6/MessageCore/messagecore_version.h
 drwxr-xr-x root/root    usr/include/KPim6/MessageList/
 drwxr-xr-x root/root    usr/include/KPim6/MessageList/MessageList/
+-rw-r--r-- root/root    usr/include/KPim6/MessageList/MessageList/Aggregation
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/MessageList/AggregationComboBox
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/MessageList/AggregationConfigButton
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/MessageList/Enums
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/MessageList/MD5Hash
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/MessageList/MessageListUtil
+-rw-r--r-- root/root    usr/include/KPim6/MessageList/MessageList/MessageModel
+-rw-r--r-- root/root    usr/include/KPim6/MessageList/MessageList/OptionSet
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/MessageList/Pane
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/MessageList/QuickSearchLine
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/MessageList/SearchLineCommand
@@ -244,6 +271,7 @@ drwxr-xr-x root/root    usr/include/KPim6/MessageList/MessageList/
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/MessageList/View
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/MessageList/WidgetBase
 drwxr-xr-x root/root    usr/include/KPim6/MessageList/messagelist/
+-rw-r--r-- root/root    usr/include/KPim6/MessageList/messagelist/aggregation.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/messagelist/aggregationcombobox.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/messagelist/aggregationconfigbutton.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/messagelist/config-messagelist.h
@@ -252,6 +280,8 @@ drwxr-xr-x root/root    usr/include/KPim6/MessageList/messagelist/
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/messagelist/messagelist_export.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/messagelist/messagelistsettings.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/messagelist/messagelistutil.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageList/messagelist/messagemodel.h
+-rw-r--r-- root/root    usr/include/KPim6/MessageList/messagelist/optionset.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/messagelist/pane.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/messagelist/quicksearchline.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageList/messagelist/searchlinecommand.h
@@ -271,20 +301,10 @@ drwxr-xr-x root/root    usr/include/KPim6/MessageViewer/MessageViewer/
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/CSSHelper
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/CSSHelperBase
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/ConfigureWidget
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMCheckPolicy
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMCheckSignatureJob
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMHeaderParser
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMInfo
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMKeyRecord
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMManageRulesDialog
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMManageRulesWidget
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMManager
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMManagerAuthenticationServer
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMManagerKey
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMManagerKeyDialog
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMManagerKeyWidget
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMManagerRules
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMRule
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMViewerMenu
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/DKIMWidgetInfo
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/MessageViewer/FileHtmlWriter
@@ -349,20 +369,10 @@ drwxr-xr-x root/root    usr/include/KPim6/MessageViewer/messageviewer/
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/configurewidget.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/csshelper.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/csshelperbase.h
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimcheckpolicy.h
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimchecksignaturejob.h
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimheaderparser.h
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkiminfo.h
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimkeyrecord.h
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimmanager.h
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimmanagerauthenticationserver.h
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimmanagerkey.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimmanagerkeydialog.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimmanagerkeywidget.h
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimmanagerrules.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimmanagerulesdialog.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimmanageruleswidget.h
--rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimrule.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimviewermenu.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/dkimwidgetinfo.h
 -rw-r--r-- root/root    usr/include/KPim6/MessageViewer/messageviewer/filehtmlwriter.h
@@ -594,27 +604,27 @@ drwxr-xr-x root/root    usr/lib/cmake/KPim6WebEngineViewer/
 -rw-r--r-- root/root    usr/lib/cmake/KPim6WebEngineViewer/KPim6WebEngineViewerConfigVersion.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6WebEngineViewer/KPim6WebEngineViewerTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6WebEngineViewer/KPim6WebEngineViewerTargets.cmake
-lrwxrwxrwx root/root    usr/lib/libKPim6MessageComposer.so -> libKPim6MessageComposer.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6MessageComposer.so.6 -> libKPim6MessageComposer.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6MessageComposer.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6MessageCore.so -> libKPim6MessageCore.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6MessageCore.so.6 -> libKPim6MessageCore.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6MessageCore.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6MessageList.so -> libKPim6MessageList.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6MessageList.so.6 -> libKPim6MessageList.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6MessageList.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6MessageViewer.so -> libKPim6MessageViewer.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6MessageViewer.so.6 -> libKPim6MessageViewer.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6MessageViewer.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6MimeTreeParser.so -> libKPim6MimeTreeParser.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6MimeTreeParser.so.6 -> libKPim6MimeTreeParser.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6MimeTreeParser.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6TemplateParser.so -> libKPim6TemplateParser.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6TemplateParser.so.6 -> libKPim6TemplateParser.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6TemplateParser.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6WebEngineViewer.so -> libKPim6WebEngineViewer.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6WebEngineViewer.so.6 -> libKPim6WebEngineViewer.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6WebEngineViewer.so.6.8.3
+lrwxrwxrwx root/root    usr/lib/libKPim6MessageComposer.so -> libKPim6MessageComposer.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6MessageComposer.so.6.9 -> libKPim6MessageComposer.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6MessageComposer.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6MessageCore.so -> libKPim6MessageCore.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6MessageCore.so.6.9 -> libKPim6MessageCore.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6MessageCore.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6MessageList.so -> libKPim6MessageList.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6MessageList.so.6.9 -> libKPim6MessageList.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6MessageList.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6MessageViewer.so -> libKPim6MessageViewer.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6MessageViewer.so.6.9 -> libKPim6MessageViewer.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6MessageViewer.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6MimeTreeParser.so -> libKPim6MimeTreeParser.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6MimeTreeParser.so.6.9 -> libKPim6MimeTreeParser.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6MimeTreeParser.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6TemplateParser.so -> libKPim6TemplateParser.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6TemplateParser.so.6.9 -> libKPim6TemplateParser.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6TemplateParser.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6WebEngineViewer.so -> libKPim6WebEngineViewer.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6WebEngineViewer.so.6.9 -> libKPim6WebEngineViewer.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6WebEngineViewer.so.6.9.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/

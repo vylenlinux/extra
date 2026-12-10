@@ -23,9 +23,9 @@ drwxr-xr-x root/root    usr/lib/cmake/KPim6SMTP/
 -rw-r--r-- root/root    usr/lib/cmake/KPim6SMTP/KPim6SMTPConfigVersion.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6SMTP/KPim6SMTPTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6SMTP/KPim6SMTPTargets.cmake
-lrwxrwxrwx root/root    usr/lib/libKPim6SMTP.so -> libKPim6SMTP.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6SMTP.so.6 -> libKPim6SMTP.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6SMTP.so.6.8.3
+lrwxrwxrwx root/root    usr/lib/libKPim6SMTP.so -> libKPim6SMTP.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6SMTP.so.6.9 -> libKPim6SMTP.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6SMTP.so.6.9.0
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/locale/
 drwxr-xr-x root/root    usr/share/locale/ar/
@@ -118,6 +118,9 @@ drwxr-xr-x root/root    usr/share/locale/lv/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/mr/
 drwxr-xr-x root/root    usr/share/locale/mr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/mr/LC_MESSAGES/libksmtp6.mo
+drwxr-xr-x root/root    usr/share/locale/nb/
+drwxr-xr-x root/root    usr/share/locale/nb/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/nb/LC_MESSAGES/libksmtp6.mo
 drwxr-xr-x root/root    usr/share/locale/nds/
 drwxr-xr-x root/root    usr/share/locale/nds/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/nds/LC_MESSAGES/libksmtp6.mo

@@ -14,6 +14,7 @@ drwxr-xr-x root/root    usr/include/KPim6/MimeTreeParserCore/MimeTreeParserCore/
 -rw-r--r-- root/root    usr/include/KPim6/MimeTreeParserCore/MimeTreeParserCore/PartMetaData
 -rw-r--r-- root/root    usr/include/KPim6/MimeTreeParserCore/MimeTreeParserCore/PartModel
 -rw-r--r-- root/root    usr/include/KPim6/MimeTreeParserCore/MimeTreeParserCore/UrlHandler
+-rw-r--r-- root/root    usr/include/KPim6/MimeTreeParserCore/mimetreeparser_core_version.h
 drwxr-xr-x root/root    usr/include/KPim6/MimeTreeParserCore/mimetreeparsercore/
 -rw-r--r-- root/root    usr/include/KPim6/MimeTreeParserCore/mimetreeparsercore/attachmentmodel.h
 -rw-r--r-- root/root    usr/include/KPim6/MimeTreeParserCore/mimetreeparsercore/cryptohelper.h
@@ -51,12 +52,12 @@ drwxr-xr-x root/root    usr/lib/cmake/KPim6MimeTreeParserWidgets/
 -rw-r--r-- root/root    usr/lib/cmake/KPim6MimeTreeParserWidgets/KPim6MimeTreeParserWidgetsConfigVersion.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6MimeTreeParserWidgets/KPim6MimeTreeParserWidgetsTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6MimeTreeParserWidgets/KPim6MimeTreeParserWidgetsTargets.cmake
-lrwxrwxrwx root/root    usr/lib/libKPim6MimeTreeParserCore.so -> libKPim6MimeTreeParserCore.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6MimeTreeParserCore.so.6 -> libKPim6MimeTreeParserCore.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6MimeTreeParserCore.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6MimeTreeParserWidgets.so -> libKPim6MimeTreeParserWidgets.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6MimeTreeParserWidgets.so.6 -> libKPim6MimeTreeParserWidgets.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6MimeTreeParserWidgets.so.6.8.3
+lrwxrwxrwx root/root    usr/lib/libKPim6MimeTreeParserCore.so -> libKPim6MimeTreeParserCore.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6MimeTreeParserCore.so.6.9 -> libKPim6MimeTreeParserCore.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6MimeTreeParserCore.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6MimeTreeParserWidgets.so -> libKPim6MimeTreeParserWidgets.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6MimeTreeParserWidgets.so.6.9 -> libKPim6MimeTreeParserWidgets.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6MimeTreeParserWidgets.so.6.9.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/mkspecs/
 drwxr-xr-x root/root    usr/lib/qt6/mkspecs/modules/
@@ -81,13 +82,14 @@ drwxr-xr-x root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/
 -rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/foodestablishment.svg
 -rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/funicular.svg
 drwxr-xr-x root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/itinerary/
--rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/itinerary/FlightReservationComponent.qml
+-rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/itinerary/EventReservationComponent.qml
 -rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/itinerary/FoodReservationComponent.qml
 -rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/itinerary/HotelReservationComponent.qml
 -rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/itinerary/ItineraryComponent.qml
 -rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/itinerary/ItineraryReservationComponent.qml
+-rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/itinerary/JourneyReservationComponent.qml
 -rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/itinerary/JourneySectionStopDelegateLineSegment.qml
--rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/itinerary/TrainReservationComponent.qml
+-rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/itinerary/ReservationHeader.qml
 -rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/itinerary/TransportIcon.qml
 -rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/itinerary/TripMenu.qml
 -rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/pim/mimetreeparser/kde-qmlmodule.version

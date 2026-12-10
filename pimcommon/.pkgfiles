@@ -18,7 +18,6 @@ drwxr-xr-x root/root    usr/include/KPim6/PimCommon/PimCommon/
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/PimCommon/GenericPlugin
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/PimCommon/GenericPluginManager
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/PimCommon/KActionMenuChangeCase
--rw-r--r-- root/root    usr/include/KPim6/PimCommon/PimCommon/LineEditWithAutoCorrection
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/PimCommon/LineEditWithCompleterNg
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/PimCommon/NetworkManager
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/PimCommon/PimUtil
@@ -48,7 +47,6 @@ drwxr-xr-x root/root    usr/include/KPim6/PimCommon/pimcommon/
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/pimcommon/genericpluginmanager.h
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/pimcommon/imapresourcesettings.h
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/pimcommon/kactionmenuchangecase.h
--rw-r--r-- root/root    usr/include/KPim6/PimCommon/pimcommon/lineeditwithautocorrection.h
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/pimcommon/lineeditwithcompleterng.h
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/pimcommon/networkmanager.h
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/pimcommon/pimcommon_export.h
@@ -63,15 +61,6 @@ drwxr-xr-x root/root    usr/include/KPim6/PimCommon/pimcommon/
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/pimcommon/templatelistwidget.h
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/pimcommon/templatemanager.h
 -rw-r--r-- root/root    usr/include/KPim6/PimCommon/pimcommon_version.h
-drwxr-xr-x root/root    usr/include/KPim6/PimCommonActivities/
-drwxr-xr-x root/root    usr/include/KPim6/PimCommonActivities/PimCommonActivities/
--rw-r--r-- root/root    usr/include/KPim6/PimCommonActivities/PimCommonActivities/ActivitiesBaseManager
--rw-r--r-- root/root    usr/include/KPim6/PimCommonActivities/PimCommonActivities/ConfigureActivitiesWidget
-drwxr-xr-x root/root    usr/include/KPim6/PimCommonActivities/pimcommonactivities/
--rw-r--r-- root/root    usr/include/KPim6/PimCommonActivities/pimcommonactivities/activitiesbasemanager.h
--rw-r--r-- root/root    usr/include/KPim6/PimCommonActivities/pimcommonactivities/configureactivitieswidget.h
--rw-r--r-- root/root    usr/include/KPim6/PimCommonActivities/pimcommonactivities/pimcommonactivities_export.h
--rw-r--r-- root/root    usr/include/KPim6/PimCommonActivities/pimcommonactivities_version.h
 drwxr-xr-x root/root    usr/include/KPim6/PimCommonAkonadi/
 drwxr-xr-x root/root    usr/include/KPim6/PimCommonAkonadi/PimCommonAkonadi/
 -rw-r--r-- root/root    usr/include/KPim6/PimCommonAkonadi/PimCommonAkonadi/AddresseeLineEdit
@@ -118,25 +107,17 @@ drwxr-xr-x root/root    usr/lib/cmake/KPim6PimCommon/
 -rw-r--r-- root/root    usr/lib/cmake/KPim6PimCommon/KPim6PimCommonConfigVersion.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6PimCommon/KPim6PimCommonTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6PimCommon/KPim6PimCommonTargets.cmake
-drwxr-xr-x root/root    usr/lib/cmake/KPim6PimCommonActivities/
--rw-r--r-- root/root    usr/lib/cmake/KPim6PimCommonActivities/KPim6PimCommonActivitiesConfig.cmake
--rw-r--r-- root/root    usr/lib/cmake/KPim6PimCommonActivities/KPim6PimCommonActivitiesConfigVersion.cmake
--rw-r--r-- root/root    usr/lib/cmake/KPim6PimCommonActivities/KPim6PimCommonActivitiesTargets-release.cmake
--rw-r--r-- root/root    usr/lib/cmake/KPim6PimCommonActivities/KPim6PimCommonActivitiesTargets.cmake
 drwxr-xr-x root/root    usr/lib/cmake/KPim6PimCommonAkonadi/
 -rw-r--r-- root/root    usr/lib/cmake/KPim6PimCommonAkonadi/KPim6PimCommonAkonadiConfig.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6PimCommonAkonadi/KPim6PimCommonAkonadiConfigVersion.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6PimCommonAkonadi/KPim6PimCommonAkonadiTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6PimCommonAkonadi/KPim6PimCommonAkonadiTargets.cmake
-lrwxrwxrwx root/root    usr/lib/libKPim6PimCommon.so -> libKPim6PimCommon.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6PimCommon.so.6 -> libKPim6PimCommon.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6PimCommon.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6PimCommonActivities.so -> libKPim6PimCommonActivities.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6PimCommonActivities.so.6 -> libKPim6PimCommonActivities.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6PimCommonActivities.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6PimCommonAkonadi.so -> libKPim6PimCommonAkonadi.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6PimCommonAkonadi.so.6 -> libKPim6PimCommonAkonadi.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6PimCommonAkonadi.so.6.8.3
+lrwxrwxrwx root/root    usr/lib/libKPim6PimCommon.so -> libKPim6PimCommon.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6PimCommon.so.6.9 -> libKPim6PimCommon.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6PimCommon.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6PimCommonAkonadi.so -> libKPim6PimCommonAkonadi.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6PimCommonAkonadi.so.6.9 -> libKPim6PimCommonAkonadi.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6PimCommonAkonadi.so.6.9.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/designer/
@@ -150,6 +131,9 @@ drwxr-xr-x root/root    usr/share/locale/ar/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/ast/
 drwxr-xr-x root/root    usr/share/locale/ast/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ast/LC_MESSAGES/libpimcommon6.mo
+drwxr-xr-x root/root    usr/share/locale/bg/
+drwxr-xr-x root/root    usr/share/locale/bg/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/libpimcommon6.mo
 drwxr-xr-x root/root    usr/share/locale/bs/
 drwxr-xr-x root/root    usr/share/locale/bs/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/bs/LC_MESSAGES/libpimcommon6.mo

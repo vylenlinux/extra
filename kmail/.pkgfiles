@@ -5,15 +5,16 @@ drwxr-xr-x root/root    usr/bin/
 -rwxr-xr-x root/root    usr/bin/akonadi_mailfilter_agent
 -rwxr-xr-x root/root    usr/bin/akonadi_mailmerge_agent
 -rwxr-xr-x root/root    usr/bin/akonadi_sendlater_agent
+-rwxr-xr-x root/root    usr/bin/akonadi_snooze_agent
 -rwxr-xr-x root/root    usr/bin/akonadi_unifiedmailbox_agent
 -rwxr-xr-x root/root    usr/bin/kmail
 -rwxr-xr-x root/root    usr/bin/kmail-refresh-settings
 -rwxr-xr-x root/root    usr/bin/ktnef
 drwxr-xr-x root/root    usr/lib/
-lrwxrwxrwx root/root    usr/lib/libkmailprivate.so.6 -> libkmailprivate.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libkmailprivate.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libmailfilteragentprivate.so.6 -> libmailfilteragentprivate.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libmailfilteragentprivate.so.6.8.3
+lrwxrwxrwx root/root    usr/lib/libkmailprivate.so.6 -> libkmailprivate.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libkmailprivate.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libmailfilteragentprivate.so.6 -> libmailfilteragentprivate.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libmailfilteragentprivate.so.6.9.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/kmailpart.so
@@ -23,8 +24,10 @@ drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/akonadi/config/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/akonadi/config/archivemailagentconfig.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/akonadi/config/followupreminderagentconfig.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/akonadi/config/sendlateragentconfig.so
+-rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/akonadi/config/snoozeagentconfig.so
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/kmail/
+-rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/kmail/kcm_kmail_accessibility.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/kmail/kcm_kmail_accounts.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/kmail/kcm_kmail_appearance.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/kmail/kcm_kmail_composer.so
@@ -45,6 +48,7 @@ drwxr-xr-x root/root    usr/share/akonadi/agents/
 -rw-r--r-- root/root    usr/share/akonadi/agents/mailfilteragent.desktop
 -rw-r--r-- root/root    usr/share/akonadi/agents/mailmergeagent.desktop
 -rw-r--r-- root/root    usr/share/akonadi/agents/sendlateragent.desktop
+-rw-r--r-- root/root    usr/share/akonadi/agents/snoozeagent.desktop
 -rw-r--r-- root/root    usr/share/akonadi/agents/unifiedmailboxagent.desktop
 drwxr-xr-x root/root    usr/share/applications/
 -rwxr-xr-x root/root    usr/share/applications/kmail_view.desktop
@@ -52,8 +56,13 @@ drwxr-xr-x root/root    usr/share/applications/
 -rwxr-xr-x root/root    usr/share/applications/org.kde.kmail2.desktop
 -rwxr-xr-x root/root    usr/share/applications/org.kde.ktnef.desktop
 drwxr-xr-x root/root    usr/share/config.kcfg/
+-rw-r--r-- root/root    usr/share/config.kcfg/akonadi_unifiedmailbox.kcfg
 -rw-r--r-- root/root    usr/share/config.kcfg/archivemailagentsettings.kcfg
+-rw-r--r-- root/root    usr/share/config.kcfg/followupreminderagentsettings.kcfg
 -rw-r--r-- root/root    usr/share/config.kcfg/kmail.kcfg
+-rw-r--r-- root/root    usr/share/config.kcfg/mailmergeagentsettings.kcfg
+-rw-r--r-- root/root    usr/share/config.kcfg/sendlateragentsettings.kcfg
+-rw-r--r-- root/root    usr/share/config.kcfg/snoozeagentsettings.kcfg
 drwxr-xr-x root/root    usr/share/dbus-1/
 drwxr-xr-x root/root    usr/share/dbus-1/interfaces/
 -rw-r--r-- root/root    usr/share/dbus-1/interfaces/org.kde.kmail.kmail.xml
@@ -137,6 +146,7 @@ drwxr-xr-x root/root    usr/share/knotifications6/
 -rw-r--r-- root/root    usr/share/knotifications6/akonadi_mailfilter_agent.notifyrc
 -rw-r--r-- root/root    usr/share/knotifications6/akonadi_mailmerge_agent.notifyrc
 -rw-r--r-- root/root    usr/share/knotifications6/akonadi_sendlater_agent.notifyrc
+-rw-r--r-- root/root    usr/share/knotifications6/akonadi_snooze_agent.notifyrc
 -rw-r--r-- root/root    usr/share/knotifications6/kmail2.notifyrc
 -rw-r--r-- root/root    usr/share/knotifications6/kontact.notifyrc
 drwxr-xr-x root/root    usr/share/locale/
@@ -150,6 +160,7 @@ drwxr-xr-x root/root    usr/share/locale/ar/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/kmail.mo
@@ -194,6 +205,7 @@ drwxr-xr-x root/root    usr/share/locale/bg/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/kmail.mo
@@ -219,6 +231,7 @@ drwxr-xr-x root/root    usr/share/locale/ca/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/kmail.mo
@@ -230,6 +243,7 @@ drwxr-xr-x root/root    usr/share/locale/ca@valencia/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/kmail.mo
@@ -265,6 +279,7 @@ drwxr-xr-x root/root    usr/share/locale/de/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/kmail.mo
@@ -308,6 +323,7 @@ drwxr-xr-x root/root    usr/share/locale/es/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/kmail.mo
@@ -354,6 +370,7 @@ drwxr-xr-x root/root    usr/share/locale/fr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/kmail.mo
@@ -390,6 +407,7 @@ drwxr-xr-x root/root    usr/share/locale/he/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/kmail.mo
@@ -456,6 +474,7 @@ drwxr-xr-x root/root    usr/share/locale/it/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/kmail.mo
@@ -478,6 +497,7 @@ drwxr-xr-x root/root    usr/share/locale/ka/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/kmail.mo
@@ -501,6 +521,7 @@ drwxr-xr-x root/root    usr/share/locale/ko/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/kmail.mo
@@ -565,6 +586,7 @@ drwxr-xr-x root/root    usr/share/locale/nl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/kmail.mo
@@ -605,6 +627,7 @@ drwxr-xr-x root/root    usr/share/locale/pt_BR/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/kmail.mo
@@ -623,6 +646,7 @@ drwxr-xr-x root/root    usr/share/locale/ru/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/kmail.mo
@@ -652,6 +676,7 @@ drwxr-xr-x root/root    usr/share/locale/sk/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/kmail.mo
@@ -663,6 +688,7 @@ drwxr-xr-x root/root    usr/share/locale/sl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/kmail.mo
@@ -732,6 +758,7 @@ drwxr-xr-x root/root    usr/share/locale/tr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/kmail.mo
@@ -754,6 +781,7 @@ drwxr-xr-x root/root    usr/share/locale/uk/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/kmail.mo
@@ -777,6 +805,7 @@ drwxr-xr-x root/root    usr/share/locale/zh_CN/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/akonadi_mailfilter_agent.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/akonadi_mailmerge_agent.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/akonadi_sendlater_agent.mo
+-rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/akonadi_snooze_agent.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/akonadi_unifiedmailbox_agent.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/kmail-refresh-settings.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/kmail.mo

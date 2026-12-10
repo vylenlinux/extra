@@ -9,7 +9,6 @@ drwxr-xr-x root/root    usr/include/
 drwxr-xr-x root/root    usr/include/KPim6/
 drwxr-xr-x root/root    usr/include/KPim6/AkonadiCalendar/
 drwxr-xr-x root/root    usr/include/KPim6/AkonadiCalendar/Akonadi/
--rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendar/Akonadi/BlockAlarmsAttribute
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendar/Akonadi/CalFilterPartStatusProxyModel
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendar/Akonadi/CalFilterProxyModel
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendar/Akonadi/CalendarBase
@@ -33,7 +32,6 @@ drwxr-xr-x root/root    usr/include/KPim6/AkonadiCalendar/Akonadi/
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendar/akonadi-calendar_version.h
 drwxr-xr-x root/root    usr/include/KPim6/AkonadiCalendar/akonadi/
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendar/akonadi/akonadi-calendar_export.h
--rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendar/akonadi/blockalarmsattribute.h
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendar/akonadi/calendarbase.h
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendar/akonadi/calendarclipboard.h
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendar/akonadi/calendarsettings.h
@@ -57,14 +55,13 @@ drwxr-xr-x root/root    usr/include/KPim6/AkonadiCalendar/akonadi/
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendar/akonadi/todopurger.h
 drwxr-xr-x root/root    usr/include/KPim6/AkonadiCalendarCore/
 drwxr-xr-x root/root    usr/include/KPim6/AkonadiCalendarCore/Akonadi/
+-rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendarCore/Akonadi/BlockAlarmsAttribute
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendarCore/Akonadi/FreeBusyProviderBase
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendarCore/akonadi-calendar-core_version.h
 drwxr-xr-x root/root    usr/include/KPim6/AkonadiCalendarCore/akonadi/
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendarCore/akonadi/akonadi-calendar-core_export.h
+-rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendarCore/akonadi/blockalarmsattribute.h
 -rw-r--r-- root/root    usr/include/KPim6/AkonadiCalendarCore/akonadi/freebusyproviderbase.h
-drwxr-xr-x root/root    usr/include/PySide6/
-drwxr-xr-x root/root    usr/include/PySide6/AkonadiCalendar/
--rw-r--r-- root/root    usr/include/PySide6/AkonadiCalendar/akonadicalendar_python.h
 drwxr-xr-x root/root    usr/lib/
 drwxr-xr-x root/root    usr/lib/cmake/
 drwxr-xr-x root/root    usr/lib/cmake/KPim6AkonadiCalendar/
@@ -77,15 +74,12 @@ drwxr-xr-x root/root    usr/lib/cmake/KPim6AkonadiCalendarCore/
 -rw-r--r-- root/root    usr/lib/cmake/KPim6AkonadiCalendarCore/KPim6AkonadiCalendarCoreConfigVersion.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6AkonadiCalendarCore/KPim6AkonadiCalendarCoreTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KPim6AkonadiCalendarCore/KPim6AkonadiCalendarCoreTargets.cmake
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiCalendar.so -> libKPim6AkonadiCalendar.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiCalendar.so.6 -> libKPim6AkonadiCalendar.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6AkonadiCalendar.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiCalendarCore.so -> libKPim6AkonadiCalendarCore.so.6
-lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiCalendarCore.so.6 -> libKPim6AkonadiCalendarCore.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6AkonadiCalendarCore.so.6.8.3
-drwxr-xr-x root/root    usr/lib/python3.15/
-drwxr-xr-x root/root    usr/lib/python3.15/site-packages/
--rwxr-xr-x root/root    usr/lib/python3.15/site-packages/AkonadiCalendar.cpython-315-x86_64-linux-gnu.so
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiCalendar.so -> libKPim6AkonadiCalendar.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiCalendar.so.6.9 -> libKPim6AkonadiCalendar.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6AkonadiCalendar.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiCalendarCore.so -> libKPim6AkonadiCalendarCore.so.6.9
+lrwxrwxrwx root/root    usr/lib/libKPim6AkonadiCalendarCore.so.6.9 -> libKPim6AkonadiCalendarCore.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6AkonadiCalendarCore.so.6.9.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/akonadi_serializer_kcalcore.so
@@ -93,9 +87,6 @@ drwxr-xr-x root/root    usr/lib/qt6/plugins/kf6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/kf6/org.kde.kcalendarcore.calendars/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/kf6/org.kde.kcalendarcore.calendars/libakonadicalendarplugin.so
 drwxr-xr-x root/root    usr/share/
-drwxr-xr-x root/root    usr/share/PySide6/
-drwxr-xr-x root/root    usr/share/PySide6/typesystems/
--rw-r--r-- root/root    usr/share/PySide6/typesystems/typesystem_akonadi_calendar.xml
 drwxr-xr-x root/root    usr/share/akonadi/
 drwxr-xr-x root/root    usr/share/akonadi/plugins/
 drwxr-xr-x root/root    usr/share/akonadi/plugins/serializer/

@@ -1,38 +1,39 @@
 drwxr-xr-x root/root    etc/
 drwxr-xr-x root/root    etc/xdg/
+drwxr-xr-x root/root    etc/xdg/autostart/
+-rw-r--r-- root/root    etc/xdg/autostart/org.kde.akonadimcpprotocol.desktop
 -rw-r--r-- root/root    etc/xdg/kmail.antispamrc
 -rw-r--r-- root/root    etc/xdg/kmail.antivirusrc
 drwxr-xr-x root/root    usr/
 drwxr-xr-x root/root    usr/bin/
+-rwxr-xr-x root/root    usr/bin/akonadimcpprotocol
 -rwxr-xr-x root/root    usr/bin/kmail_antivir.sh
 -rwxr-xr-x root/root    usr/bin/kmail_clamav.sh
 -rwxr-xr-x root/root    usr/bin/kmail_fprot.sh
 -rwxr-xr-x root/root    usr/bin/kmail_sav.sh
 drwxr-xr-x root/root    usr/lib/
-lrwxrwxrwx root/root    usr/lib/libKPim6AutoGenerateText.so.6 -> libKPim6AutoGenerateText.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libKPim6AutoGenerateText.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libadblockplugin.so.6 -> libadblockplugin.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libadblockplugin.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libakonadidatasetools.so.6 -> libakonadidatasetools.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libakonadidatasetools.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libdkimverifyconfigure.so.6 -> libdkimverifyconfigure.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libdkimverifyconfigure.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libexpireaccounttrashfolderconfig.so.6 -> libexpireaccounttrashfolderconfig.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libexpireaccounttrashfolderconfig.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libfolderconfiguresettings.so.6 -> libfolderconfiguresettings.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libfolderconfiguresettings.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libkaddressbookmergelibprivate.so.6 -> libkaddressbookmergelibprivate.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libkaddressbookmergelibprivate.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libkmailconfirmbeforedeleting.so.6 -> libkmailconfirmbeforedeleting.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libkmailconfirmbeforedeleting.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libkmailmarkdown.so.6 -> libkmailmarkdown.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libkmailmarkdown.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libkmailquicktextpluginprivate.so.6 -> libkmailquicktextpluginprivate.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libkmailquicktextpluginprivate.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libopenurlwithconfigure.so.6 -> libopenurlwithconfigure.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libopenurlwithconfigure.so.6.8.3
-lrwxrwxrwx root/root    usr/lib/libshorturlpluginprivate.so.6 -> libshorturlpluginprivate.so.6.8.3
--rwxr-xr-x root/root    usr/lib/libshorturlpluginprivate.so.6.8.3
+lrwxrwxrwx root/root    usr/lib/libKPim6AutoGenerateText.so.6 -> libKPim6AutoGenerateText.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libKPim6AutoGenerateText.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libakonadidatasetools.so.6 -> libakonadidatasetools.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libakonadidatasetools.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libdkimverifyconfigure.so.6 -> libdkimverifyconfigure.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libdkimverifyconfigure.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libexpireaccounttrashfolderconfig.so.6 -> libexpireaccounttrashfolderconfig.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libexpireaccounttrashfolderconfig.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libfolderconfiguresettings.so.6 -> libfolderconfiguresettings.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libfolderconfiguresettings.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libkaddressbookmergelibprivate.so.6 -> libkaddressbookmergelibprivate.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libkaddressbookmergelibprivate.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libkmailconfirmbeforedeleting.so.6 -> libkmailconfirmbeforedeleting.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libkmailconfirmbeforedeleting.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libkmailmarkdown.so.6 -> libkmailmarkdown.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libkmailmarkdown.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libkmailquicktextpluginprivate.so.6 -> libkmailquicktextpluginprivate.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libkmailquicktextpluginprivate.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libopenurlwithconfigure.so.6 -> libopenurlwithconfigure.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libopenurlwithconfigure.so.6.9.0
+lrwxrwxrwx root/root    usr/lib/libshorturlpluginprivate.so.6 -> libshorturlpluginprivate.so.6.9.0
+-rwxr-xr-x root/root    usr/lib/libshorturlpluginprivate.so.6.9.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/autogeneratetext/
@@ -64,6 +65,8 @@ drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kaddressbook/mainview/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kaddressbook/mainview/kaddressbook_sendmailplugin.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kaddressbook/mainview/kaddressbook_sendvcardsplugin.so
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/
+drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/akonadimcpserver/
+-rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/akonadimcpserver/kcm_akonadi_mcp_protocol.so
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/kleopatra/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kcms/kleopatra/kcm_kmail_gnupgsystem.so
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kmail/
@@ -97,19 +100,14 @@ drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kmail/plugineditorgrammar/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kmail/plugineditorgrammar/kmail_languagetoolplugin.so
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kmail/plugineditorinit/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/kmail/plugineditorinit/kmail_externalcomposereditorplugin.so
-drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/ldapactivities/
--rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/ldapactivities/kldapactivitiesplugin.so
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/libksieve/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/libksieve/emaillineeditplugin.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/libksieve/imapfoldercompletionplugin.so
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/mailtransport/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/mailtransport/mailtransport_sendplugin.so
-drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/mailtransportactivities/
--rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/mailtransportactivities/kmailtransportactivitiesplugin.so
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/messageviewer/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/messageviewer/bodypartformatter/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/messageviewer/bodypartformatter/messageviewer_bodypartformatter_application_gnupgwks.so
--rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/messageviewer/bodypartformatter/messageviewer_bodypartformatter_application_mstnef.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/messageviewer/bodypartformatter/messageviewer_bodypartformatter_pkpass.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/messageviewer/bodypartformatter/messageviewer_bodypartformatter_semantic.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/messageviewer/bodypartformatter/messageviewer_bodypartformatter_text_calendar.so
@@ -152,20 +150,21 @@ drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/templateparser/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/templateparser/templateparseraddressrequesterplugin.so
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/webengineviewer/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/webengineviewer/urlinterceptor/
--rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/webengineviewer/urlinterceptor/webengineviewer_adblockplugin.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/pim6/webengineviewer/urlinterceptor/webengineviewer_donottrackplugin.so
 drwxr-xr-x root/root    usr/lib/qt6/plugins/plasmacalendarplugins/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/plasmacalendarplugins/pimevents.so
-drwxr-xr-x root/root    usr/lib/qt6/plugins/plasmacalendarplugins/pimevents/
--rw-r--r-- root/root    usr/lib/qt6/plugins/plasmacalendarplugins/pimevents/PimEventsConfig.qml
 drwxr-xr-x root/root    usr/lib/qt6/qml/
 drwxr-xr-x root/root    usr/lib/qt6/qml/org/
 drwxr-xr-x root/root    usr/lib/qt6/qml/org/kde/
-drwxr-xr-x root/root    usr/lib/qt6/qml/org/kde/plasma/
-drwxr-xr-x root/root    usr/lib/qt6/qml/org/kde/plasma/PimCalendars/
--rwxr-xr-x root/root    usr/lib/qt6/qml/org/kde/plasma/PimCalendars/libpimcalendarsplugin.so
--rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/plasma/PimCalendars/qmldir
+drwxr-xr-x root/root    usr/lib/qt6/qml/org/kde/CalendarEventsPlugin/
+-rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/CalendarEventsPlugin/PimEventsConfig.qml
+-rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/CalendarEventsPlugin/kde-qmlmodule.version
+-rwxr-xr-x root/root    usr/lib/qt6/qml/org/kde/CalendarEventsPlugin/libpimcalendarsplugin.so
+-rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/CalendarEventsPlugin/pimcalendarsplugin.qmltypes
+-rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/CalendarEventsPlugin/qmldir
 drwxr-xr-x root/root    usr/share/
+drwxr-xr-x root/root    usr/share/knotifications6/
+-rw-r--r-- root/root    usr/share/knotifications6/akonadimcpprotocol.notifyrc
 drwxr-xr-x root/root    usr/share/locale/
 drwxr-xr-x root/root    usr/share/locale/af/
 drwxr-xr-x root/root    usr/share/locale/af/LC_MESSAGES/
@@ -173,6 +172,7 @@ drwxr-xr-x root/root    usr/share/locale/af/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/af/LC_MESSAGES/korganizer_plugins.mo
 drwxr-xr-x root/root    usr/share/locale/ar/
 drwxr-xr-x root/root    usr/share/locale/ar/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/importwizard_plugins.mo
@@ -191,7 +191,6 @@ drwxr-xr-x root/root    usr/share/locale/ar/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ar/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -218,7 +217,6 @@ drwxr-xr-x root/root    usr/share/locale/ast/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ast/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ast/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ast/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/ast/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ast/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/ast/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ast/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -245,7 +243,6 @@ drwxr-xr-x root/root    usr/share/locale/az/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/az/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/az/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/az/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/az/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/az/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/az/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/az/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -263,6 +260,7 @@ drwxr-xr-x root/root    usr/share/locale/be/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/be/LC_MESSAGES/messageviewer_text_vcard_plugin.mo
 drwxr-xr-x root/root    usr/share/locale/bg/
 drwxr-xr-x root/root    usr/share/locale/bg/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/importwizard_plugins.mo
@@ -281,7 +279,6 @@ drwxr-xr-x root/root    usr/share/locale/bg/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -305,11 +302,11 @@ drwxr-xr-x root/root    usr/share/locale/bs/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/bs/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/bs/LC_MESSAGES/kaddressbook_importexportplugins.mo
 -rw-r--r-- root/root    usr/share/locale/bs/LC_MESSAGES/korganizer_plugins.mo
--rw-r--r-- root/root    usr/share/locale/bs/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/bs/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/bs/LC_MESSAGES/messageviewer_text_vcard_plugin.mo
 drwxr-xr-x root/root    usr/share/locale/ca/
 drwxr-xr-x root/root    usr/share/locale/ca/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/importwizard_plugins.mo
@@ -328,7 +325,6 @@ drwxr-xr-x root/root    usr/share/locale/ca/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -340,6 +336,7 @@ drwxr-xr-x root/root    usr/share/locale/ca/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ca/LC_MESSAGES/webengineurlinterceptor.mo
 drwxr-xr-x root/root    usr/share/locale/ca@valencia/
 drwxr-xr-x root/root    usr/share/locale/ca@valencia/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/importwizard_plugins.mo
@@ -358,7 +355,6 @@ drwxr-xr-x root/root    usr/share/locale/ca@valencia/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ca@valencia/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -388,7 +384,6 @@ drwxr-xr-x root/root    usr/share/locale/cs/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -419,7 +414,6 @@ drwxr-xr-x root/root    usr/share/locale/da/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/da/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/da/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/da/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/da/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/da/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/da/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/da/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -431,6 +425,7 @@ drwxr-xr-x root/root    usr/share/locale/da/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/da/LC_MESSAGES/webengineurlinterceptor.mo
 drwxr-xr-x root/root    usr/share/locale/de/
 drwxr-xr-x root/root    usr/share/locale/de/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/importwizard_plugins.mo
@@ -449,7 +444,6 @@ drwxr-xr-x root/root    usr/share/locale/de/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/de/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -464,7 +458,6 @@ drwxr-xr-x root/root    usr/share/locale/el/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/el/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/el/LC_MESSAGES/kaddressbook_importexportplugins.mo
 -rw-r--r-- root/root    usr/share/locale/el/LC_MESSAGES/korganizer_plugins.mo
--rw-r--r-- root/root    usr/share/locale/el/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/el/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/el/LC_MESSAGES/messageviewer_text_vcard_plugin.mo
 drwxr-xr-x root/root    usr/share/locale/en_GB/
@@ -484,7 +477,6 @@ drwxr-xr-x root/root    usr/share/locale/en_GB/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/en_GB/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/en_GB/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/en_GB/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/en_GB/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/en_GB/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/en_GB/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/en_GB/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -511,7 +503,6 @@ drwxr-xr-x root/root    usr/share/locale/eo/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/eo/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/eo/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/eo/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/eo/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/eo/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/eo/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/eo/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -523,6 +514,7 @@ drwxr-xr-x root/root    usr/share/locale/eo/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/eo/LC_MESSAGES/webengineurlinterceptor.mo
 drwxr-xr-x root/root    usr/share/locale/es/
 drwxr-xr-x root/root    usr/share/locale/es/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/importwizard_plugins.mo
@@ -541,7 +533,6 @@ drwxr-xr-x root/root    usr/share/locale/es/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/es/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -567,7 +558,6 @@ drwxr-xr-x root/root    usr/share/locale/et/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/et/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/et/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/et/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/et/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/et/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/et/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/et/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -597,7 +587,6 @@ drwxr-xr-x root/root    usr/share/locale/eu/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/eu/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/eu/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/eu/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/eu/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/eu/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/eu/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/eu/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -633,7 +622,6 @@ drwxr-xr-x root/root    usr/share/locale/fi/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/fi/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/fi/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/fi/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/fi/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/fi/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/fi/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/fi/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -645,6 +633,7 @@ drwxr-xr-x root/root    usr/share/locale/fi/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/fi/LC_MESSAGES/webengineurlinterceptor.mo
 drwxr-xr-x root/root    usr/share/locale/fr/
 drwxr-xr-x root/root    usr/share/locale/fr/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/importwizard_plugins.mo
@@ -663,7 +652,6 @@ drwxr-xr-x root/root    usr/share/locale/fr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/fr/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -699,7 +687,6 @@ drwxr-xr-x root/root    usr/share/locale/ga/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ga/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ga/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/ga/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/ga/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ga/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/ga/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ga/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -727,7 +714,6 @@ drwxr-xr-x root/root    usr/share/locale/gl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/gl/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/gl/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/gl/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/gl/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/gl/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/gl/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/gl/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -739,6 +725,7 @@ drwxr-xr-x root/root    usr/share/locale/gl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/gl/LC_MESSAGES/webengineurlinterceptor.mo
 drwxr-xr-x root/root    usr/share/locale/he/
 drwxr-xr-x root/root    usr/share/locale/he/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/importwizard_plugins.mo
@@ -757,7 +744,6 @@ drwxr-xr-x root/root    usr/share/locale/he/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/he/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -784,7 +770,6 @@ drwxr-xr-x root/root    usr/share/locale/hi/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/hi/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/hi/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/hi/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/hi/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/hi/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/hi/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/hi/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -813,13 +798,13 @@ drwxr-xr-x root/root    usr/share/locale/hu/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/hu/LC_MESSAGES/importwizard_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/hu/LC_MESSAGES/kaddressbook_importexportplugins.mo
 -rw-r--r-- root/root    usr/share/locale/hu/LC_MESSAGES/korganizer_plugins.mo
--rw-r--r-- root/root    usr/share/locale/hu/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/hu/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/hu/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/hu/LC_MESSAGES/messageviewer_text_vcard_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/hu/LC_MESSAGES/webengineurlinterceptor.mo
 drwxr-xr-x root/root    usr/share/locale/ia/
 drwxr-xr-x root/root    usr/share/locale/ia/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/ia/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/ia/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ia/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ia/LC_MESSAGES/importwizard_plugins.mo
@@ -838,7 +823,6 @@ drwxr-xr-x root/root    usr/share/locale/ia/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ia/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ia/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/ia/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/ia/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ia/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/ia/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ia/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -856,6 +840,7 @@ drwxr-xr-x root/root    usr/share/locale/is/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/is/LC_MESSAGES/messageviewer_text_vcard_plugin.mo
 drwxr-xr-x root/root    usr/share/locale/it/
 drwxr-xr-x root/root    usr/share/locale/it/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/importwizard_plugins.mo
@@ -874,7 +859,6 @@ drwxr-xr-x root/root    usr/share/locale/it/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/it/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -901,7 +885,6 @@ drwxr-xr-x root/root    usr/share/locale/ja/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ja/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ja/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ja/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/ja/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ja/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/ja/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ja/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -913,6 +896,7 @@ drwxr-xr-x root/root    usr/share/locale/ja/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ja/LC_MESSAGES/webengineurlinterceptor.mo
 drwxr-xr-x root/root    usr/share/locale/ka/
 drwxr-xr-x root/root    usr/share/locale/ka/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/importwizard_plugins.mo
@@ -931,7 +915,6 @@ drwxr-xr-x root/root    usr/share/locale/ka/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -946,7 +929,6 @@ drwxr-xr-x root/root    usr/share/locale/kk/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/kk/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/kk/LC_MESSAGES/kaddressbook_importexportplugins.mo
 -rw-r--r-- root/root    usr/share/locale/kk/LC_MESSAGES/korganizer_plugins.mo
--rw-r--r-- root/root    usr/share/locale/kk/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/kk/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/kk/LC_MESSAGES/messageviewer_text_vcard_plugin.mo
 drwxr-xr-x root/root    usr/share/locale/km/
@@ -976,7 +958,6 @@ drwxr-xr-x root/root    usr/share/locale/ko/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1006,7 +987,6 @@ drwxr-xr-x root/root    usr/share/locale/lt/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/lt/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/lt/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/lt/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/lt/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/lt/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/lt/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/lt/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1038,7 +1018,6 @@ drwxr-xr-x root/root    usr/share/locale/mr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/mr/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/mr/LC_MESSAGES/kaddressbook_importexportplugins.mo
 -rw-r--r-- root/root    usr/share/locale/mr/LC_MESSAGES/korganizer_plugins.mo
--rw-r--r-- root/root    usr/share/locale/mr/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/mr/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/mr/LC_MESSAGES/messageviewer_text_vcard_plugin.mo
 drwxr-xr-x root/root    usr/share/locale/ms/
@@ -1052,7 +1031,6 @@ drwxr-xr-x root/root    usr/share/locale/nb/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/nb/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/nb/LC_MESSAGES/kaddressbook_importexportplugins.mo
 -rw-r--r-- root/root    usr/share/locale/nb/LC_MESSAGES/korganizer_plugins.mo
--rw-r--r-- root/root    usr/share/locale/nb/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/nb/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/nb/LC_MESSAGES/messageviewer_text_vcard_plugin.mo
 drwxr-xr-x root/root    usr/share/locale/nds/
@@ -1060,7 +1038,6 @@ drwxr-xr-x root/root    usr/share/locale/nds/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/nds/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/nds/LC_MESSAGES/kaddressbook_importexportplugins.mo
 -rw-r--r-- root/root    usr/share/locale/nds/LC_MESSAGES/korganizer_plugins.mo
--rw-r--r-- root/root    usr/share/locale/nds/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/nds/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/nds/LC_MESSAGES/messageviewer_text_vcard_plugin.mo
 drwxr-xr-x root/root    usr/share/locale/ne/
@@ -1071,6 +1048,7 @@ drwxr-xr-x root/root    usr/share/locale/ne/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ne/LC_MESSAGES/messageviewer_text_vcard_plugin.mo
 drwxr-xr-x root/root    usr/share/locale/nl/
 drwxr-xr-x root/root    usr/share/locale/nl/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/importwizard_plugins.mo
@@ -1089,7 +1067,6 @@ drwxr-xr-x root/root    usr/share/locale/nl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/nl/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1133,7 +1110,6 @@ drwxr-xr-x root/root    usr/share/locale/pl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/pl/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/pl/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/pl/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/pl/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/pl/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/pl/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/pl/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1160,7 +1136,6 @@ drwxr-xr-x root/root    usr/share/locale/pt/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/pt/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/pt/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/pt/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/pt/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/pt/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/pt/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/pt/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1172,6 +1147,7 @@ drwxr-xr-x root/root    usr/share/locale/pt/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/pt/LC_MESSAGES/webengineurlinterceptor.mo
 drwxr-xr-x root/root    usr/share/locale/pt_BR/
 drwxr-xr-x root/root    usr/share/locale/pt_BR/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/importwizard_plugins.mo
@@ -1190,7 +1166,6 @@ drwxr-xr-x root/root    usr/share/locale/pt_BR/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1207,12 +1182,12 @@ drwxr-xr-x root/root    usr/share/locale/ro/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ro/LC_MESSAGES/importwizard_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ro/LC_MESSAGES/kaddressbook_importexportplugins.mo
 -rw-r--r-- root/root    usr/share/locale/ro/LC_MESSAGES/korganizer_plugins.mo
--rw-r--r-- root/root    usr/share/locale/ro/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ro/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/ro/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ro/LC_MESSAGES/messageviewer_text_vcard_plugin.mo
 drwxr-xr-x root/root    usr/share/locale/ru/
 drwxr-xr-x root/root    usr/share/locale/ru/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/importwizard_plugins.mo
@@ -1231,7 +1206,6 @@ drwxr-xr-x root/root    usr/share/locale/ru/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1258,7 +1232,6 @@ drwxr-xr-x root/root    usr/share/locale/sa/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sa/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/sa/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/sa/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/sa/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sa/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/sa/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sa/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1276,6 +1249,7 @@ drwxr-xr-x root/root    usr/share/locale/se/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/se/LC_MESSAGES/messageviewer_text_vcard_plugin.mo
 drwxr-xr-x root/root    usr/share/locale/sk/
 drwxr-xr-x root/root    usr/share/locale/sk/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/importwizard_plugins.mo
@@ -1294,7 +1268,6 @@ drwxr-xr-x root/root    usr/share/locale/sk/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1306,6 +1279,7 @@ drwxr-xr-x root/root    usr/share/locale/sk/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sk/LC_MESSAGES/webengineurlinterceptor.mo
 drwxr-xr-x root/root    usr/share/locale/sl/
 drwxr-xr-x root/root    usr/share/locale/sl/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/importwizard_plugins.mo
@@ -1324,7 +1298,6 @@ drwxr-xr-x root/root    usr/share/locale/sl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1351,7 +1324,6 @@ drwxr-xr-x root/root    usr/share/locale/sr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1373,7 +1345,6 @@ drwxr-xr-x root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavian/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1395,7 +1366,6 @@ drwxr-xr-x root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@ijekavianlatin/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1417,7 +1387,6 @@ drwxr-xr-x root/root    usr/share/locale/sr@latin/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/kmailtransport_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sr@latin/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1445,7 +1414,6 @@ drwxr-xr-x root/root    usr/share/locale/sv/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sv/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/sv/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/sv/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/sv/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sv/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/sv/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/sv/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1475,7 +1443,6 @@ drwxr-xr-x root/root    usr/share/locale/ta/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ta/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ta/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/ta/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/ta/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ta/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/ta/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ta/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1499,6 +1466,7 @@ drwxr-xr-x root/root    usr/share/locale/th/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/th/LC_MESSAGES/messageviewer_text_vcard_plugin.mo
 drwxr-xr-x root/root    usr/share/locale/tr/
 drwxr-xr-x root/root    usr/share/locale/tr/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/importwizard_plugins.mo
@@ -1517,7 +1485,6 @@ drwxr-xr-x root/root    usr/share/locale/tr/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/tr/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1547,7 +1514,6 @@ drwxr-xr-x root/root    usr/share/locale/ug/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ug/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/ug/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/ug/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/ug/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ug/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/ug/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/ug/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1559,6 +1525,7 @@ drwxr-xr-x root/root    usr/share/locale/ug/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ug/LC_MESSAGES/webengineurlinterceptor.mo
 drwxr-xr-x root/root    usr/share/locale/uk/
 drwxr-xr-x root/root    usr/share/locale/uk/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/importwizard_plugins.mo
@@ -1577,7 +1544,6 @@ drwxr-xr-x root/root    usr/share/locale/uk/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/uk/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1611,6 +1577,7 @@ drwxr-xr-x root/root    usr/share/locale/xh/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/xh/LC_MESSAGES/korganizer_plugins.mo
 drwxr-xr-x root/root    usr/share/locale/zh_CN/
 drwxr-xr-x root/root    usr/share/locale/zh_CN/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/akonadimcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/cryptopageplugin.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/customtoolsplugin.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/importwizard_plugins.mo
@@ -1629,7 +1596,6 @@ drwxr-xr-x root/root    usr/share/locale/zh_CN/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/messageviewer_text_calendar_plugin.mo
@@ -1659,7 +1625,6 @@ drwxr-xr-x root/root    usr/share/locale/zh_TW/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/zh_TW/LC_MESSAGES/korganizer_plugins.mo
 -rw-r--r-- root/root    usr/share/locale/zh_TW/LC_MESSAGES/libpimautogeneratetext.mo
 -rw-r--r-- root/root    usr/share/locale/zh_TW/LC_MESSAGES/messageviewer_application_gnupgwks_plugin.mo
--rw-r--r-- root/root    usr/share/locale/zh_TW/LC_MESSAGES/messageviewer_application_mstnef_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/zh_TW/LC_MESSAGES/messageviewer_bodypartformatter_pkpass.mo
 -rw-r--r-- root/root    usr/share/locale/zh_TW/LC_MESSAGES/messageviewer_semantic_plugin.mo
 -rw-r--r-- root/root    usr/share/locale/zh_TW/LC_MESSAGES/messageviewer_text_calendar_plugin.mo

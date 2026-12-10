@@ -13,7 +13,6 @@ drwxr-xr-x root/root    usr/lib/qt6/qml/
 drwxr-xr-x root/root    usr/lib/qt6/qml/org/
 drwxr-xr-x root/root    usr/lib/qt6/qml/org/kde/
 drwxr-xr-x root/root    usr/lib/qt6/qml/org/kde/kdenlive/
--rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/kdenlive/AssetMenu.qml
 -rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/kdenlive/AudioLevels.qml
 -rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/kdenlive/AudioRecordButton.qml
 -rw-r--r-- root/root    usr/lib/qt6/qml/org/kde/kdenlive/AudioRecordingControls.qml
@@ -296,6 +295,7 @@ drwxr-xr-x root/root    usr/share/kdenlive/effects/
 -rw-r--r-- root/root    usr/share/kdenlive/effects/fadein.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/fadeout.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/freeze.xml
+-rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_3dperspective.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_B.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_G.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_R.xml
@@ -306,6 +306,7 @@ drwxr-xr-x root/root    usr/share/kdenlive/effects/
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_alpha0ps_alphaspot.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_alphagrad.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_alphaspot.xml
+-rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_autothresh0ld.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_balanc0r.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_baltan.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_bezier_curves.xml
@@ -325,6 +326,7 @@ drwxr-xr-x root/root    usr/share/kdenlive/effects/
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_c0rners.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_cairogradient.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_cairoimagegrid.xml
+-rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_camerashake.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_cartoon.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_cluster.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_colgate.xml
@@ -349,9 +351,11 @@ drwxr-xr-x root/root    usr/share/kdenlive/effects/
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_facebl0r.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_facedetect.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_filmgrain.xml
+-rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_flarefx.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_flippo.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_glitch0r.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_glow.xml
+-rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_harris0r.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_heatmap0r.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_hqdn3d.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_hueshift0r.xml
@@ -369,12 +373,14 @@ drwxr-xr-x root/root    usr/share/kdenlive/effects/
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_measure_pr0file.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_medians.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_mirr0r.xml
+-rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_motiondiff0r.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_ndvi.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_nervous.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_normaliz0r.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_nosync0r.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_ntsc.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_pixeliz0r.xml
+-rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_pixels0rt.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_pixs0r.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_posterize.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_pr0be.xml
@@ -388,13 +394,17 @@ drwxr-xr-x root/root    usr/share/kdenlive/effects/
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_scale0tilt.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_scanline0r.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_select0r.xml
+-rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_shadert0y.xml
+-rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_shake0scillate.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_sharpness.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_sigmoidaltransfer.xml
+-rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_slitscan0r.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_sobel.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_softglow.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_sopsat.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_spillsupress.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_squareblur.xml
+-rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_squigglevision.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_tehroxx0r.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_three_point_balance.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_threelay0r.xml
@@ -406,6 +416,7 @@ drwxr-xr-x root/root    usr/share/kdenlive/effects/
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_vectorscope.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_vertigo.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_vignette.xml
+-rw-r--r-- root/root    usr/share/kdenlive/effects/frei0r_whirlpinch0r.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/gain.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/gamma.xml
 -rw-r--r-- root/root    usr/share/kdenlive/effects/gpsgraphic.xml
@@ -661,6 +672,7 @@ drwxr-xr-x root/root    usr/share/kdenlive/scripts/automask/
 -rw-r--r-- root/root    usr/share/kdenlive/scripts/automask/requirements-cuda124.txt
 -rw-r--r-- root/root    usr/share/kdenlive/scripts/automask/requirements-cuda126.txt
 -rw-r--r-- root/root    usr/share/kdenlive/scripts/automask/requirements-cuda128.txt
+-rw-r--r-- root/root    usr/share/kdenlive/scripts/automask/requirements-cuda130.txt
 -rw-r--r-- root/root    usr/share/kdenlive/scripts/automask/requirements-sam.txt
 -rw-r--r-- root/root    usr/share/kdenlive/scripts/automask/sam-objectmask.py
 -rw-r--r-- root/root    usr/share/kdenlive/scripts/checkgpu.py
@@ -675,6 +687,7 @@ drwxr-xr-x root/root    usr/share/kdenlive/scripts/whisper/
 -rw-r--r-- root/root    usr/share/kdenlive/scripts/whisper/requirements-cuda124.txt
 -rw-r--r-- root/root    usr/share/kdenlive/scripts/whisper/requirements-cuda126.txt
 -rw-r--r-- root/root    usr/share/kdenlive/scripts/whisper/requirements-cuda128.txt
+-rw-r--r-- root/root    usr/share/kdenlive/scripts/whisper/requirements-cuda130.txt
 -rw-r--r-- root/root    usr/share/kdenlive/scripts/whisper/requirements-seamless.txt
 -rw-r--r-- root/root    usr/share/kdenlive/scripts/whisper/requirements-whisper.txt
 -rw-r--r-- root/root    usr/share/kdenlive/scripts/whisper/seamlessquery.py
@@ -690,6 +703,7 @@ drwxr-xr-x root/root    usr/share/kdenlive/titles/
 -rw-r--r-- root/root    usr/share/kdenlive/titles/simple.kdenlivetitle
 drwxr-xr-x root/root    usr/share/kdenlive/transitions/
 -rw-r--r-- root/root    usr/share/kdenlive/transitions/affine.xml
+-rw-r--r-- root/root    usr/share/kdenlive/transitions/autoduck.xml
 -rw-r--r-- root/root    usr/share/kdenlive/transitions/composite.xml
 -rw-r--r-- root/root    usr/share/kdenlive/transitions/dissolve.xml
 -rw-r--r-- root/root    usr/share/kdenlive/transitions/frei0r_addition.xml
@@ -862,6 +876,9 @@ drwxr-xr-x root/root    usr/share/locale/ast/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/az/
 drwxr-xr-x root/root    usr/share/locale/az/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/az/LC_MESSAGES/kdenlive.mo
+drwxr-xr-x root/root    usr/share/locale/bg/
+drwxr-xr-x root/root    usr/share/locale/bg/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/bg/LC_MESSAGES/kdenlive.mo
 drwxr-xr-x root/root    usr/share/locale/bs/
 drwxr-xr-x root/root    usr/share/locale/bs/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/bs/LC_MESSAGES/kdenlive.mo
