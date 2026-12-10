@@ -506,7 +506,7 @@ drwxr-xr-x root/root    opt/vivaldi/resources/vivaldi/adblocker_resources/
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/adblocker_resources/redirectable_resources.json
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/background-bundle.js
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/background-common-bundle.js
--rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/background-service-worker-c14e9bd81255c4544525275348fbeb46.js
+-rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/background-service-worker-c9b6ccc557cdb0f60c03f773a86709ae.js
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/bundle-mailreader-worker.js
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/bundle.js
 drwxr-xr-x root/root    opt/vivaldi/resources/vivaldi/components/
@@ -811,6 +811,7 @@ drwxr-xr-x root/root    opt/vivaldi/resources/vivaldi/resources/favicons/
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/favicons/vivaldi_com.png
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/favicons/vivaldi_game.png
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/favicons/vivaldi_net.png
+-rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/favicons/vivaldi_radio.png
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/favicons/vivaldi_social.png
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/favicons/vivaldi_webmail_com.png
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/favicons/vivaldia_games.png
@@ -1146,6 +1147,7 @@ drwxr-xr-x root/root    opt/vivaldi/resources/vivaldi/resources/sd_thumbnails/
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vivaldi_community.gif
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vivaldi_community.png
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vivaldi_game.png
+-rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vivaldi_radio.png
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vivaldi_social.png
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vivaldia_games.png
 -rw-r--r-- root/root    opt/vivaldi/resources/vivaldi/resources/sd_thumbnails/sd_vk.png
