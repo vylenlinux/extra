@@ -1,0 +1,5 @@
+name = "kirigami-app-components"
+provider = "kde"
+
+[kde]
+package = "%(name)"
