@@ -6,7 +6,7 @@ homepage="https://github.com/zxing-cpp/zxing-cpp"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=zxing-cpp
-version=3.2.1
+version=3.2.2
 release=1
 source="https://github.com/${name}/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
@@ -14,7 +14,9 @@ build() {
     cmake -S "${name}-${version}" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         \
