@@ -6,7 +6,7 @@ homepage="https://www.samba.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=samba
-version=4.25.2
+version=4.25.3
 release=1
 
 source="https://www.samba.org/ftp/${name}/stable/${name}-${version}.tar.gz
@@ -24,13 +24,17 @@ build() {
         --libdir=/usr/lib \
         --libexecdir="/usr/lib/${name}" \
         --localstatedir=/var \
+        \
+        --enable-fhs \
+        \
         --with-piddir="/run/${name}" \
         --with-sockets-dir="/run/${name}" \
         --with-pammodulesdir=/usr/lib/security \
-        --bundled-libraries=!tdb,!talloc \
-        --enable-fhs \
         --with-systemd \
+        \
+        --bundled-libraries=!tdb,!talloc \
         --systemd-install-services \
+        \
         --without-json \
         --without-ad-dc \
         --without-ads \
