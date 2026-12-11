@@ -1,6 +1,5 @@
 name = "libglvnd"
-provider = "github"
+provider = "freedesktop"
 
 [source]
-owner = "NVIDIA"
-repo = "%(name)"
+project = "glvnd/%(name)"

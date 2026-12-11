@@ -1,23 +1,23 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="The GL Vendor-Neutral Dispatch library"
 homepage="https://gitlab.freedesktop.org/glvnd/libglvnd"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libglvnd
-version=1.7.0
+version=1.7.1
 release=1
-source="https://github.com/NVIDIA/libglvnd/archive/v$version/$name-v$version.tar.gz
+source="${name}-${version}.tar.gz::https://gitlab.freedesktop.org/glvnd/${name}/-/archive/v${version}/${name}-v${version}.tar.gz
 	0001-glx-Add-another-fallback-library-name.patch"
 
 build() {
-	# https://src.fedoraproject.org/rpms/libglvnd
-	patch -Np1 -d $name-$version -i $SRC/0001-glx-Add-another-fallback-library-name.patch
+    vylen-meson "${name}-v${version}" build \
+        -Dx11=enabled \
+        -Dglx=enabled \
+        -Dgles1=false \
+        -Dtls=false
 
-	vylen-meson $name-$version build \
-		-D x11=enabled \
-		-D glx=enabled \
-		-D gles1=false \
-		-D egl=true \
-		-D tls=false
-	meson compile -C build
-	DESTDIR=$PKG meson install --no-rebuild -C build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
