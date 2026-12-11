@@ -1,5 +1,6 @@
 name = "mpc"
-provider = "repology"
+provider = "github"
 
 [source]
-package = "mpc"
+owner = "MusicPlayerDaemon"
+repo = "%(name)"
