@@ -6,9 +6,9 @@ homepage="https://pycurl.github.io/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-pycurl
-version=7.49.0
+version=7.49.1
 release=1
-source="${name}-${version}.tar.gz::https://github.com/pycurl/pycurl/archive/refs/tags/v${version}.tar.gz"
+source="https://github.com/pycurl/pycurl/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
