@@ -11,6 +11,7 @@ drwxr-xr-x root/root    usr/include/KF6/KCoreAddons/
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KCompositeJob
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KCoreAddons
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KDirWatch
+-rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KFileDescriptor
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KFileSystemType
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KFileUtils
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KFormat
@@ -23,6 +24,7 @@ drwxr-xr-x root/root    usr/include/KF6/KCoreAddons/
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KListOpenFilesJob
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KMacroExpander
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KMemoryInfo
+-rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KNarrow
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KNetworkMounts
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KOSRelease
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/KPluginFactory
@@ -49,6 +51,7 @@ drwxr-xr-x root/root    usr/include/KF6/KCoreAddons/
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/kcoreaddons_export.h
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/kcoreaddons_version.h
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/kdirwatch.h
+-rw-r--r-- root/root    usr/include/KF6/KCoreAddons/kfiledescriptor.h
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/kfilesystemtype.h
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/kfileutils.h
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/kformat.h
@@ -61,6 +64,7 @@ drwxr-xr-x root/root    usr/include/KF6/KCoreAddons/
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/klistopenfilesjob.h
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/kmacroexpander.h
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/kmemoryinfo.h
+-rw-r--r-- root/root    usr/include/KF6/KCoreAddons/knarrow.h
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/knetworkmounts.h
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/kosrelease.h
 -rw-r--r-- root/root    usr/include/KF6/KCoreAddons/kpluginfactory.h
@@ -88,8 +92,8 @@ drwxr-xr-x root/root    usr/lib/cmake/KF6CoreAddons/
 -rw-r--r-- root/root    usr/lib/cmake/KF6CoreAddons/KF6CoreAddonsTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KF6CoreAddons/KF6CoreAddonsTargets.cmake
 lrwxrwxrwx root/root    usr/lib/libKF6CoreAddons.so -> libKF6CoreAddons.so.6
-lrwxrwxrwx root/root    usr/lib/libKF6CoreAddons.so.6 -> libKF6CoreAddons.so.6.32.0
--rwxr-xr-x root/root    usr/lib/libKF6CoreAddons.so.6.32.0
+lrwxrwxrwx root/root    usr/lib/libKF6CoreAddons.so.6 -> libKF6CoreAddons.so.6.33.0
+-rwxr-xr-x root/root    usr/lib/libKF6CoreAddons.so.6.33.0
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/KF6CoreAddons.pc
 drwxr-xr-x root/root    usr/lib/qt6/

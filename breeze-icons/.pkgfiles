@@ -14,8 +14,8 @@ drwxr-xr-x root/root    usr/lib/cmake/KF6BreezeIcons/
 -rw-r--r-- root/root    usr/lib/cmake/KF6BreezeIcons/KF6BreezeIconsTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KF6BreezeIcons/KF6BreezeIconsTargets.cmake
 lrwxrwxrwx root/root    usr/lib/libKF6BreezeIcons.so -> libKF6BreezeIcons.so.6
-lrwxrwxrwx root/root    usr/lib/libKF6BreezeIcons.so.6 -> libKF6BreezeIcons.so.6.32.0
--rwxr-xr-x root/root    usr/lib/libKF6BreezeIcons.so.6.32.0
+lrwxrwxrwx root/root    usr/lib/libKF6BreezeIcons.so.6 -> libKF6BreezeIcons.so.6.33.0
+-rwxr-xr-x root/root    usr/lib/libKF6BreezeIcons.so.6.33.0
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/icons/
 drwxr-xr-x root/root    usr/share/icons/breeze-dark/
@@ -1874,6 +1874,10 @@ lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/16/lighttable-symbol
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/actions/16/lighttable.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/16/lighttableadd-symbolic.svg -> list-add.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/16/lighttableadd.svg -> list-add.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/16/like-liked-symbolic.svg -> like-liked.svg
+-rw-r--r-- root/root    usr/share/icons/breeze-dark/actions/16/like-liked.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/16/like-symbolic.svg -> like.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/16/like.svg -> love-amarok.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/16/lines-connector-symbolic.svg -> lines-connector.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/actions/16/lines-connector.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/16/link-symbolic.svg -> link.svg
@@ -5692,6 +5696,10 @@ lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/22/lighttable-symbol
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/actions/22/lighttable.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/22/lighttableadd-symbolic.svg -> list-add.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/22/lighttableadd.svg -> list-add.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/22/like-liked-symbolic.svg -> like-liked.svg
+-rw-r--r-- root/root    usr/share/icons/breeze-dark/actions/22/like-liked.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/22/like-symbolic.svg -> like.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/22/like.svg -> love-amarok.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/22/lilypond-symbolic.svg -> music-note-16th.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/22/lilypond.svg -> music-note-16th.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/22/linear-symbolic.svg -> linear.svg
@@ -9596,6 +9604,10 @@ lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/24/lighttable-symbol
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/actions/24/lighttable.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/24/lighttableadd-symbolic.svg -> list-add.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/24/lighttableadd.svg -> list-add.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/24/like-liked-symbolic.svg -> like-liked.svg
+-rw-r--r-- root/root    usr/share/icons/breeze-dark/actions/24/like-liked.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/24/like-symbolic.svg -> like.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/24/like.svg -> love-amarok.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/24/lilypond-symbolic.svg -> music-note-16th.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/24/lilypond.svg -> music-note-16th.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/actions/24/linear-symbolic.svg -> linear.svg
@@ -12100,6 +12112,7 @@ drwxr-xr-x root/root    usr/share/icons/breeze-dark/applets/128/
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/128/osd-sbs-sright.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/128/osd-shutd-laptop.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/128/osd-shutd-screen.svg
+-rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/128/osd-use-all.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/128/user-ada-lovelace.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/128/user-alice-in-wonderland.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/128/user-grace-hopper.svg
@@ -12196,6 +12209,7 @@ drwxr-xr-x root/root    usr/share/icons/breeze-dark/applets/32/
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/32/osd-sbs-sright.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/32/osd-shutd-laptop.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/32/osd-shutd-screen.svg
+-rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/32/osd-use-all.svg
 drwxr-xr-x root/root    usr/share/icons/breeze-dark/applets/48/
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/48/osd-duplicate.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/48/osd-rotate-ccw.svg
@@ -12206,6 +12220,7 @@ drwxr-xr-x root/root    usr/share/icons/breeze-dark/applets/48/
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/48/osd-sbs-sright.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/48/osd-shutd-laptop.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/48/osd-shutd-screen.svg
+-rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/48/osd-use-all.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/48/weather-clear-night-symbolic.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/48/weather-clear-night.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/48/weather-clear-symbolic.svg
@@ -12331,6 +12346,7 @@ lrwxrwxrwx root/root    usr/share/icons/breeze-dark/applets/64/applets-screensho
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/64/osd-sbs-sright.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/64/osd-shutd-laptop.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/64/osd-shutd-screen.svg
+-rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/64/osd-use-all.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/applets/64/preferences-system-tabbox.svg -> preferences-system-windows-effect-flipswitch.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/64/preferences-system-windows-effect-blur.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/applets/64/preferences-system-windows-effect-contrast.svg
@@ -13069,6 +13085,8 @@ lrwxrwxrwx root/root    usr/share/icons/breeze-dark/devices/16/network-bluetooth
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/devices/16/network-bluetooth.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/devices/16/network-modem-symbolic.svg -> network-modem.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/devices/16/network-modem.svg
+-rw-r--r-- root/root    usr/share/icons/breeze-dark/devices/16/network-nfc-inactive.svg
+-rw-r--r-- root/root    usr/share/icons/breeze-dark/devices/16/network-nfc.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/devices/16/network-rj11-female-symbolic.svg -> network-rj11-female.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/devices/16/network-rj11-female.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze-dark/devices/16/network-rj45-female-symbolic.svg -> network-rj45-female.svg
@@ -15792,6 +15810,8 @@ lrwxrwxrwx root/root    usr/share/icons/breeze-dark/mimetypes/32/x-mail-distribu
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/mimetypes/32/x-office-drawing.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/mimetypes/32/x-office-presentation.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/mimetypes/32/x-office-spreadsheet.svg
+drwxr-xr-x root/root    usr/share/icons/breeze-dark/mimetypes/48/
+lrwxrwxrwx root/root    usr/share/icons/breeze-dark/mimetypes/48/inode-directory.svg -> ../../places/48/folder.svg
 drwxr-xr-x root/root    usr/share/icons/breeze-dark/mimetypes/64/
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/mimetypes/64/android-package-archive.svg
 -rw-r--r-- root/root    usr/share/icons/breeze-dark/mimetypes/64/application-atom+xml.svg
@@ -21904,6 +21924,10 @@ lrwxrwxrwx root/root    usr/share/icons/breeze/actions/16/lighttable-symbolic.sv
 -rw-r--r-- root/root    usr/share/icons/breeze/actions/16/lighttable.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/16/lighttableadd-symbolic.svg -> list-add.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/16/lighttableadd.svg -> list-add.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze/actions/16/like-liked-symbolic.svg -> like-liked.svg
+-rw-r--r-- root/root    usr/share/icons/breeze/actions/16/like-liked.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze/actions/16/like-symbolic.svg -> like.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze/actions/16/like.svg -> love-amarok.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/16/lines-connector-symbolic.svg -> lines-connector.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/actions/16/lines-connector.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/16/link-symbolic.svg -> link.svg
@@ -25722,6 +25746,10 @@ lrwxrwxrwx root/root    usr/share/icons/breeze/actions/22/lighttable-symbolic.sv
 -rw-r--r-- root/root    usr/share/icons/breeze/actions/22/lighttable.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/22/lighttableadd-symbolic.svg -> list-add.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/22/lighttableadd.svg -> list-add.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze/actions/22/like-liked-symbolic.svg -> like-liked.svg
+-rw-r--r-- root/root    usr/share/icons/breeze/actions/22/like-liked.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze/actions/22/like-symbolic.svg -> like.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze/actions/22/like.svg -> love-amarok.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/22/lilypond-symbolic.svg -> music-note-16th.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/22/lilypond.svg -> music-note-16th.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/22/linear-symbolic.svg -> linear.svg
@@ -29626,6 +29654,10 @@ lrwxrwxrwx root/root    usr/share/icons/breeze/actions/24/lighttable-symbolic.sv
 -rw-r--r-- root/root    usr/share/icons/breeze/actions/24/lighttable.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/24/lighttableadd-symbolic.svg -> list-add.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/24/lighttableadd.svg -> list-add.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze/actions/24/like-liked-symbolic.svg -> like-liked.svg
+-rw-r--r-- root/root    usr/share/icons/breeze/actions/24/like-liked.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze/actions/24/like-symbolic.svg -> like.svg
+lrwxrwxrwx root/root    usr/share/icons/breeze/actions/24/like.svg -> love-amarok.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/24/lilypond-symbolic.svg -> music-note-16th.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/24/lilypond.svg -> music-note-16th.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/actions/24/linear-symbolic.svg -> linear.svg
@@ -32130,6 +32162,7 @@ drwxr-xr-x root/root    usr/share/icons/breeze/applets/128/
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/128/osd-sbs-sright.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/128/osd-shutd-laptop.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/128/osd-shutd-screen.svg
+-rw-r--r-- root/root    usr/share/icons/breeze/applets/128/osd-use-all.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/128/user-ada-lovelace.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/128/user-alice-in-wonderland.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/128/user-grace-hopper.svg
@@ -32226,6 +32259,7 @@ drwxr-xr-x root/root    usr/share/icons/breeze/applets/32/
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/32/osd-sbs-sright.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/32/osd-shutd-laptop.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/32/osd-shutd-screen.svg
+-rw-r--r-- root/root    usr/share/icons/breeze/applets/32/osd-use-all.svg
 drwxr-xr-x root/root    usr/share/icons/breeze/applets/48/
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/48/osd-duplicate.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/48/osd-rotate-ccw.svg
@@ -32236,6 +32270,7 @@ drwxr-xr-x root/root    usr/share/icons/breeze/applets/48/
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/48/osd-sbs-sright.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/48/osd-shutd-laptop.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/48/osd-shutd-screen.svg
+-rw-r--r-- root/root    usr/share/icons/breeze/applets/48/osd-use-all.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/48/weather-clear-night-symbolic.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/48/weather-clear-night.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/48/weather-clear-symbolic.svg
@@ -32361,6 +32396,7 @@ lrwxrwxrwx root/root    usr/share/icons/breeze/applets/64/applets-screenshooter.
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/64/osd-sbs-sright.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/64/osd-shutd-laptop.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/64/osd-shutd-screen.svg
+-rw-r--r-- root/root    usr/share/icons/breeze/applets/64/osd-use-all.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/applets/64/preferences-system-tabbox.svg -> preferences-system-windows-effect-flipswitch.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/64/preferences-system-windows-effect-blur.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/applets/64/preferences-system-windows-effect-contrast.svg
@@ -33100,6 +33136,8 @@ lrwxrwxrwx root/root    usr/share/icons/breeze/devices/16/network-bluetooth-symb
 -rw-r--r-- root/root    usr/share/icons/breeze/devices/16/network-bluetooth.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/devices/16/network-modem-symbolic.svg -> network-modem.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/devices/16/network-modem.svg
+-rw-r--r-- root/root    usr/share/icons/breeze/devices/16/network-nfc-inactive.svg
+-rw-r--r-- root/root    usr/share/icons/breeze/devices/16/network-nfc.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/devices/16/network-rj11-female-symbolic.svg -> network-rj11-female.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/devices/16/network-rj11-female.svg
 lrwxrwxrwx root/root    usr/share/icons/breeze/devices/16/network-rj45-female-symbolic.svg -> network-rj45-female.svg
@@ -35823,6 +35861,8 @@ lrwxrwxrwx root/root    usr/share/icons/breeze/mimetypes/32/x-mail-distribution-
 -rw-r--r-- root/root    usr/share/icons/breeze/mimetypes/32/x-office-drawing.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/mimetypes/32/x-office-presentation.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/mimetypes/32/x-office-spreadsheet.svg
+drwxr-xr-x root/root    usr/share/icons/breeze/mimetypes/48/
+lrwxrwxrwx root/root    usr/share/icons/breeze/mimetypes/48/inode-directory.svg -> ../../places/48/folder.svg
 drwxr-xr-x root/root    usr/share/icons/breeze/mimetypes/64/
 -rw-r--r-- root/root    usr/share/icons/breeze/mimetypes/64/android-package-archive.svg
 -rw-r--r-- root/root    usr/share/icons/breeze/mimetypes/64/application-atom+xml.svg

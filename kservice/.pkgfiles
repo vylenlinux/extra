@@ -29,8 +29,8 @@ drwxr-xr-x root/root    usr/lib/cmake/KF6Service/
 -rw-r--r-- root/root    usr/lib/cmake/KF6Service/KF6ServiceTargets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/KF6Service/KF6ServiceTargets.cmake
 lrwxrwxrwx root/root    usr/lib/libKF6Service.so -> libKF6Service.so.6
-lrwxrwxrwx root/root    usr/lib/libKF6Service.so.6 -> libKF6Service.so.6.32.0
--rwxr-xr-x root/root    usr/lib/libKF6Service.so.6.32.0
+lrwxrwxrwx root/root    usr/lib/libKF6Service.so.6 -> libKF6Service.so.6.33.0
+-rwxr-xr-x root/root    usr/lib/libKF6Service.so.6.33.0
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/locale/
 drwxr-xr-x root/root    usr/share/locale/af/
@@ -340,6 +340,9 @@ drwxr-xr-x root/root    usr/share/locale/zh_TW/
 drwxr-xr-x root/root    usr/share/locale/zh_TW/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/zh_TW/LC_MESSAGES/kservice6.mo
 drwxr-xr-x root/root    usr/share/man/
+drwxr-xr-x root/root    usr/share/man/ar/
+drwxr-xr-x root/root    usr/share/man/ar/man8/
+-rw-r--r-- root/root    usr/share/man/ar/man8/kbuildsycoca6.8.gz
 drwxr-xr-x root/root    usr/share/man/ca/
 drwxr-xr-x root/root    usr/share/man/ca/man8/
 -rw-r--r-- root/root    usr/share/man/ca/man8/kbuildsycoca6.8.gz
