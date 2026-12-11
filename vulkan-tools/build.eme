@@ -6,7 +6,7 @@ homepage="https://www.khronos.org/vulkan"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=vulkan-tools
-version=1.4.370
+version=1.4.371
 release=1
 source="https://github.com/KhronosGroup/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
