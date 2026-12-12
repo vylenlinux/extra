@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Extra Themes for GNOME Applications"
-homepage="https://www.gnome.org/"
+description="Extra GNOME themes (legacy HighContrast icon theme and index files for Adwaita)"
+homepage="https://gitlab.gnome.org/Archive/gnome-themes-extra"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gnome-themes-extra
