@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A fast, lightweight and minimalistic Wayland terminal emulator"
+description="Fast, lightweight, and minimalistic Wayland terminal emulator"
 homepage="https://codeberg.org/dnkl/foot"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
