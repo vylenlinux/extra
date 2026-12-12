@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A fast compressor/decompressor library"
-homepage="https://google.github.io/snappy/"
+homepage="https://github.com/google/snappy"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=snappy
