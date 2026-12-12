@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Xfce panel plugin that adds eyes which watch your every step"
-homepage="https://xfce.org"
+description="A rolling eyes (following mouse pointer) plugin for the Xfce panel"
+homepage="https://docs.xfce.org/panel-plugins/xfce4-eyes-plugin/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-eyes-plugin
