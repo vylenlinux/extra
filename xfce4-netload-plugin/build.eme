@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A netload plugin for the Xfce panel"
-homepage="https://xfce.org"
+homepage="https://docs.xfce.org/panel-plugins/xfce4-netload-plugin/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-netload-plugin
