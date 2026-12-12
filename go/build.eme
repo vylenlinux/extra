@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The Go Programming Language"
-homepage="https://golang.org/"
+description="Core compiler tools for the Go programming language"
+homepage="https://go.dev/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=go
