@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Additional Wayland protocols that add functionality outside of protocols already in the Wayland core"
+description="Specifications of extended Wayland protocols"
 homepage="https://wayland.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
