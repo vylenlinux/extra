@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="An MP3 encoder and optionally, an MP3 frame analyzer"
-homepage="https://lame.sourceforge.io/"
+description="A high quality MPEG Audio Layer III (MP3) encoder"
+homepage="http://lame.sourceforge.net/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lame
