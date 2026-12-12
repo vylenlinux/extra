@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Ayatana Indicators Shared Library"
+description="Ayatana Indicators shared library"
 homepage="https://github.com/AyatanaIndicators/libayatana-indicator"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
