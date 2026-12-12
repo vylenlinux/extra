@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="GStreamer plugins for Libav (a fork of FFmpeg)"
+description="Multimedia graph framework - libav plugin"
 homepage="https://gstreamer.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
