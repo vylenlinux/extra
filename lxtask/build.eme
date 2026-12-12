@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Lightweight and desktop-independent task manager"
-homepage="https://lxde.org/"
+description="Task manager of the LXDE Desktop"
+homepage="https://github.com/lxde/lxtask"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lxtask
