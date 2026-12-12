@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="LXQt privilege program."
-homepage="https://lxqt-project.org/"
+description="LXQt privilege program (lxsu)."
+homepage="https://github.com/lxqt/lxqt-sudo"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lxqt-sudo
