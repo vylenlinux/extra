@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Plugin that monitors customizable programs stdout for the Xfce4 panel"
+description="plugin that monitors customizable programs stdout for the Xfce4 panel"
 homepage="https://docs.xfce.org/panel-plugins/xfce4-genmon-plugin/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
