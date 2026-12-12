@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="High-quality MPEG audio decoder capable of 24-bit output"
-homepage="https://www.underbit.com/products/mad/"
+description="A high-quality MPEG audio decoder"
+homepage="https://codeberg.org/tenacityteam/libmad"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libmad
