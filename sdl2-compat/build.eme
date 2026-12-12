@@ -1,9 +1,9 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Compatibility layer between SDL2 and SDL3"
+description="An SDL2 compatibility layer that uses SDL3 behind the scenes"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
-homepage="https://www.libsdl.org"
+homepage="https://github.com/libsdl-org/sdl2-compat"
 
 name=sdl2-compat
 version=2.32.76
