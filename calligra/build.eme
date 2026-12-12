@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A set of applications for productivity and creative usage"
-homepage="https://calligra.org/"
+homepage="https://www.calligra-suite.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=calligra
