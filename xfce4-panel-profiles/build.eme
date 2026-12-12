@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Xfce panel profiles"
-homepage="https://xfce.org"
+description="Simple application to manage Xfce panel layouts"
+homepage="https://docs.xfce.org/apps/xfce4-panel-profiles/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-panel-profiles
