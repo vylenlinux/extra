@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Notes plugin for xfce4 panel"
-homepage="https://xfce.org"
+description="Notes plugin for the Xfce panel"
+homepage="https://docs.xfce.org/panel-plugins/xfce4-notes-plugin/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-notes-plugin
