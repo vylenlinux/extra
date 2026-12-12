@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Contains libraries and utilities used for parsing XML files"
-homepage="https://gitlab.gnome.org/GNOME/libxml2"
+description="XML C parser and toolkit"
+homepage="https://gitlab.gnome.org/GNOME/libxml2/-/wikis/home"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libxml2
