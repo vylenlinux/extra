@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Reporting of idle time of user and system"
-homepage="https://community.kde.org/Frameworks"
+description="Monitoring user activity"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kidletime
