@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Desktop-independent theme switcher for GTK+"
-homepage="https://wiki.lxde.org/en/LXAppearance"
+description="Feature-rich GTK theme switcher of the LXDE Desktop"
+homepage="https://github.com/lxde/lxappearance"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lxappearance
