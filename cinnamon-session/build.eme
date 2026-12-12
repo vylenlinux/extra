@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The Cinnamon Session Handler"
+description="The Cinnamon session handler"
 homepage="https://github.com/linuxmint/cinnamon-session"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
