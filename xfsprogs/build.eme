@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Administration and debugging tools for the XFS file system"
+description="XFS filesystem utilities"
 homepage="https://xfs.wiki.kernel.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
