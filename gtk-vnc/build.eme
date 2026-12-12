@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A VNC viewer widget for GTK"
-homepage="https://wiki.gnome.org/Projects/gtk-vnc"
+description="VNC viewer widget for GTK"
+homepage="https://gitlab.gnome.org/GNOME/gtk-vnc"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gtk-vnc
