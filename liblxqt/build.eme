@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="TCommon base library for LXQt components"
-homepage="https://lxqt-project.org/"
+description="Common base library for LXQt components"
+homepage="https://github.com/lxqt/liblxqt"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=liblxqt
