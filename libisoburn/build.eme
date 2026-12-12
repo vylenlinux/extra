@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="frontend for libraries libburn and libisofs"
-homepage="https://dev.lovelyhq.com/libburnia"
+description="Frontend for libraries libburn & libisofs"
+homepage="https://dev.lovelyhq.com/libburnia/libisoburn"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libisoburn
