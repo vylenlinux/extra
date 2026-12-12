@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Simple XML parser made for easy integration"
-homepage="http://www.grinninglizard.com/tinyxml2"
+homepage="https://github.com/leethomason/tinyxml2"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=tinyxml2
