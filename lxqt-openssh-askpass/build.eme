@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="LXQt openssh password prompt"
-homepage="https://lxqt-project.org/"
+homepage="https://github.com/lxqt/lxqt-openssh-askpass"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lxqt-openssh-askpass
