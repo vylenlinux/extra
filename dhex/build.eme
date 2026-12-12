@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Ncurses hex editor that can show differences"
+description="A ncurses-based hex editor with a diff mode"
 homepage="https://www.dettus.net/dhex"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
