@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Syntax highlighting engine for Kate syntax definitions"
-homepage="https://kde.org/plasma-desktop/"
+description="Syntax highlighting engine for structured text and code"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=syntax-highlighting
