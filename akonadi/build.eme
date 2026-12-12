@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="An extensible cross-desktop storage service for PIM data and metadata"
-homepage="https://userbase.kde.org/Akonadi"
+description="PIM layer, which provides an asynchronous API to access all kind of PIM data"
+homepage="https://kontact.kde.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=akonadi
