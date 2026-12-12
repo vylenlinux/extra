@@ -1,5 +1,5 @@
 description="Wallet management tool"
-homepage="https://kde.org/plasma-desktop/"
+homepage="https://apps.kde.org/kwalletmanager5/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kwalletmanager
