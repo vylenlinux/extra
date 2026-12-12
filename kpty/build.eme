@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Interfacing with pseudo terminal devices"
-homepage="https://community.kde.org/Frameworks"
+description="Pty abstraction"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kpty
