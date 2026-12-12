@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Libraries that support programs that use the Remote Procedure Call (RPC) API"
-homepage="https://git.linux-nfs.org/cgit/steved/libtirpc.git/"
+description="Transport Independent RPC library (SunRPC replacement)"
+homepage="http://git.linux-nfs.org/?p=steved/libtirpc.git;a=summary"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libtirpc
