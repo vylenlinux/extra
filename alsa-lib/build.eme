@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="ALSA library used by programs (including ALSA Utilities) requiring access to the ALSA sound interface"
+description="An alternative implementation of Linux sound support"
 homepage="https://www.alsa-project.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
