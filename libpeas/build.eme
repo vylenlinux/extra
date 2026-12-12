@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="GObject based plugins engine"
-homepage="https://wiki.gnome.org/Projects/Libpeas"
+description="GObject Plugin System"
+homepage="https://gitlab.gnome.org/GNOME/libpeas"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libpeas
