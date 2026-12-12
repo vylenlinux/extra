@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="User-space support for the hardware monitoring drivers in the Linux kernel"
-homepage="https://github.com/lm-sensors/lm-sensors"
+description="Collection of user space tools for general SMBus access and hardware monitoring"
+homepage="https://hwmon.wiki.kernel.org/lm_sensors"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lm_sensors
