@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="API and commands for processing SPIR-V modules"
-homepage="https://github.com/KhronosGroup/spirv-tools"
+homepage="https://www.khronos.org/spirv/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=spirv-tools
