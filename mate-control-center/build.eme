@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The MATE control center"
-homepage="https://mate-desktop.org"
+description="The Control Center for MATE"
+homepage="https://github.com/mate-desktop/mate-control-center"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mate-control-center
