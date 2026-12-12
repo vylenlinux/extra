@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="API for virtualization"
+description="API for controlling virtualization engines (openvz,kvm,qemu,virtualbox,xen,etc)"
 homepage="https://libvirt.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
