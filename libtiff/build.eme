@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="TIFF libraries and associated utilities"
-homepage="https://gitlab.com/libtiff/libtiff"
+description="Library for manipulation of TIFF images"
+homepage="http://www.simplesystems.org/libtiff/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libtiff
