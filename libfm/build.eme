@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Library used to develop file managers providing some file management utilities"
-homepage="https://lxde.org/"
+description="Library for file management"
+homepage="https://github.com/lxde/libfm"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libfm
