@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Central daemon of KDE work spaces"
-homepage="https://community.kde.org/Frameworks"
+description="Extensible deamon for providing system level services"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kded
