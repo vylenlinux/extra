@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Common MATE utilities for viewing disk usage, logs and fonts, taking screenshots, managing dictionaries and searching files"
-homepage="https://mate-desktop.org"
+homepage="https://github.com/mate-desktop/mate-utils"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mate-utils
