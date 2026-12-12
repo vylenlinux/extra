@@ -1,5 +1,5 @@
-description="Component responsible for handling the user interactions which can happen during the login process of an online account"
-homepage="https://gitlab.com/accounts-sso/signon-ui"
+description="UI component responsible for handling the user interactions which can happen during the login process of an online account"
+homepage="https://launchpad.net/online-accounts-signon-ui"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=signon-ui
