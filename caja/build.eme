@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The file manager for MATE"
-homepage="https://mate-desktop.org"
+description="File manager for the MATE desktop"
+homepage="https://github.com/mate-desktop/caja"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=caja
