@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Fast and lightweight image viewer for the Xfce desktop"
-homepage="https://xfce.org"
+description="A fast and lightweight picture viewer for Xfce"
+homepage="https://docs.xfce.org/apps/ristretto/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=ristretto
