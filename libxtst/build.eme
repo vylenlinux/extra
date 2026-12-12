@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="X11 Testing - Resource extension library"
+description="library for XTEST & RECORD extensions"
 homepage="https://gitlab.freedesktop.org/xorg/lib/libxtst"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
