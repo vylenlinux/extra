@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A lightweight window manager"
-homepage="https://fluxbox.org/"
+description="A lightweight and highly-configurable window manager"
+homepage="http://www.fluxbox.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=fluxbox
