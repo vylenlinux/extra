@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A C++ library to decode QRCode"
+description="An open-source, multi-format linear/matrix barcode image processing library implemented in C++"
 homepage="https://github.com/zxing-cpp/zxing-cpp"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
