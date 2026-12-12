@@ -6,17 +6,15 @@ homepage="https://www.boost.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=boost
-version=1.92.0
+version=1.93.0
 release=1
-_version="$(printf "%s" "${version}" | sed 's/\./_/g')"
 
-source="${name}-${version}.tar.bz2::https://archives.boost.io/release/${version}/source/${name}_${_version}.tar.bz2
-    ${name}-${version}-gcc16.patch"
+_version="$(printf "%s" "${version}" | sed 's/\./_/g')"
+source="${name}-${version}.tar.bz2::https://archives.boost.io/release/${version}/source/${name}_${_version}.tar.bz2"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}_${_version}"
-    patch -Np1 -d libs/mpi -i "${SRC}/${name}-${version}-gcc16.patch"
 
     ./bootstrap.sh \
         --prefix=/usr \
@@ -28,5 +26,6 @@ build() {
     rm -rf /usr/lib/cmake/[Bb]oost*
     ./b2 install --prefix="${PKG}/usr" threading=multi link=shared
 
-    ln -s detail/sha1.hpp -t "${PKG}/usr/include/boost/uuid/"
+    ln -s detail/sha1.hpp -t "${PKG}/usr/include/${name}/uuid/"
+    find "${PKG}/usr/lib" -type f -name '*.a' -delete
 }
