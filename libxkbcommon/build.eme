@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="keymap compiler and support library"
+description="Keymap handling library for toolkits and window systems"
 homepage="https://xkbcommon.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
