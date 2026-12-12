@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Cosmic App Library"
-homepage="https://github.com/pop-os/cosmic-app-library"
+homepage="https://github.com/pop-os/cosmic-applibrary"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=cosmic-app-library
