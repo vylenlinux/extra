@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Heuristics-driven menu generator for Deskmenu, FluxBox, IceWM, OpenBox, WindowMaker and XFCE"
-homepage="https://xfce.org"
+homepage="http://menumaker.sourceforge.net/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=menumaker
