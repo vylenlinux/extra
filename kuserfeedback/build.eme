@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Framework for collecting feedback from application users via telemetry and targeted surveys"
-homepage="https://community.kde.org/Frameworks"
+description="Framework for collecting user feedback for applications via telemetry and surveys"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kuserfeedback
