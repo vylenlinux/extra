@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Job-based library to send email through an SMTP server"
+description="Library for accessing mail storages in MBox format"
 homepage="https://kontact.kde.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
