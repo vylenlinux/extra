@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Free, fast, friendly file browser"
+description="The fastest terminal file manager ever written."
 homepage="https://github.com/jarun/nnn"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
