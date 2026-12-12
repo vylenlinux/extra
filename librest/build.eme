@@ -1,5 +1,5 @@
-description="Gives more easily access to internet services which says be 'RESTful'"
-homepage="https://www.gnome.org/"
+description="Library for accessing RESTful web services"
+homepage="https://gitlab.gnome.org/GNOME/librest"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=librest
