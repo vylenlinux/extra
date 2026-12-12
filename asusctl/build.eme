@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A control daemon, CLI tools, and a collection of crates for interacting with ASUS ROG laptops"
+description="An utility for Linux to control many aspects of various ASUS laptops"
 homepage="https://asus-linux.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
