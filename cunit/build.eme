@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A Unit Testing Framework for C"
-homepage="https://cunit.sourceforge.net/"
+homepage="http://cunit.sourceforge.net"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=cunit
