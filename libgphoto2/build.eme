@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A library designed to allow access to digital cameras to external programs"
-homepage="http://www.gphoto.org/proj/libgphoto2/"
+description="Digital camera access library"
+homepage="http://www.gphoto.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libgphoto2
