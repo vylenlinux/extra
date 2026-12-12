@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Qt module and API for defining 3D content in Qt Quick"
+description="Qt Graphs for data visualization"
 homepage="https://www.qt.io/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
