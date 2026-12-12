@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Freedesktop.org Hicolor icon theme"
-homepage="https://www.freedesktop.org/wiki/Software/icon-theme/"
+homepage="https://gitlab.freedesktop.org/xdg/default-icon-theme"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=hicolor-icon-theme
