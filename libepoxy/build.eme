@@ -1,4 +1,4 @@
-description="Library for handling OpenGL function pointer management"
+description="Library handling OpenGL function pointer management"
 homepage="https://github.com/anholt/libepoxy"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
