@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A cargo subcommand to build and install C-ABI compatibile dynamic and static libraries"
+description="A cargo subcommand to build and install C-ABI compatible dynamic and static libraries"
 homepage="https://github.com/lu-zero/cargo-c/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
