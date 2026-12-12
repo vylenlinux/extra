@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="NVIDIA Linux Display Driver (Latest Production Branch)"
-homepage="https://www.nvidia.com/"
+description="NVIDIA open kernel modules"
+homepage="https://github.com/NVIDIA/open-gpu-kernel-modules"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=nvidia-open
