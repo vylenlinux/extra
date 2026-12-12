@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="KDevelop Parser Generator, a LL(1) parser generator used by KDevelop language plugins"
-homepage="https://invent.kde.org/kdevelop/kdevelop-pg-qt"
+homepage="https://www.kdevelop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kdevelop-pg-qt
