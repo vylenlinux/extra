@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A set of plug-ins considered by the GStreamer developers to have good quality code, correct functionality, and the preferred license"
+description="Multimedia graph framework - good plugins"
 homepage="https://gstreamer.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
