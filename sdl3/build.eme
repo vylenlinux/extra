@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A library for portable low-level access to a video framebuffer, audio output, mouse, and keyboard (Version 2)"
+description="A library for portable low-level access to a video framebuffer, audio output, mouse, and keyboard (Version 3)"
 homepage="https://www.libsdl.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
