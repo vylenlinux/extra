@@ -1,5 +1,5 @@
 description="XCB cursor library"
-homepage="https://xorg.freedesktop.org/"
+homepage="https://cgit.freedesktop.org/xcb/util-cursor"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xcb-util-cursor
