@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Basic utility library for the Xfce desktop environment"
-homepage="https://xfce.org"
+description="Basic utility non-GUI functions for Xfce"
+homepage="https://docs.xfce.org/xfce/libxfce4util/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libxfce4util
