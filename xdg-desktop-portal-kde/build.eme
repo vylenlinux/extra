@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="a backend implementation for xdg-desktop-portal using Qt/KF5"
+description="A backend implementation for xdg-desktop-portal using Qt/KF5"
 homepage="https://kde.org/plasma-desktop/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
