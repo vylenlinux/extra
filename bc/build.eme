@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="An arbitrary precision numeric processing language"
+description="An arbitrary precision calculator language"
 homepage="https://www.gnu.org/software/bc/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
