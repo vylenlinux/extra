@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A cross-platform IDE for C, C++, Python, QML/JavaScript and PHP"
-homepage="https://kdevelop.org"
+description="C++ IDE using KDE technologies"
+homepage="http://www.kdevelop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kdevelop
