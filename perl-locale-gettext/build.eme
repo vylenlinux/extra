@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Perl bindings for POSIX i18n gettext functions"
-homepage="https://metacpan.org/release/Locale-gettext/"
+description="Permits access from Perl to the gettext() family of functions"
+homepage="https://search.cpan.org/dist/Locale-gettext/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=perl-locale-gettext
