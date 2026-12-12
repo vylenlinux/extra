@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A general purpose crypto library based on the code used in GnuPG"
+description="General purpose cryptographic library based on the code from GnuPG"
 homepage="https://www.gnupg.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
