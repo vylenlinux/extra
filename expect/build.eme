@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="CLI automation framework for Tcl"
-homepage="https://core.tcl-lang.org/expect/index"
+description="A tool for automating interactive applications"
+homepage="https://www.nist.gov/el/msid/expect.cfm"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=expect
