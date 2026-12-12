@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Low-latency audio/video router and processor"
-homepage="https://github.com/PipeWire/pipewire"
+homepage="https://pipewire.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=pipewire
