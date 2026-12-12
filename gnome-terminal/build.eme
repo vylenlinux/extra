@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="The GNOME Terminal Emulator"
-homepage="https://gitlab.gnome.org/GNOME/gnome-terminal"
+homepage="https://wiki.gnome.org/Apps/Terminal"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gnome-terminal
