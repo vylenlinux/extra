@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Source code documentation generator tool"
-homepage="https://www.doxygen.nl/"
+description="Documentation system for C++, C, Java, IDL and PHP"
+homepage="http://www.doxygen.nl"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=doxygen
