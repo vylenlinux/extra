@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="System's hardware information of your BIOS according to SMBIOS/DMI standard."
+description="Desktop Management Interface table related utilities"
 homepage="https://www.nongnu.org/dmidecode/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
