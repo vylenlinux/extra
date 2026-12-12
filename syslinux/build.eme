@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Collection of boot loaders for the Linux operating system"
+description="Collection of boot loaders that boot from FAT, ext2/3/4 and btrfs filesystems, from CDs and via PXE"
 homepage="https://www.syslinux.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
