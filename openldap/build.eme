@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Lightweight Directory Access Protocol (LDAP) Toolkit"
+description="Lightweight Directory Access Protocol (LDAP) client and server"
 homepage="https://www.openldap.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
