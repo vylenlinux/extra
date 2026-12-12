@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Import and export KDE PIM settings"
-homepage="https://kontact.kde.org/"
+homepage="https://apps.kde.org/pimdataexporter/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=pim-data-exporter
