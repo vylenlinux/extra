@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Allows to query information about installed applications and their associated file types"
-homepage="https://community.kde.org/Frameworks"
+description="Advanced plugin and service introspection"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kservice
