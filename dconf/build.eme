@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Configuration database system"
-homepage="https://wiki.gnome.org/Projects/dconf"
+homepage="https://gitlab.gnome.org/GNOME/dconf"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=dconf
