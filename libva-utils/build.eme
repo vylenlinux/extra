@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Intel VA-API Media Applications and Scripts for libva"
-homepage="https://www.intel.com/content/www/us/en/developer/topic-technology/open/overview.html"
+homepage="https://github.com/intel/libva-utils"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libva-utils
