@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="KMail is a state-of-the-art email client"
+description="KDE mail client"
 homepage="https://apps.kde.org/kmail2/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
