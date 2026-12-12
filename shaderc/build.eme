@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A collection of tools, libraries and tests for shader compilation"
+description="Collection of tools, libraries and tests for shader compilation"
 homepage="https://github.com/google/shaderc"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
