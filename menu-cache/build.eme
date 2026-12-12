@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Caching mechanism for freedesktop.org compliant menus"
-homepage="https://lxde.org/"
+homepage="https://github.com/lxde/menu-cache"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=menu-cache
