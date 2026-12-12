@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Userspace virtual filesystem designed to work with the I/O abstractions of GLib's GIO library"
+description="Virtual filesystem implementation for GIO - SMB/CIFS backend (Windows file sharing)"
 homepage="https://gitlab.gnome.org/GNOME/gvfs"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
