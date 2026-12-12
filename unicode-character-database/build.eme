@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Unicode Character Database"
-homepage="https://home.unicode.org"
+homepage="https://www.unicode.org/versions/Unicode18.0.0/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=unicode-character-database
