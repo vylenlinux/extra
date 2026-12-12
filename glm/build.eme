@@ -1,5 +1,5 @@
-description="OpenGL Mathematics"
-homepage="https://github.com/g-truc/glm"
+description="C++ mathematics library for 3D software based on the OpenGL Shading Language (GLSL) specification"
+homepage="http://glm.g-truc.net"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=glm
