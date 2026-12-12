@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Official Telegram Desktop client"
-homepage="https://telegram.org/"
+homepage="https://desktop.telegram.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=telegram-desktop
