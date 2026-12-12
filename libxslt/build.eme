@@ -1,4 +1,4 @@
-description="XSLT libraries used for extending libxml2 libraries to support XSLT files"
+description="XML stylesheet transformation library"
 homepage="https://gitlab.gnome.org/GNOME/libxslt/-/wikis/home"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
