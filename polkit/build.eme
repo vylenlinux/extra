@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Toolkit for defining and handling authorizations"
-homepage="https://freedesktop.org/software/polkit/"
+description="Application development toolkit for controlling system-wide privileges"
+homepage="https://github.com/polkit-org/polkit"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=polkit
