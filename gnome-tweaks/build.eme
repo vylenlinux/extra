@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Graphical interface for advanced GNOME 3 settings (Tweak Tool)"
-homepage="https://gitlab.gnome.org/GNOME/gnome-tweaks"
+homepage="https://wiki.gnome.org/Apps/Tweaks"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gnome-tweaks
