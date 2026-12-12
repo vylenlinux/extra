@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="MATE Media Tools"
-homepage="https://mate-desktop.org"
+homepage="https://github.com/mate-desktop/mate-media"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mate-media
