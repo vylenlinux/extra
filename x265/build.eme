@@ -6,17 +6,21 @@ homepage="https://www.x265.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=x265
-version=4.3
+version=4.4
 release=1
-source="${name}-${version}.tar.gz::https://github.com/Multicorewareinc/${name}/releases/download/${version}/${name}_${version}.tar.gz"
+source="https://github.com/Multicorewareinc/${name}/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
-    cmake -S "${name}_${version}/source" -B build -G Ninja \
+    cmake -S "${name}-${version}/source" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
         -DGIT_ARCHETYPE=1 \
+        \
         -Wno-author
 
     cmake --build build
