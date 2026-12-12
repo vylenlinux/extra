@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="library for CD-ROM and CD image access"
+description="GNU Compact Disc Input and Control Library"
 homepage="https://www.gnu.org/software/libcdio/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
