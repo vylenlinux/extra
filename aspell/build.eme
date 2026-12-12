@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="GNU aspell is a spell checker designed to replace ispell"
+description="A spell checker designed to eventually replace Ispell"
 homepage="http://aspell.net/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
