@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Lightweight Display Manager for the LXDE desktop"
-homepage="https://lxde.org/"
+description="Lightweight X11 Display Manager"
+homepage="https://sourceforge.net/projects/lxdm/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lxdm
