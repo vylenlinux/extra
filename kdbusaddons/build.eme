@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Convenience classes for D-Bus"
-homepage="https://community.kde.org/Frameworks"
+description="Addons to QtDBus"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kdbusaddons
