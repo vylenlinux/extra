@@ -1,5 +1,5 @@
 description="Extremely fast and lightweight file manager"
-homepage="https://lxde.org/"
+homepage="https://github.com/lxde/pcmanfm"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=pcmanfm
