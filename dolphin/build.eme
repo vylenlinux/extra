@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="KDE's file manager"
+description="KDE File Manager"
 homepage="https://apps.kde.org/dolphin/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
