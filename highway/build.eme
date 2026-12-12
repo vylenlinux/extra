@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Performance-portable, length-agnostic SIMD with runtime dispatch"
+description="A C++ library that provides portable SIMD/vector intrinsics"
 homepage="https://github.com/google/highway"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
