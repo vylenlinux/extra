@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Menu with quick access to folders, documents, and removable media"
-homepage="https://xfce.org"
+description="A menu with quick access to folders, documents, and removable media"
+homepage="https://docs.xfce.org/panel-plugins/xfce4-places-plugin/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-places-plugin
