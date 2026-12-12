@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Plugins for various audio libraries and sound servers"
-homepage="https://www.alsa-project.org/wiki/Main_Page"
+description="Additional ALSA plugins"
+homepage="https://www.alsa-project.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=alsa-plugins
