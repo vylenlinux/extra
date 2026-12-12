@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Helpers to make working with emails through Akonadi easier"
-homepage="https://community.kde.org/Frameworks"
+description="Libraries and daemons to implement basic email handling"
+homepage="https://kontact.kde.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=akonadi-mime
