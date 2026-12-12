@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The Control Center for Cinnamon"
+description="A collection of configuration plugins used in cinnamon-settings"
 homepage="https://github.com/linuxmint/cinnamon-control-center"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
