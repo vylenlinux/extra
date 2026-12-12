@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="GObject based library for accessing the Secret Service API"
+description="Library for storing and retrieving passwords and other secrets"
 homepage="https://gnome.pages.gitlab.gnome.org/libsecret/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
