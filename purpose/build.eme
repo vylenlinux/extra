@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Offers available actions for a specific purpose"
-homepage="https://community.kde.org/Frameworks"
+description="Framework for providing abstractions to get the developers purposes fulfilled"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=purpose
