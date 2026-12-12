@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Additional support for proprietary codecs for Vivaldi"
+description="additional support for proprietary codecs for vivaldi"
 homepage="https://chromium.googlesource.com/chromium/third_party/ffmpeg"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
