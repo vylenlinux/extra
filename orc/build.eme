@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The Oil Runtime Compiler"
-homepage="https://gstreamer.freedesktop.org/projects/orc.html"
+description="Optimized Inner Loop Runtime Compiler"
+homepage="https://gstreamer.freedesktop.org/modules/orc.html"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=orc
