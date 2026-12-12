@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Image format plugins for Qt"
-homepage="https://community.kde.org/Frameworks"
+description="Image format plugins for Qt 6"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kimageformats
