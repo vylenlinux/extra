@@ -1,4 +1,4 @@
-description="GObject wrappers for libusb-1.0"
+description="GObject wrapper for libusb1"
 homepage="https://github.com/hughsie/libgusb"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
