@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Create and extract archives in Thunar"
-homepage="https://xfce.org"
+description="Adds archive operations to the Thunar file context menus"
+homepage="https://docs.xfce.org/xfce/thunar/archive"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=thunar-archive-plugin
