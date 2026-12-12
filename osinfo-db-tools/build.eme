@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Tools for management of the osinfo database"
+description="Tools for managing the osinfo database"
 homepage="https://libosinfo.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
