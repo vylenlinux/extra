@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="An internationalization tool used for extracting translatable strings from source files"
+description="The internationalization tool collection"
 homepage="https://launchpad.net/intltool"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
