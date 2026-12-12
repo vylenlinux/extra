@@ -1,4 +1,4 @@
-description="Unaccelerated VESA display driver"
+description="X.org vesa video driver"
 homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
