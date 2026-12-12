@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="KDE Partition Manager is a utility to help you manage the disks"
+description="A KDE utility that allows you to manage disks, partitions, and file systems"
 homepage="https://apps.kde.org/partitionmanager/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
