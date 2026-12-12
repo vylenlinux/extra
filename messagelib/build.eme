@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="KDE PIM messaging library"
-homepage="https://community.kde.org/Frameworks"
+homepage="https://kontact.kde.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=messagelib
