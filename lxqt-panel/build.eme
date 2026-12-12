@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The LXQt desktop panel."
-homepage="https://lxqt-project.org/"
+description="The LXQt desktop panel"
+homepage="https://github.com/lxqt/lxqt-panel"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lxqt-panel
