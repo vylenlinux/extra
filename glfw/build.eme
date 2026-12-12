@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A multi-platform library for OpenGL, OpenGL ES, Vulkan, window and input"
-homepage="https://github.com/glfw/glfw"
+description="A free, open source, portable framework for graphical application development"
+homepage="https://www.glfw.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=glfw
