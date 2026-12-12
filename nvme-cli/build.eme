@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="NVMe management command line interface"
+description="NVM-Express user space tooling for Linux"
 homepage="https://github.com/linux-nvme/nvme-cli"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
