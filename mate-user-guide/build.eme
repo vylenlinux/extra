@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="MATE User Guide"
-homepage="https://mate-desktop.org"
+homepage="https://github.com/mate-desktop/mate-user-guide"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mate-user-guide
