@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="C++ and python library of 2D and 3D vector, matrix, and math operations for computer graphics"
-homepage="https://github.com/AcademySoftwareFoundation/Imath"
+description="A C++ and python library of 2D and 3D vector, matrix, and math operations for computer graphics"
+homepage="https://www.openexr.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=imath
