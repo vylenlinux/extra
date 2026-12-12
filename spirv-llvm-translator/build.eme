@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A tool and a library for bi-directional translation between SPIR-V and LLVM IR"
-homepage="https://github.com/KhronosGroup/SPIRV-LLVM-Translator"
+description="LLVM <-> SPIR-V converter for compilers targeting SPIR-V"
+homepage="https://www.khronos.org/spirv/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=spirv-llvm-translator
