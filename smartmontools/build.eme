@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Control and monitor S.M.A.R.T. enabled ATA and SCSI Hard Drives"
-homepage="http://smartmontools.sourceforge.net/"
+homepage="https://www.smartmontools.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=smartmontools
