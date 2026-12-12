@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Asynchronous event notification software library"
+description="Event notification library"
 homepage="https://libevent.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
