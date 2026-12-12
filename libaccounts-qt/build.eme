@@ -1,4 +1,4 @@
-description="Qt-based client library for the accounts database"
+description="Qt-based client library for accessing the online accounts database"
 homepage="https://gitlab.com/accounts-sso/libaccounts-qt"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
