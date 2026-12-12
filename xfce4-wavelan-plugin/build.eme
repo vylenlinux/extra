@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Display stats from a wireless lan interface"
-homepage="https://xfce.org"
+description="Plugin to monitor wifi connectivity for the Xfce4 panel"
+homepage="https://docs.xfce.org/panel-plugins/xfce4-wavelan-plugin/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-wavelan-plugin
