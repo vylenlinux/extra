@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Crossplatform tool for grabbing screenshots of your deskto"
+description="Crossplatform tool for grabbing screenshots of your desktop."
 homepage="https://github.com/lxqt/screengrab"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
