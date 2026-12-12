@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Wayland clipboard utilities"
-homepage="https://codeload.github.com/bugaevc/wl-clipboard/tar.gz/refs/tags/v2.1.0"
+description="Command-line copy/paste utilities for Wayland"
+homepage="https://github.com/bugaevc/wl-clipboard"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wl-clipboard
