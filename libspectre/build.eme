@@ -1,4 +1,4 @@
-description="Library for rendering Postscript documents"
+description="Small library for rendering Postscript documents"
 homepage="https://www.freedesktop.org/wiki/Software/libspectre"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
