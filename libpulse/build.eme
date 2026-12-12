@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="iSound system for POSIX OSes (client library)"
+description="A featureful, general-purpose sound server (client library)"
 homepage="https://www.freedesktop.org/wiki/Software/PulseAudio/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
