@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Widgets library for the Xfce desktop environment"
-homepage="https://xfce.org"
+homepage="https://docs.xfce.org/xfce/libxfce4ui/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libxfce4ui
