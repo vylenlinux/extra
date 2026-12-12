@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Library facilitates the common operations with sizes in bytes"
+description="A tiny library providing a C 'class' for working with arbitrary big sizes in bytes"
 homepage="https://github.com/storaged-project/libbytesize"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
