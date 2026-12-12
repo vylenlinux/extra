@@ -1,5 +1,5 @@
-description="A lightweight compositor for X11"
-homepage="https://github.com/yshui/picom"
+description="Lightweight compositor for X11"
+homepage="https://picom.app"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=picom
