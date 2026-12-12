@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Eigen is a C++ template library for linear algebra: matrices, vectors, numerical solvers, and related algorithms."
-homepage="https://libeigen.gitlab.io/"
+description="Lightweight C++ template library for vector and matrix math, a.k.a. linear algebra"
+homepage="https://eigen.tuxfamily.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=eigen
