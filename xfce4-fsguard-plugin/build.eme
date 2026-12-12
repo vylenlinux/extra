@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="File system usage monitor plugin for the Xfce4 panel"
-homepage="https://xfce.org"
+homepage="https://docs.xfce.org/panel-plugins/xfce4-fsguard-plugin/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-fsguard-plugin
