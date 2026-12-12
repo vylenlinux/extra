@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="GTK+3 terminal emulator for xfce desktop"
-homepage="https://xfce.org"
+description="A modern terminal emulator primarily for the Xfce desktop environment"
+homepage="https://docs.xfce.org/apps/terminal/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-terminal
