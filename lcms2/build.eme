@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Small-footprint color management engine, with special focus on accuracy and performance"
-homepage="https://www.littlecms.com/"
+description="Small-footprint color management engine, version 2"
+homepage="http://www.littlecms.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lcms2
