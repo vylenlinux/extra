@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="DVD/CD/music player for Xfce that uses GStreamer"
-homepage="https://xfce.org"
+description="Modern media player based on the GStreamer framework"
+homepage="https://docs.xfce.org/apps/parole/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=parole
