@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Icon theme for MATE"
-homepage="https://mate-desktop.org"
+description="MATE icon theme"
+homepage="https://github.com/mate-desktop/mate-icon-theme"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mate-icon-theme
