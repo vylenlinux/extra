@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="The pixel-manipulation library for X and cairo"
-homepage="https://cgit.freedesktop.org/pixman/"
+homepage="https://gitlab.freedesktop.org/pixman/pixman"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=pixman
