@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Add-ons for the Kirigami framework"
-homepage="https://api.kde.org/frameworks/kirigami-addons/html/index.html"
+homepage="https://invent.kde.org/libraries/kirigami-addons"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kirigami-addons
