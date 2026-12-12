@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Wayland stacking compositor"
+description="stacking wayland compositor with look and feel from openbox"
 homepage="https://github.com/labwc/labwc"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
