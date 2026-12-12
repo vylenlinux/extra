@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="JSON (JavaScript Object Notation) encoder/decoder"
-homepage="https://metacpan.org/pod/JSON"
+homepage="https://search.cpan.org/dist/JSON"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=perl-json
