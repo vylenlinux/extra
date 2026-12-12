@@ -1,5 +1,5 @@
 description="KDE PIM cryptographic library"
-homepage="https://community.kde.org/Frameworks"
+homepage="https://kontact.kde.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libkleo
