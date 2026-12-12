@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Provides a simple library for extracting the text and metadata from a number of different files"
-homepage="https://community.kde.org/Frameworks"
+description="A library for extracting file metadata"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kfilemetadata
