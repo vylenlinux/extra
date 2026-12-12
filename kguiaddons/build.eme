@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Utilities for graphical user interfaces"
-homepage="https://community.kde.org/Frameworks"
+description="Addons to QtGui"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kguiaddons
