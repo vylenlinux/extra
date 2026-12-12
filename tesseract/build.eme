@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Optical character recognition (OCR) engine"
+description="An OCR program"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 homepage="https://github.com/tesseract-ocr/tesseract"
 
