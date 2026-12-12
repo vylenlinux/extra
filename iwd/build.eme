@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Wireless daemon for Linux"
-homepage="https://iwd.wiki.kernel.org/"
+description="Internet Wireless Daemon"
+homepage="https://git.kernel.org/cgit/network/wireless/iwd.git/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=iwd
