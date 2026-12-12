@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Crypto and TLS for Modern C++"
+description="Crypto library written in C++"
 homepage="https://botan.randombit.net/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
