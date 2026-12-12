@@ -1,4 +1,4 @@
-description="command-line programm for getting and setting the contents of the X selection"
+description="Command-line program for getting and setting the contents of the X selection"
 homepage="https://vergenet.net/~conrad/software/xsel/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
