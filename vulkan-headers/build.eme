@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Vulkan header files"
-homepage="https://github.com/KhronosGroup/vulkan-headers"
+description="Vulkan header files and API registry"
+homepage="https://www.vulkan.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=vulkan-headers
