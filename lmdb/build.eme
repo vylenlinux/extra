@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Fast, compact, key-value embedded data store"
-homepage="https://git.openldap.org/openldap/openldap"
+description="Symas Lightning Memory-Mapped Database"
+homepage="https://symas.com/lmdb"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lmdb
