@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="LiSt Open Files"
-homepage="https://lsof.readthedocs.io/en/latest/"
+description="Lists open files for running Unix processes"
+homepage="https://github.com/lsof-org/lsof"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lsof
