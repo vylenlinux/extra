@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Global desktop keyboard shortcuts"
-homepage="https://community.kde.org/Frameworks"
+description="Add support for global workspace shortcuts"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kglobalaccel
