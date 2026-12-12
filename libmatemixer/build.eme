@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Mixer library for MATE Desktop"
-homepage="https://mate-desktop.org"
+homepage="https://github.com/mate-desktop/libmatemixer"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libmatemixer
