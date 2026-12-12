@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Kirigami addons and modules for full-featured KDE applications"
+description="Kirigami addons and modules necessary to do a full featured KDE application"
 homepage="https://invent.kde.org/libraries/kirigami-app-components"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
