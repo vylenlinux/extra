@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Power management tool for the MATE desktop"
-homepage="https://mate-desktop.org"
+homepage="https://github.com/mate-desktop/mate-power-manager"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mate-power-manager
