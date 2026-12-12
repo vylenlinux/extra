@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A portable fork of the OpenBSD 'doas' command"
+description="Run commands as super user or another user"
 homepage="https://github.com/Duncaen/OpenDoas"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
