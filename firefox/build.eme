@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Standalone web browser from mozilla.org"
-homepage="https://www.mozilla.org/firefox/"
+description="Fast, Private & Safe Web Browser"
+homepage="https://www.firefox.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=firefox
