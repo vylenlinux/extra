@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A program to extract Microsoft cabinet (.CAB) files"
-homepage="https://cabextract.org.uk"
+homepage="https://www.cabextract.org.uk/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=cabextract
