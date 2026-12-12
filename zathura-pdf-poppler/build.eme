@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="PDF plug-in for zathura"
+description="Adds pdf support to zathura by using the poppler engine"
 homepage="https://pwmt.org/projects/zathura-pdf-poppler"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
