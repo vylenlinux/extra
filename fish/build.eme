@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The user-friendly command line shell"
+description="Smart and user friendly shell intended mostly for interactive use"
 homepage="https://fishshell.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
