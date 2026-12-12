@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Screensaver designed to integrate well with the Cinnamon desktop."
+description="Screensaver designed to integrate well with the Cinnamon desktop"
 homepage="https://github.com/linuxmint/cinnamon-screensaver"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
