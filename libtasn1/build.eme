@@ -1,4 +1,4 @@
-description="Highly portable C library that encodes and decodes DER/BER data following an ASN.1 schema"
+description="The ASN.1 library used in GNUTLS"
 homepage="https://www.gnu.org/software/libtasn1/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
