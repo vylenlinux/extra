@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Very fast, header-only/compiled, C++ logging library."
+description="Very fast, header-only/compiled, C++ logging library"
 homepage="https://github.com/gabime/spdlog"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
