@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Asynchronous API library for interfacing MPD in the C, C++ & Objective C languages"
+description="C library to implement a MPD client"
 homepage="https://www.musicpd.org/libs/libmpdclient/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
