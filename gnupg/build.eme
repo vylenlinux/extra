@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="GNU's tool for secure communication and data storage"
-homepage="https://gnupg.org"
+description="Complete and free implementation of the OpenPGP standard"
+homepage="https://www.gnupg.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gnupg
