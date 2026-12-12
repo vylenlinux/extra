@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The Rust programming language is designed to be a safe, concurrent, practical language"
+description="Systems programming language focused on safety, speed and concurrency"
 homepage="https://www.rust-lang.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
