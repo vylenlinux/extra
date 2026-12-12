@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="String encoding library"
-homepage="https://community.kde.org/Frameworks"
+description="Provide a collection of methods to manipulate strings using various encodings"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kcodecs
