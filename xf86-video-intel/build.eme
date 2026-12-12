@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="X.Org Video Driver for Intel integrated video cards including 8xx, 9xx, Gxx, Qxx and HD graphics processors"
-homepage="https://xorg.freedesktop.org/"
+description="X.org Intel i810/i830/i915/945G/G965+ video drivers"
+homepage="https://gitlab.freedesktop.org/xorg/driver/xf86-video-intel"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xf86-video-intel
