@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The LXQt policykit authentication agent."
-homepage="https://lxqt-project.org/"
+description="The LXQt policykit authentication agent"
+homepage="https://github.com/lxqt/lxqt-policykit"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lxqt-policykit
