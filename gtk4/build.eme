@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A multi-platform toolkit for creating graphical user interfaces, version 4"
+description="GObject-based multi-platform GUI toolkit"
 homepage="https://www.gtk.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
