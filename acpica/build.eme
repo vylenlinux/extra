@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Intel ACPI Source Language compiler"
-homepage="https://github.com/open-acpica/acpica"
+description="ACPI tools, including Intel ACPI Source Language compiler"
+homepage="https://acpica.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=acpica
