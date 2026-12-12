@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="C library for x86 CPU detection and feature extraction"
-homepage="https://github.com/anrieff/libcpuid"
+description="A small C library for x86 CPU detection and feature extraction"
+homepage="http://libcpuid.sourceforge.net"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libcpuid
