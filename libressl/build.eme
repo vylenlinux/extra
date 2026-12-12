@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="FREE version of the SSL/TLS protocol forked from OpenSSL"
+description="Free version of the TLS/crypto stack forked from OpenSSL"
 homepage="https://www.libressl.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
