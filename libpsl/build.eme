@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Library for accessing and resolving information from the Public Suffix List"
+description="Public Suffix List library"
 homepage="https://github.com/rockdaboot/libpsl"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
