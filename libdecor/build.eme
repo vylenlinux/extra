@@ -1,5 +1,5 @@
 description="Client-side decorations library for Wayland clients"
-homepage="https://gitlab.gnome.org/jadahl/libdecor"
+homepage="https://gitlab.freedesktop.org/libdecor/libdecor"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libdecor
