@@ -1,5 +1,5 @@
-description="Implementation of the draft Desktop Menu Specification from freedesktop.org"
-homepage="https://www.gnome.org/"
+description="GNOME menu specifications"
+homepage="https://gitlab.gnome.org/GNOME/gnome-menus"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gnome-menus
