@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Additional components to increase the functionality of KIO"
-homepage="https://apps.kde.org"
+homepage="https://www.kde.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kio-extras
