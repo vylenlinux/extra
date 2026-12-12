@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Tools and library to manipulate EFI variables"
+description="Tools and libraries to work with EFI variables"
 homepage="https://github.com/rhboot/efivar"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
