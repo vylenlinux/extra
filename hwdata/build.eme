@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Hardware identification and configuration data"
+description="hardware identification databases"
 homepage="https://github.com/vcrhonek/hwdata"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
