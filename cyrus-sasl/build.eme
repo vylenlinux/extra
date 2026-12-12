@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Simple Authentication and Security Layer"
+description="Cyrus saslauthd SASL authentication daemon"
 homepage="https://www.cyrusimap.org/sasl/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
