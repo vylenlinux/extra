@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Configuration dialog for desktop notifications"
-homepage="https://community.kde.org/Frameworks"
+description="Configuration system for KNotify"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=knotifyconfig
