@@ -1,4 +1,4 @@
-description="selectively processes conditional C preprocessor #if and #ifdef directives"
+description="Remove #ifdef'ed lines"
 homepage="https://dotat.at/prog/unifdef/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
