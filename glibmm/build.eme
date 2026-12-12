@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Set of C++ bindings for GLib"
+description="C++ bindings for GLib"
 homepage="https://www.gtkmm.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
