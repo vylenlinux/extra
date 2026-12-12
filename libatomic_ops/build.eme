@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Implementations for atomic memory update operations on a number of architectures"
-homepage="https://github.com/bdwgc/libatomic_ops"
+description="Provides semi-portable access to hardware provided atomic memory operations"
+homepage="https://github.com/ivmai/libatomic_ops"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libatomic_ops
