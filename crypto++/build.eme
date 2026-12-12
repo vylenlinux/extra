@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A free C++ class library of cryptographic schemes"
-homepage="https://www.cryptopp.com/"
+homepage="https://github.com/weidai11/cryptopp"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=crypto++
