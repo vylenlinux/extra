@@ -1,5 +1,5 @@
-description="KDE's Terminal Emulator"
-homepage="https://konsole.kde.org/"
+description="KDE terminal emulator"
+homepage="https://apps.kde.org/konsole/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=konsole
