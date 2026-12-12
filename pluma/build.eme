@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The MATE text editor"
-homepage="https://mate-desktop.org"
+description="A powerful text editor for MATE"
+homepage="https://github.com/mate-desktop/pluma"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=pluma
