@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Filesystem indexer and metadata extractor"
-homepage="https://gitlab.gnome.org/GNOME/localsearch"
+homepage="https://gnome.pages.gitlab.gnome.org/localsearch/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=localsearch
