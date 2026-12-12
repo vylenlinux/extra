@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Implementations of the VP8 Codec, used in most current html5 video, and of the next-generation VP9 Codec"
+description="VP8 and VP9 codec"
 homepage="https://www.webmproject.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
