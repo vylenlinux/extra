@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="This project aims to provide a smooth experience for the users of GNOME/GTK applications on Plasma Desktop"
+description="Syncs KDE settings to GTK applications"
 homepage="https://kde.org/plasma-desktop/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
