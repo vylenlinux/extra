@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="dav1d is an AV1 decoder"
+description="AV1 cross-platform decoder focused on speed and correctness"
 homepage="https://code.videolan.org/videolan/dav1d/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
