@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A text widget adding syntax highlighting and more to GNOME"
-homepage="https://wiki.gnome.org/Projects/GtkSourceView"
+homepage="https://gitlab.gnome.org/GNOME/gtksourceview"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gtksourceview5
