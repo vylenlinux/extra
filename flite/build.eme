@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A small run-time speech synthesis engine"
-homepage="https://github.com/festvox/flite/"
+description="A lightweight speech synthesis engine"
+homepage="http://www.festvox.org/flite/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=flite
