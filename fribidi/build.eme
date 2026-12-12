@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Implementation of the Unicode Bidirectional Algorithm (BIDI)"
+description="A Free Implementation of the Unicode Bidirectional Algorithm"
 homepage="https://github.com/fribidi/fribidi"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
