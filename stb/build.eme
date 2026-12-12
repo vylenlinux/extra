@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Single-file public domain or MIT licensed libraries for C/C++"
+description="Single-file public domain (or MIT licensed) libraries for C/C++"
 homepage="https://github.com/nothings/stb"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
