@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A MATE Panel applet to display readings from hardware sensors, including CPU temperature, fan speeds and voltage readings"
-homepage="https://mate-desktop.org"
+homepage="https://github.com/mate-desktop/mate-sensors-applet"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mate-sensors-applet
