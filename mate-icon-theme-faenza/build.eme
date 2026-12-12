@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Faenza icon theme for MATE"
-homepage="https://mate-desktop.org"
+homepage="https://github.com/mate-desktop-legacy-archive/mate-icon-theme-faenza"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mate-icon-theme-faenza
