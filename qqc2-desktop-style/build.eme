@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="a style for Qt Quick Controls 2 (QQC2) which uses QStyle"
-homepage="https://community.kde.org/Frameworks"
+description="A style for Qt Quick Controls 2 to make it follow your desktop theme"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=qqc2-desktop-style
