@@ -1,4 +1,4 @@
-description="Dynamic menu library and client program inspired by dmenu with support for wayland compositors"
+description="Dynamic menu library and client program inspired by dmenu"
 homepage="https://github.com/Cloudef/bemenu/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
