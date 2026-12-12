@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="LXQt power management daemon"
-homepage="https://lxqt-project.org/"
+homepage="https://github.com/lxqt/lxqt-powermanagement"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lxqt-powermanagement
