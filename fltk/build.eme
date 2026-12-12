@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Graphical user interface toolkit for X"
+description="Graphical user interface toolkit for Wayland and X"
 homepage="https://www.fltk.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
