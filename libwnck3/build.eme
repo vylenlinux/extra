@@ -1,4 +1,4 @@
-description="Window Navigator Construction Kit"
+description="Library to manage X windows and workspaces (for e.g. pagers or tasklists)"
 homepage="https://gitlab.gnome.org/GNOME/libwnck"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
