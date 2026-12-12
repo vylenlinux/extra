@@ -1,5 +1,5 @@
 description="A C library for scfg"
-homepage="https://git.sr.ht/~emersion/libscfg"
+homepage="https://codeberg.org/emersion/libscfg"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libscfg
