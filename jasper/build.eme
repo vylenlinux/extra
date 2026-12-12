@@ -1,4 +1,4 @@
-description="Open-source initiative to provide a free software-based reference implementation of the JPEG-2000 codec"
+description="Software-based implementation of the codec specified in the emerging JPEG-2000 Part-1 standard"
 homepage="https://www.ece.uvic.ca/~frodo/jasper/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
