@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="KDE Plasma 6 meta port"
+description="Meta package to install KDE Plasma"
 homepage="https://kde.org/plasma-desktop/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
