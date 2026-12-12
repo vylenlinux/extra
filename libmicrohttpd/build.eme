@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A small C library that is supposed to make it easy to run an HTTP server as part of another application."
+description="a small C library that is supposed to make it easy to run an HTTP server as part of another application."
 homepage="https://www.gnu.org/software/libmicrohttpd/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
