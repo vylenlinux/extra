@@ -1,4 +1,4 @@
-description="Use TrueType fonts in your SDL 2.x applications"
+description="A library that allows you to use TrueType fonts in your SDL applications (Version 2)"
 homepage="https://github.com/libsdl-org/SDL_ttf"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
