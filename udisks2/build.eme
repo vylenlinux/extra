@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Daemon, tools and libraries to access and manipulate disks and storage devices"
+description="Daemon, tools and libraries to access and manipulate disks, storage devices and technologies"
 homepage="https://www.freedesktop.org/wiki/Software/udisks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
