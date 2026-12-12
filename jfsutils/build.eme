@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Administration and debugging tools for the jfs file system"
-homepage="https://jfs.sourceforge.net/"
+description="JFS filesystem utilities"
+homepage="http://jfs.sourceforge.net"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=jfsutils
