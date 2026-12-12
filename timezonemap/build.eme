@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Gtk3 timezone map widget, forked from gnome which forked from Ubiquity"
-homepage="https://launchpad.net/timezonemap/"
+description="GTK3 timezone map widget"
+homepage="https://codeberg.org/dashea/timezonemap"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=timezonemap
