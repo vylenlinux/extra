@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Graphics library for fast file loading, saving, rendering and manipulation"
+description="Library that does image file loading and saving as well as rendering, manipulation, arbitrary polygon support"
 homepage="https://sourceforge.net/projects/enlightenment/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
