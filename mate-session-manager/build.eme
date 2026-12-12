@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="MATE session manager and configuration program"
-homepage="https://mate-desktop.org"
+description="The MATE Session Handler"
+homepage="https://github.com/mate-desktop/mate-session-manager"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mate-session-manager
