@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="library providing software emulation of a Trusted Platform Module (TPM 1.2 and TPM 2.0)"
+description="Library providing a software emulation of a Trusted Platform Module (TPM 1.2 and TPM 2.0)"
 homepage="https://github.com/stefanberger/libtpms"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
