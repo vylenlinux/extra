@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="LIBNFS is a client library for accessing NFS shares over a network."
+description="client library for accessing NFS shares"
 homepage="https://github.com/sahlberg/libnfs"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
