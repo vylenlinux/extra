@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A lightweight Qt-based terminal emulator"
-homepage="https://lxqt-project.org/"
+homepage="https://github.com/lxqt/qterminal"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=qterminal
