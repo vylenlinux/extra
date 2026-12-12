@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A cat(1) clone with wings"
+description="Cat clone with syntax highlighting and git integration"
 homepage="https://github.com/sharkdp/bat"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
