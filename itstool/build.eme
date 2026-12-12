@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Extracts messages from XML files and outputs PO template files and vice versa"
+description="Translate XML with PO files using W3C Internationalization Tag Set rules"
 homepage="https://itstool.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
