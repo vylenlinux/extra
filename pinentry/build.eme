@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Collection of simple PIN or pass-phrase entry dialogs which utilize the Assuan protocol"
+description="Collection of simple PIN or passphrase entry dialogs which utilize the Assuan protocol"
 homepage="https://gnupg.org/related_software/pinentry/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
