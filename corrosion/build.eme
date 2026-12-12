@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Marrying Rust and CMake - Easy Rust and C/C++ Integration"
+description="Tool for integrating Rust into an existing CMake project"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 homepage="https://github.com/corrosion-rs/corrosion"
 
