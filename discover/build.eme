@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Helps you find and install applications, games, and tools"
-homepage="https://kde.org/plasma-desktop/"
+description="KDE and Plasma resources management GUI"
+homepage="https://apps.kde.org/discover/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=discover
