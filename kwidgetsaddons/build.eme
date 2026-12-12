@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Large set of desktop widgets"
-homepage="https://community.kde.org/Frameworks"
+description="Addons to QtWidgets"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kwidgetsaddons
