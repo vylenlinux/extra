@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A gopsutil-based command to display customizable system info, intended for nwg-panel or Tint2"
+description="A gopsutil-based command to display customizable system info"
 homepage="https://github.com/nwg-piotr/gopsuinfo"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
