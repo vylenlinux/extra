@@ -1,4 +1,4 @@
-description="Library to create Wayland desktop components using the Layer Shell protocol"
+description="Library to create panels and other desktop components for Wayland"
 homepage="https://github.com/wmww/gtk4-layer-shell"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
