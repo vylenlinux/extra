@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A library that reads information about processes and the running system"
+description="Library for collecting system monitoring data"
 homepage="https://gitlab.gnome.org/GNOME/libgtop"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
