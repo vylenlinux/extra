@@ -1,4 +1,4 @@
-description="A C/C++ implementation of a Sass compiler"
+description="C implementation of Sass CSS preprocessor (library)"
 homepage="https://sass-lang.com/libsass/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
