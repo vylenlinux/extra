@@ -1,4 +1,4 @@
-description="Implementation of the olm and megolm cryptographic ratchets"
+description="Implementation of the Olm and Megolm cryptographic ratchets"
 homepage="https://gitlab.matrix.org/matrix-org/olm"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
