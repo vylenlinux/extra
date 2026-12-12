@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A simple window management tool (GTK2 version)"
-homepage="https://mate-desktop.org"
+description="A simple window management tool"
+homepage="https://github.com/mate-desktop/mate-netbook"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mate-netbook
