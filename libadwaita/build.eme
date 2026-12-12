@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Building blocks for modern GNOME applications"
-homepage="https://gitlab.gnome.org/GNOME/libadwaita"
+description="Building blocks for modern adaptive GNOME applications"
+homepage="https://gnome.pages.gitlab.gnome.org/libadwaita/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libadwaita
