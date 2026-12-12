@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Integration library and QML module for Accounts-SSO and SignOn-SSO"
+description="Online account management system and its Plasma integration components"
 homepage="https://www.kde.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
