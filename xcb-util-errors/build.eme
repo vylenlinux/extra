@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="XCB errors library"
-homepage="https://xorg.freedesktop.org/"
+homepage="https://cgit.freedesktop.org/xcb/util-errors/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xcb-util-errors
