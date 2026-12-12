@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Common Access Card library thar provides emulation of smart cards to a virtual card reader running in a guest virtual machine."
-homepage="https://www.spice-space.org/page/Libcacard"
+description="CAC (Common Access Card) library that provides emulation of smart cards to a virtual card reader running in a guest virtual machine"
+homepage="https://gitlab.freedesktop.org/spice/libcacard"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libcacard
