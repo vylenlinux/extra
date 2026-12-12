@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Select a region in a Wayland compositor and print it to the standard output. Works well with grim."
+description="Select a region in a Wayland compositor"
 homepage="https://github.com/emersion/slurp"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
