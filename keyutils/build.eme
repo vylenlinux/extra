@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Tools to control the Linux key management system"
-homepage="https://git.kernel.org/pub/scm/linux/kernel/git/dhowells/keyutils.git"
+description="Linux Key Management Utilities"
+homepage="https://www.kernel.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=keyutils
