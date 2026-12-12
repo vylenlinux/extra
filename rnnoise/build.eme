@@ -1,5 +1,5 @@
 description="A noise suppression library based on a recurrent neural network"
-homepage="https://jmvalin.ca/demo/rnnoise"
+homepage="https://gitlab.xiph.org/xiph/rnnoise"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=rnnoise
