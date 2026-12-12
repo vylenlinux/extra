@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Library to import various well-known 3D model formats in an uniform manner"
-homepage="https://www.assimp.org"
+homepage="https://github.com/assimp/assimp"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=assimp
