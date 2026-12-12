@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The GNU Debugger (GDB)"
+description="The GNU Debugger"
 homepage="https://www.gnu.org/software/gdb"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
