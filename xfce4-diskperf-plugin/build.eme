@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Plugin for the Xfce4 panel displaying instant disk/partition performance"
-homepage="https://xfce.org"
+description="Displays instant disk/partition performance in the Xfce4 panel"
+homepage="https://docs.xfce.org/panel-plugins/xfce4-diskperf-plugin/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-diskperf-plugin
