@@ -1,5 +1,5 @@
-description="Freedesktop.org menu spec-compliant desktop menus for LXDE"
-homepage="https://lxde.org/"
+description="Freedesktop.org desktop menus for LXDE"
+homepage="https://github.com/lxde/lxmenu-data"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lxmenu-data
