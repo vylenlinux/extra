@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="JPEG XL image format reference implementation"
-homepage="https://github.com/libjxl/libjxl"
+homepage="https://jpeg.org/jpegxl/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libjxl
