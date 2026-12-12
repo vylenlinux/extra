@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Framework for providing different actions given a string query"
-homepage="https://community.kde.org/Frameworks"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=krunner
