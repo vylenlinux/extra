@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="High quality, one-dimensional sample-rate conversion library"
+description="The SoX Resampler library that aims to give fast and high quality results for any constant resampling ratio"
 homepage="https://sourceforge.net/p/soxr/wiki/Home/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
