@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A dictionary plugin for the Xfce panel"
-homepage="https://xfce.org"
+homepage="https://docs.xfce.org/apps/xfce4-dict/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-dict
