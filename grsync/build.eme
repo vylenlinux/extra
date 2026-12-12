@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="GTK+ GUI for rsync to synchronize folders, files and make backups"
+description="GTK GUI for rsync to synchronize folders, files and make backups"
 homepage="https://www.opbyte.it/grsync/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
