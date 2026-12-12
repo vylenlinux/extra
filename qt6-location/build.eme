@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Create mapping solutions using data available from popular location service providers"
+description="Helps you create viable mapping solutions using the data available from some of the popular location services"
 homepage="https://www.qt.io/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
