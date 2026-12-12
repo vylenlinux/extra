@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Vulkan Utilities and Tools"
-homepage="https://www.khronos.org/vulkan"
+description="Vulkan tools and utilities"
+homepage="https://www.vulkan.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=vulkan-tools
