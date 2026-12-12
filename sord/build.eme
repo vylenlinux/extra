@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="sord lihgtweight C library for sorting RDF statements in memory"
-homepage="https://github.com/drobilla/sord"
+description="A lightweight C library for storing RDF data in memory"
+homepage="https://drobilla.net/software/sord.html"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=sord
