@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Desktop manager for the Xfce Desktop Environment"
-homepage="https://xfce.org"
+description="Xfce's desktop manager"
+homepage="https://docs.xfce.org/xfce/xfdesktop/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfdesktop
