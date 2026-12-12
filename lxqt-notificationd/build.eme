@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="LXQt notification daemon and library"
-homepage="https://lxqt-project.org/"
+description="LXQt notification daemon and library."
+homepage="https://github.com/lxqt/lxqt-notificationd"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lxqt-notificationd
