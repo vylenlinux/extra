@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A barcode abstraction layer providing uniform access to generation of barcodes with data"
-homepage="https://community.kde.org/Frameworks"
+description="A barcode API to produce QRCode barcodes and DataMatrix barcodes"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=prison
