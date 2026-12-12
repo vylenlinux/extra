@@ -1,4 +1,4 @@
-description="Shared library for libmediainfo and mediainfo"
+description="A C++ utility library"
 homepage="https://mediaarea.net"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
