@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Open in-memory tensor structure for sharing tensors among frameworks"
-homepage="https://github.com/dmlc/dlpack"
+homepage="https://dmlc.github.io/dlpack/latest/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=dlpack
