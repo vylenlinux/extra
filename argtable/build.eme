@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="argtable command line parser library"
-homepage="https://argtable.sourceforge.io/"
+description="An ANSI C library for parsing GNU style command line options with a minimum of fuss"
+homepage="http://argtable.sourceforge.net/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=argtable
