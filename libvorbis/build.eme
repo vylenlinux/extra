@@ -1,4 +1,4 @@
-description="Creating (encoding) and playing (decoding) sound in an open (patent free) format"
+description="Reference implementation of the Ogg Vorbis audio format"
 homepage="https://www.xiph.org/vorbis/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
