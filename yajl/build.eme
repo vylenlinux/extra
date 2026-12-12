@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Yet Another JSON Library"
-homepage="https://dev.alpinelinux.org/archive/yajl/"
+homepage="https://github.com/lloyd/yajl"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=yajl
