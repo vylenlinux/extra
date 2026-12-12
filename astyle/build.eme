@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="astyle A Free, Fast, and Small Automatic Formatter for C, C++, C++/CLI, Objective‑C, C#, and Java Source Code"
-homepage="https://sourceforge.net/projects/astyle/"
+description="A free, fast and small automatic formatter for C, C++, C#, and Java source code"
+homepage="http://astyle.sourceforge.net/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=astyle
