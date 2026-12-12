@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Grand central dispatch, from swift corelibs"
-homepage="https://github.com/swiftlang/swift-corelibs-libdispatch"
+description="Comprehensive support for concurrent code execution on multicore hardware"
+homepage="https://apple.github.io/swift-corelibs-libdispatch"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libdispatch
