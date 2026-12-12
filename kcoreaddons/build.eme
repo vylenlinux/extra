@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Qt addon library with a collection of non-GUI utilities"
-homepage="https://invent.kde.org/frameworks/kcoreaddons"
+description="Addons to QtCore"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kcoreaddons
