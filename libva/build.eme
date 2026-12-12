@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Library which provides access to hardware accelerated video processing"
-homepage="https://www.intel.com/content/www/us/en/developer/topic-technology/open/overview.html"
+description="Video Acceleration (VA) API for Linux"
+homepage="https://intel.github.io/libva/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libva
