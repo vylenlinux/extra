@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Unicode validation and transcoding at billions of characters per second"
+description="Unicode routines (UTF8, UTF16, UTF32) and Base64"
 homepage="https://simdutf.github.io/simdutf/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
