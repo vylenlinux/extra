@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Building blocks for modern adaptive GNOME apps"
+description="GTK 3 UI elements for mobile devices"
 homepage="https://gitlab.gnome.org/GNOME/libhandy/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
