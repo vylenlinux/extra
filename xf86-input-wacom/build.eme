@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="X.Org X11 driver and SDK for Wacom and Wacom-like tablets"
-homepage="https://xorg.freedesktop.org/"
+description="X.Org Wacom tablet driver"
+homepage="https://github.com/linuxwacom/xf86-input-wacom"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xf86-input-wacom
