@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="The LV2 audio plugin specification"
-homepage="https://github.com/lv2/lv2"
+description="Plugin standard for audio systems"
+homepage="https://lv2plug.in/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lv2
