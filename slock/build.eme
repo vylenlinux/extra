@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Simple X display locker"
+description="A simple screen locker for X"
 homepage="https://tools.suckless.org/slock/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
