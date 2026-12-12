@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A certificate manager and a universal crypto GUI"
+description="Certificate Manager and Unified Crypto GUI"
 homepage="https://apps.kde.org/kleopatra/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
