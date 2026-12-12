@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Multi-language spell checker"
-homepage="https://community.kde.org/Frameworks"
+description="Spelling framework for Qt"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=sonnet
