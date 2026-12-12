@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="mandoc - a document processor for mdoc and man"
+description="A suite of tools compiling mdoc from the OpenBSD project"
 homepage="https://mdocml.bsd.lv/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
