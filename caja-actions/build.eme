@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Caja actions is an extension for Caja, the MATE file manager"
-homepage="https://mate-desktop.org"
+description="Extension for Caja which allows the user to add arbitrary program to be launched"
+homepage="https://github.com/mate-desktop/caja-actions"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=caja-actions
