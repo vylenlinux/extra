@@ -1,4 +1,4 @@
-description="Library and support programs to encode and decode images in WebP format"
+description="WebP image codec library"
 homepage="https://developers.google.com/speed/webp/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
