@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Provides a way to load and enumerate PKCS #11 (a Cryptographic Token Interface Standard) modules"
-homepage="https://github.com/p11-glue/p11-kit"
+description="Loads and enumerates PKCS#11 modules"
+homepage="https://p11-glue.freedesktop.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=p11-kit
