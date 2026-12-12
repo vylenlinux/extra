@@ -1,5 +1,5 @@
 description="A rewrite of NASM to allow for multiple syntax supported (NASM, TASM, GAS, etc.)"
-homepage="https://www.tortall.net/projects/yasm/"
+homepage="https://github.com/yasm/yasm"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=yasm
