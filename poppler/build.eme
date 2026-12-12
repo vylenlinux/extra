@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="PDF rendering library and command line tools used to manipulate PDF files"
+description="PDF rendering library based on xpdf 3.0"
 homepage="https://poppler.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
