@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Portable subtitle renderer for the ASS/SSA (Advanced Substation Alpha/Substation Alpha) subtitle format"
+description="A portable library for SSA/ASS subtitles rendering"
 homepage="https://github.com/libass/libass/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
