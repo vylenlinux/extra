@@ -1,5 +1,5 @@
-description="Neo Simple X Image Viewer"
-homepage="https://github.com/nsxiv/nsxiv"
+description="Neo (or New or Not) Simple (or Small or Suckless) X Image Viewer"
+homepage="https://nsxiv.codeberg.page/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=nsxiv
