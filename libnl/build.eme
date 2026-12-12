@@ -1,4 +1,4 @@
-description="Collection of libraries providing APIs to netlink protocol based Linux kernel interfaces"
+description="Library for applications dealing with netlink sockets"
 homepage="https://github.com/thom311/libnl/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
