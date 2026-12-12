@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A small utility to modify the dynamic linker and RPATH of ELF executables."
-homepage="https://github.com/Nixos/patchelf"
+description="Small utility to modify the dynamic linker and RPATH of ELF executables"
+homepage="https://nixos.org/patchelf.html"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=patchelf
