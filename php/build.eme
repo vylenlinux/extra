@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="PHP interpreter, extension modules and support stuff"
+description="A general-purpose scripting language that is especially suited to web development"
 homepage="https://www.php.net"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
