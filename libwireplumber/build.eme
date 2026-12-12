@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Session / policy manager implementation for PipeWire - client library"
-homepage="https://gitlab.freedesktop.org/pipewire/wireplumber"
+homepage="https://pipewire.pages.freedesktop.org/wireplumber/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libwireplumber
