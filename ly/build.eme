@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A lightweight TUI (ncurses-like) display manager for Linux and BSD."
+description="TUI display manager"
 homepage="https://codeberg.org/fairyglade/ly"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
