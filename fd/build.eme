@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A simple, fast and user-friendly alternative to 'find'"
+description="Simple, fast and user-friendly alternative to find"
 homepage="https://github.com/sharkdp/fd"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
