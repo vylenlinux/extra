@@ -1,4 +1,4 @@
-description="Audio CD reading utility which includes extra data verification features"
+description="Compact Disc Digital Audio (CDDA) extraction tool using libcdio for CDROM access"
 homepage="https://www.gnu.org/software/libcdio/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
