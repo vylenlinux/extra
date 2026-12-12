@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Abseil Common Libraries (C++)"
+description="Collection of C++ library code designed to augment the C++ standard library"
 homepage="https://abseil.io/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
