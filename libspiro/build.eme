@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Simplifies the drawing of beautiful curves"
+description="Library that simplifies the drawing of beautiful curves"
 homepage="https://github.com/fontforge/libspiro"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
