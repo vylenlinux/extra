@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Desktop integration portals for sandboxed apps"
-homepage="https://github.com/flatpak/xdg-desktop-portal"
+homepage="https://flatpak.github.io/xdg-desktop-portal/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xdg-desktop-portal
