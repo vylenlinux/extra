@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Qt bindings for libpulse"
-homepage="https://kde.org"
+homepage="https://community.kde.org/Frameworks"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=pulseaudio-qt
