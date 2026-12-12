@@ -1,4 +1,4 @@
-description="Supporting library for the Apache web server"
+description="The Apache Portable Runtime"
 homepage="https://apr.apache.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
