@@ -1,5 +1,5 @@
 description="Lightweight image viewer"
-homepage="https://www.lxde.org/"
+homepage="https://github.com/lxde/gpicview"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gpicview
