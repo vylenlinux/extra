@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Installation and loading of additional content (ex: scripts, images...) as packages"
-homepage="https://community.kde.org/Frameworks"
+description="Framework that lets applications manage user installable packages of non-binary assets"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kpackage
