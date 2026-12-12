@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Image viewer by KDE"
-homepage="https://invent.kde.org/graphics/gwenview"
+description="A fast and easy to use image viewer"
+homepage="https://apps.kde.org/gwenview/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gwenview
