@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="NTFS filesystem driver and utilities"
+description="NTFS FUSE driver"
 homepage="https://www.tuxera.com/community/open-source-ntfs-3g/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
