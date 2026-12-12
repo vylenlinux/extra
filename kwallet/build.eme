@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Safe desktop-wide storage for passwords"
-homepage="https://community.kde.org/Frameworks"
+description="Secure and unified container for user passwords"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kwallet
