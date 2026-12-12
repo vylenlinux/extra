@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Online account providers for the KAccounts system"
-homepage="https://invent.kde.org/network/kaccounts-providers"
+homepage="https://www.kde.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kaccounts-providers
