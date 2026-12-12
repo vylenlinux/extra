@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Vulkan/GL/GLES/EGL/GLX/WGL Loader-Generator"
-homepage="https://glad.dav1d.de"
+description="Multi-Language Vulkan/GL/GLES/EGL/GLX/WGL Loader-Generator based on the official specs"
+homepage="https://github.com/Dav1dde/glad"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=glad
