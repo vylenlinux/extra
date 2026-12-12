@@ -1,4 +1,4 @@
-description="Client-side C library implementing the SSH2 protocol"
+description="A library implementing the SSH2 protocol as defined by Internet Drafts"
 homepage="https://www.libssh2.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
