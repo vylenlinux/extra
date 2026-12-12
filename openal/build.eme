@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="OpenAL Soft is a software implementation of the OpenAL 3D audio API"
+description="Cross-platform 3D audio library, software implementation"
 homepage="https://github.com/kcat/openal-soft"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
