@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Read and write Multiple-image Network Graphics (MNG)"
+description="A collection of routines used to create and manipulate MNG format graphics files"
 homepage="https://www.libmng.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
