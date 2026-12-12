@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A library with common API for MATE modules"
-homepage="https://mate-desktop.org"
+description="Library with common API for various MATE modules"
+homepage="https://github.com/mate-desktop/mate-desktop"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mate-desktop
