@@ -3,7 +3,7 @@
 # shellcheck disable=SC2034
 description="KDE menu editor"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
-homepage="https://invent.kde.org/plasma/kmenuedit"
+homepage="https://kde.org/plasma-desktop/"
 
 name=kmenuedit
 version=6.8.4
