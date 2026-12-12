@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Implementation of the iCalendar protocols and data formats"
+description="An open source reference implementation of the icalendar data type and serialization format"
 homepage="https://github.com/libical/libical"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
