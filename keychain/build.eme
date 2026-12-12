@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="utility to manage SSH and GPG keys in a convenient and secure manner"
-homepage="https://kernel-seeds.org/projects/keychain/"
+description="A front-end to ssh-agent, allowing one long-running ssh-agent process per system, rather than per login"
+homepage="https://www.funtoo.org/Keychain"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=keychain
