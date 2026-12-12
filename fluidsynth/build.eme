@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A real-time software synthesizer"
+description="A real-time software synthesizer based on the SoundFont 2 specifications"
 homepage="https://www.fluidsynth.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
