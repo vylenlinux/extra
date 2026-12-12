@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Userland tools for the Flash-Friendly File System (F2FS)"
-homepage="https://archive.kernel.org/oldwiki/f2fs.wiki.kernel.org/"
+description="Tools for Flash-Friendly File System (F2FS)"
+homepage="https://git.kernel.org/pub/scm/linux/kernel/git/jaegeuk/f2fs-tools.git/about/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=f2fs-tools
