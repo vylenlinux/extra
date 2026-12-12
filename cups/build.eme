@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Print spooler and associated utilities"
+description="OpenPrinting CUPS - daemon package"
 homepage="https://openprinting.github.io/cups/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
