@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="An image viewing and cataloging program for MATE"
-homepage="https://mate-desktop.org"
+description="An image viewer for MATE"
+homepage="https://github.com/mate-desktop/eom"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=eom
