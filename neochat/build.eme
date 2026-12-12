@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A chat app that lets you take full advantage of the Matrix network"
+description="A client for matrix, the decentralized communication protocol"
 homepage="https://apps.kde.org/neochat/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
