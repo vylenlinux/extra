@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="C++ interface to GTK+ 3"
-homepage="http://www.gtkmm.org/"
+description="C++ bindings for GTK+ 3"
+homepage="https://www.gtkmm.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gtkmm3
