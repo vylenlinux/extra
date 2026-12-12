@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Top like program to display I/O load."
-homepage="https://github.com/Tomas-M/iotop"
+description="View I/O usage of processes"
+homepage="http://guichaz.free.fr/iotop/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=iotop
