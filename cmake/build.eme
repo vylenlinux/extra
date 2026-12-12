@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Modern toolset used for generating Makefiles"
+description="A cross-platform open-source make system"
 homepage="https://www.cmake.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
