@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Utility for performing actions on windows in X"
-homepage="https://github.com/jordansissel/xdotool"
+description="Command-line X11 automation tool"
+homepage="https://www.semicomplete.com/projects/xdotool/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xdotool
