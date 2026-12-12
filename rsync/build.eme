@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Utilities for synchronizing large file archives over a network"
-homepage="https://github.com/RsyncProject/rsync"
+description="A fast and versatile file copying tool for remote and local files"
+homepage="https://rsync.samba.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=rsync
