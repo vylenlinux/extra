@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Library for parsing, editing, and saving EXIF data"
+description="Library to parse an EXIF file and read the data from those tags"
 homepage="https://github.com/libexif/libexif"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
