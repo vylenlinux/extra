@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A terminal widget for Qt, used by QTerminal"
-homepage="https://lxqt-project.org/"
+homepage="https://github.com/lxqt/qtermwidget"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=qtermwidget
