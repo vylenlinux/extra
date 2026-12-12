@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Libraries and userspace tools which provide a secure layer over a reliable transport layer"
+description="A library which provides a secure layer over a reliable transport layer"
 homepage="https://www.gnutls.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
