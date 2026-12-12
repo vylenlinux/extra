@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Framing layer of HTTP/3 is implemented as a reusable C library"
+description="HTTP/3 library written in C"
 homepage="https://github.com/ngtcp2/nghttp3"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
