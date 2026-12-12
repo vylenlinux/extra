@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="File manager for the Cinnamon desktop environment"
+description="File manager for Cinnamon (Nautilus fork)"
 homepage="https://github.com/linuxmint/nemo"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
