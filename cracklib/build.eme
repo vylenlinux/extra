@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Library used to enforce strong passwords by comparing user selected passwords to words in chosen word lists"
+description="Password Checking Library"
 homepage="https://github.com/cracklib/cracklib"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
