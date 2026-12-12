@@ -1,5 +1,5 @@
 description="A fast math parser library"
-homepage="https://sourceforge.net/projects/muparser/"
+homepage="https://github.com/beltoforion/muparser"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=muparser
