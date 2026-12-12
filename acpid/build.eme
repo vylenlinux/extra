@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Extensible daemon for delivering ACPI events"
+description="A daemon for delivering ACPI power management events with netlink support"
 homepage="https://sourceforge.net/projects/acpid2/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
