@@ -1,4 +1,4 @@
-description="Brushes used by packages which use libmypaint"
+description="Brushes used by MyPaint and other software using libmypaint"
 homepage="https://github.com/mypaint/mypaint-brushes"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
