@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Core library of PCManFM-Qt (Qt binding for libfm)"
-homepage="https://lxqt-project.org/"
+homepage="https://github.com/lxqt/libfm-qt"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libfm-qt
