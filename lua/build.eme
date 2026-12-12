@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Light-weight programming language designed for extending applications"
+description="Powerful lightweight programming language designed for extending applications"
 homepage="https://www.lua.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
