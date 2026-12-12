@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Vulkan Installable Client Driver (ICD) Loader"
-homepage="https://www.khronos.org/vulkan/"
+homepage="https://www.vulkan.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=vulkan-icd-loader
