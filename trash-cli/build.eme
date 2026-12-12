@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Command line interface to the freedesktop.org trashcan."
+description="Command line trashcan (recycle bin) interface"
 homepage="https://github.com/andreafrancia/trash-cli"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
