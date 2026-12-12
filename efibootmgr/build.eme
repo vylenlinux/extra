@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Manipulate efi boot managers"
+description="Linux user-space application to modify the EFI Boot Manager"
 homepage="https://github.com/rhboot/efibootmgr"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
