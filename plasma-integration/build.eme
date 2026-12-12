@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Qt Platform Theme integration plugins for Plasma Workspaces"
+description="Qt Platform Theme integration plugins for the Plasma workspaces"
 homepage="https://kde.org/plasma-desktop/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
