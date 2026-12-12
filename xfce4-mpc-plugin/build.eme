@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Simple client plugin for Music Player Daemon"
-homepage="https://xfce.org"
+description="Control the Music Player Daemon from the Xfce4 panel"
+homepage="https://docs.xfce.org/panel-plugins/xfce4-mpc-plugin/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-mpc-plugin
