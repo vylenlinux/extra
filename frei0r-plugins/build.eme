@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Minimalistic plugin API for video effects"
-homepage="https://dyne.org/frei0r/"
+description="Collection of video effect plugins"
+homepage="https://frei0r.dyne.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=frei0r-plugins
