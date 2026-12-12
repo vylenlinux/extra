@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Icon GUI utilities"
-homepage="https://community.kde.org/Frameworks"
+description="Support for icon themes"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kiconthemes
