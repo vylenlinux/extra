@@ -1,21 +1,29 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="An efficient cross platform serialization library for C++, with support for Java, C# and Go"
 homepage="https://google.github.io/flatbuffers/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=flatbuffers
-version=25.12.19
+version=26.12.11
 release=1
-source="https://github.com/google/flatbuffers/archive/v$version/$name-$version.tar.gz"
+source="https://github.com/google/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
-	cmake -S $name-$version -B build -G Ninja \
-		-D CMAKE_INSTALL_PREFIX=/usr \
-		-D CMAKE_INSTALL_LIBDIR=lib \
-		-D CMAKE_BUILD_TYPE=Release \
-		-D CMAKE_CXX_FLAGS_RELEASE="$CXXFLAGS" \
-		-D FLATBUFFERS_BUILD_FLATLIB=OFF \
-		-D FLATBUFFERS_BUILD_SHAREDLIB=ON \
-		-Wno-author
-	cmake --build build
-	DESTDIR=$PKG cmake --install build
+    cmake -S "${name}-${version}" -B build -G Ninja \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib \
+        \
+        -DCMAKE_BUILD_TYPE=Release \
+        \
+        -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
+        -DFLATBUFFERS_BUILD_FLATLIB=OFF \
+        -DFLATBUFFERS_BUILD_SHAREDLIB=ON \
+        \
+        -Wno-author
+
+    cmake --build build
+    DESTDIR="${PKG}" cmake --install build
 }
