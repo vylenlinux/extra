@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A simple X11 menu intended to be use with openbox and tint2"
-homepage="https://www.github.com/jgmenu/jgmenu"
+description="Simple, independent, contemporary-looking X11 menu, designed for scripting, ricing and tweaking"
+homepage="https://www.github.com/johanmalm/jgmenu"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=jgmenu
