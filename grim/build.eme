@@ -1,5 +1,5 @@
 description="Screenshot utility for Wayland"
-homepage="https://github.com/emersion/grim"
+homepage="https://gitlab.freedesktop.org/emersion/grim"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=grim
