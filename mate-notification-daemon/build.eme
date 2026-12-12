@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Notification daemon for MATE"
-homepage="https://mate-desktop.org"
+homepage="https://github.com/mate-desktop/mate-notification-daemon"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mate-notification-daemon
