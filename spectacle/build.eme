@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A simple application for capturing desktop screenshots"
-homepage="https://apps.kde.org/spectacle/"
+description="KDE screenshot capture utility"
+homepage="https://kde.org/plasma-desktop/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=spectacle
