@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Panel applet used to configure wired and wireless network connections"
+description="Applet for managing network connections"
 homepage="https://gitlab.gnome.org/GNOME/network-manager-applet"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
