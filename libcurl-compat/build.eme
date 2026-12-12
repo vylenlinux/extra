@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="An URL retrieval library (without versioned symbols)"
+description="command line tool and library for transferring data with URLs (no versioned symbols)"
 homepage="https://curl.se/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
