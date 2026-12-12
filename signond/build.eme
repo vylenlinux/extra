@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="SignOn Daemon (Qt)"
+description="A D-Bus service which performs user authentication on behalf of its clients"
 homepage="https://gitlab.com/accounts-sso/signond/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
