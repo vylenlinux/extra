@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Library to assist determining when holidays occur"
-homepage="https://community.kde.org/Frameworks"
+description="KDE library for regional holiday information"
+homepage="https://develop.kde.org/products/frameworks/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kholidays
