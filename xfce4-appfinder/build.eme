@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Tool to find and launch installed applications by searching the .desktop files"
-homepage="https://gitlab.xfce.org/xfce/xfce4-appfinder"
+description="Application launcher and finder"
+homepage="https://docs.xfce.org/xfce/xfce4-appfinder/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-appfinder
