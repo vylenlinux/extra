@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="AV1 Codec Library"
-homepage="https://aomedia.googlesource.com/aom"
+description="Alliance for Open Media video codec"
+homepage="https://aomedia.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=aom
