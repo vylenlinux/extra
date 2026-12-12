@@ -1,5 +1,5 @@
 description="GObject bindings for libudev"
-homepage="https://wiki.gnome.org/Projects/libgudev"
+homepage="https://gitlab.gnome.org/GNOME/libgudev"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libgudev
