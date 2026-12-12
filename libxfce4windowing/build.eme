@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Windowing concept abstraction library for X11 and Wayland"
-homepage="https://xfce.org"
+homepage="https://docs.xfce.org/xfce/libxfce4windowing/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libxfce4windowing
