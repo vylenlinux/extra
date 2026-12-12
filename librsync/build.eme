@@ -1,5 +1,5 @@
 description="Library for calculating and applying network deltas"
-homepage="http://librsync.sourcefrog.net"
+homepage="https://github.com/librsync/librsync"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=librsync
