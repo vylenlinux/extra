@@ -6,7 +6,7 @@ homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xf86-input-vmmouse
-version=13.2.0
+version=13.2.1
 release=1
 source="https://xorg.freedesktop.org/archive/individual/driver/${name}-${version}.tar.gz"
 
@@ -16,12 +16,13 @@ build() {
 
     ./configure \
         --prefix=/usr \
-        --sysconfdir=/etc \
-        --localstatedir=/var \
+        \
         --disable-static \
+        \
+        --with-udev-rules-dir=/usr/lib/udev/rules.d \
+        \
         --without-hal-fdi-dir \
-        --without-hal-callouts-dir \
-        --with-udev-rules-dir=/usr/lib/udev/rules.d
+        --without-hal-callouts-dir
 
     make
     make DESTDIR="${PKG}" install
