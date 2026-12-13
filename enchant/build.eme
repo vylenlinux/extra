@@ -6,7 +6,7 @@ homepage="https://rrthomas.github.io/enchant/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=enchant
-version=2.8.21
+version=2.8.22
 release=1
 source="https://github.com/rrthomas/${name}/releases/download/v${version}/${name}-${version}.tar.gz"
 
@@ -26,8 +26,8 @@ build() {
 
     # Create symlinks for this package version so that other other packages
     # can find it using the old name
-    ln -s enchant-2 "${PKG}/usr/include/enchant"
-    ln -s enchant-2 "${PKG}/usr/bin/enchant"
+    ln -s "${name}-2" "${PKG}/usr/include/${name}"
+    ln -s "${name}-2" "${PKG}/usr/bin/${name}"
     ln -s libenchant-2.so "${PKG}/usr/lib/libenchant.so"
-    ln -s enchant-2.pc "${PKG}/usr/lib/pkgconfig/enchant.pc"
+    ln -s "${name}-2.pc" "${PKG}/usr/lib/pkgconfig/${name}.pc"
 }
