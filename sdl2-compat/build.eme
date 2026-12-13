@@ -7,7 +7,7 @@ homepage="https://github.com/libsdl-org/sdl2-compat"
 
 name=sdl2-compat
 version=2.32.76
-release=1
+release=2
 source="https://github.com/libsdl-org/${name}/archive/release-${version}/${name}-${version}.tar.gz"
 
 build() {
