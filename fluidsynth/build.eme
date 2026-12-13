@@ -6,7 +6,7 @@ homepage="https://www.fluidsynth.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=fluidsynth
-version=2.6.3
+version=2.6.4
 release=1
 source="https://github.com/${name}/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
@@ -15,9 +15,12 @@ build() {
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
         -DCMAKE_INSTALL_LIBEXECDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
+        \
         -Wno-author
 
     cmake --build build
