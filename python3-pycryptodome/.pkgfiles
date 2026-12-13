@@ -8,6 +8,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/AES.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/ARC2.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/ARC4.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/Ascon.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/Blowfish.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/CAST.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/ChaCha20.py
@@ -31,6 +32,8 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/__pycache
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/__pycache__/ARC2.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/__pycache__/ARC4.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/__pycache__/ARC4.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/__pycache__/Ascon.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/__pycache__/Ascon.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/__pycache__/Blowfish.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/__pycache__/Blowfish.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/__pycache__/CAST.cpython-315.opt-1.pyc
@@ -113,6 +116,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/__pycache
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/_raw_aes.abi3-x86_64-linux-gnu.so
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/_raw_aesni.abi3-x86_64-linux-gnu.so
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/_raw_arc2.abi3-x86_64-linux-gnu.so
+-rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/_raw_ascon.abi3-x86_64-linux-gnu.so
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/_raw_blowfish.abi3-x86_64-linux-gnu.so
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/_raw_cast.abi3-x86_64-linux-gnu.so
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/_raw_cbc.abi3-x86_64-linux-gnu.so
@@ -128,6 +132,9 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/__pycache
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/_state_machine.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Cipher/oaep.py
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Hash/
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/AsconCXOF128.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/AsconHash256.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/AsconXOF128.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/BLAKE2b.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/BLAKE2s.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/CMAC.py
@@ -172,6 +179,12 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Hash/
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Hash/_SHA512.abi3-x86_64-linux-gnu.so
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__init__.py
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__/
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__/AsconCXOF128.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__/AsconCXOF128.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__/AsconHash256.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__/AsconHash256.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__/AsconXOF128.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__/AsconXOF128.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__/BLAKE2b.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__/BLAKE2b.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__/BLAKE2s.cpython-315.opt-1.pyc
@@ -238,6 +251,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__/cSHAKE256.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__/keccak.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Hash/__pycache__/keccak.cpython-315.pyc
+-rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Hash/_ascon.abi3-x86_64-linux-gnu.so
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Hash/_ghash_clmul.abi3-x86_64-linux-gnu.so
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Hash/_ghash_portable.abi3-x86_64-linux-gnu.so
 -rwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Hash/_k12.abi3-x86_64-linux-gnu.so
@@ -395,6 +409,8 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/__pycache__/test_ARC2.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/__pycache__/test_ARC4.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/__pycache__/test_ARC4.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/__pycache__/test_Ascon.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/__pycache__/test_Ascon.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/__pycache__/test_Blowfish.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/__pycache__/test_Blowfish.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/__pycache__/test_CAST.cpython-315.opt-1.pyc
@@ -448,6 +464,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/test_AES.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/test_ARC2.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/test_ARC4.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/test_Ascon.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/test_Blowfish.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/test_CAST.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Cipher/test_CBC.py
@@ -479,6 +496,8 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/__
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/__pycache__/__init__.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/__pycache__/common.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/__pycache__/common.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/__pycache__/test_Ascon.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/__pycache__/test_Ascon.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/__pycache__/test_BLAKE2.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/__pycache__/test_BLAKE2.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/__pycache__/test_CMAC.cpython-315.opt-1.pyc
@@ -532,6 +551,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/__
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/__pycache__/test_shared_objects.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/__pycache__/test_shared_objects.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/common.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/test_Ascon.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/test_BLAKE2.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/test_CMAC.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Hash/test_HMAC.py
@@ -640,6 +660,8 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicK
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_RSA.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_SLHDSA.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_SLHDSA.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_export_openssh.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_export_openssh.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_Curve25519.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_Curve25519.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_Curve448.cpython-315.opt-1.pyc
@@ -648,6 +670,8 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicK
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_DSA.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_ECC.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_ECC.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_Hybrid.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_Hybrid.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_MLDSA.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_MLDSA.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/__pycache__/test_import_MLKEM.cpython-315.opt-1.pyc
@@ -673,10 +697,12 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicK
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_MLKEM.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_RSA.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_SLHDSA.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_export_openssh.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_Curve25519.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_Curve448.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_DSA.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_ECC.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_Hybrid.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_MLDSA.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_MLKEM.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/PublicKey/test_import_RSA.py
@@ -696,6 +722,8 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signatu
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/__pycache__/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/__pycache__/__init__.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/__pycache__/__init__.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/__pycache__/test_composite.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/__pycache__/test_composite.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/__pycache__/test_dss.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/__pycache__/test_dss.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/__pycache__/test_eddsa.cpython-315.opt-1.pyc
@@ -708,6 +736,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signatu
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/__pycache__/test_pss.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/__pycache__/test_slhdsa.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/__pycache__/test_slhdsa.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/test_composite.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/test_dss.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/test_eddsa.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/SelfTest/Signature/test_mldsa.py
@@ -779,6 +808,8 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Signature/__pyca
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/__pycache__/PKCS1_v1_5.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/__pycache__/__init__.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/__pycache__/__init__.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/__pycache__/composite.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/__pycache__/composite.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/__pycache__/eddsa.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/__pycache__/eddsa.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/__pycache__/mldsa.cpython-315.opt-1.pyc
@@ -789,6 +820,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/Signature/__pyca
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/__pycache__/pss.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/__pycache__/slhdsa.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/__pycache__/slhdsa.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/composite.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/eddsa.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/mldsa.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/Signature/pkcs1_15.py
@@ -849,9 +881,8 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/Crypto/__pycache__/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/__pycache__/__init__.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/__pycache__/__init__.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/Crypto/py.typed
-drwxr-xr-x root/root    usr/lib/python3.15/site-packages/pycryptodome-4.7.0-py3.15.egg-info/
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.7.0-py3.15.egg-info/PKG-INFO
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.7.0-py3.15.egg-info/SOURCES.txt
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.7.0-py3.15.egg-info/dependency_links.txt
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.7.0-py3.15.egg-info/requires.txt
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.7.0-py3.15.egg-info/top_level.txt
+drwxr-xr-x root/root    usr/lib/python3.15/site-packages/pycryptodome-4.8.0.dist-info/
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.8.0.dist-info/METADATA
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.8.0.dist-info/RECORD
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.8.0.dist-info/WHEEL
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/pycryptodome-4.8.0.dist-info/top_level.txt
