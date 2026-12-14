@@ -225,6 +225,9 @@ drwxr-xr-x root/root    usr/share/locale/ja/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/ka/
 drwxr-xr-x root/root    usr/share/locale/ka/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/cinnamon-desktop.mo
+drwxr-xr-x root/root    usr/share/locale/kab/
+drwxr-xr-x root/root    usr/share/locale/kab/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/kab/LC_MESSAGES/cinnamon-desktop.mo
 drwxr-xr-x root/root    usr/share/locale/kg/
 drwxr-xr-x root/root    usr/share/locale/kg/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/kg/LC_MESSAGES/cinnamon-desktop.mo
