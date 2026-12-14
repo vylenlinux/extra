@@ -20,8 +20,8 @@ drwxr-xr-x root/root    usr/lib/
 drwxr-xr-x root/root    usr/lib/girepository-1.0/
 -rw-r--r-- root/root    usr/lib/girepository-1.0/UPowerGlib-1.0.typelib
 lrwxrwxrwx root/root    usr/lib/libupower-glib.so -> libupower-glib.so.3
-lrwxrwxrwx root/root    usr/lib/libupower-glib.so.3 -> libupower-glib.so.3.1.2
--rwxr-xr-x root/root    usr/lib/libupower-glib.so.3.1.2
+lrwxrwxrwx root/root    usr/lib/libupower-glib.so.3 -> libupower-glib.so.3.1.3
+-rwxr-xr-x root/root    usr/lib/libupower-glib.so.3.1.3
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/upower-glib.pc
 drwxr-xr-x root/root    usr/lib/systemd/
@@ -41,6 +41,7 @@ drwxr-xr-x root/root    usr/lib/upower/
 drwxr-xr-x root/root    usr/lib/upower/tests/
 -rw-r--r-- root/root    usr/lib/upower/tests/logitech-g903.device
 -rw-r--r-- root/root    usr/lib/upower/tests/steelseries-headset.device
+-rw-r--r-- root/root    usr/lib/upower/tests/up-kbd-backlight-led-test.c
 -rw-r--r-- root/root    usr/lib/upower/tests/usb-headset.device
 -rw-r--r-- root/root    usr/lib/upower/tests/wacom-bluetooth-active.device
 -rw-r--r-- root/root    usr/lib/upower/tests/wacom-dongle-active.device
