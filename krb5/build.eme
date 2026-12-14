@@ -6,20 +6,17 @@ homepage="https://web.mit.edu/kerberos/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=krb5
-version=1.22.3
+version=1.22.4
 release=1
 
-source="${name}-${version}.tar.gz::https://github.com/${name}/${name}/archive/refs/tags/${name}-${version}-final.tar.gz
-    ${name}-${version}-autoconf-2.73.patch
-    ${name}-${version}-openssl4-k5tls.patch"
+source="https://github.com/${name}/${name}/archive/${name}-${version}-final/${name}-${version}.tar.gz
+    ${name}-${version}-autoconf-2.73.patch"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${name}-${version}-final/src"
 
     patch -Np2 -i "${SRC}/${name}-${version}-autoconf-2.73.patch"
-    patch -Np2 -i "${SRC}/${name}-${version}-openssl4-k5tls.patch"
-
     autoreconf -fi
 
     ./configure \
@@ -28,13 +25,14 @@ build() {
         --sysconfdir=/etc \
         --localstatedir=/var/lib \
         --runstatedir=/run \
+        \
+        --enable-dns-for-realm \
+        \
+        --disable-rpath \
+        \
         --with-system-et \
         --with-system-ss \
-        --with-system-verto=no \
-        --enable-dns-for-realm \
-        --disable-nls \
-        --without-tcl \
-        --disable-rpath
+        --with-system-verto=no
 
     make
     make DESTDIR="${PKG}" install
