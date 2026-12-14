@@ -6,7 +6,7 @@ homepage="https://gitlab.gnome.org/GNOME/gtksourceview"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gtksourceview5
-version=5.22.0
+version=5.22.1
 release=1
 source="${name}-${version}.tar.xz::https://download.gnome.org/sources/gtksourceview/${version%.*}/gtksourceview-${version}.tar.xz"
 
