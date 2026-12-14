@@ -116,6 +116,9 @@ drwxr-xr-x root/root    usr/share/locale/pt/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/pt_BR/
 drwxr-xr-x root/root    usr/share/locale/pt_BR/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/pt_BR/LC_MESSAGES/xdg-desktop-portal-xapp.mo
+drwxr-xr-x root/root    usr/share/locale/ro/
+drwxr-xr-x root/root    usr/share/locale/ro/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/ro/LC_MESSAGES/xdg-desktop-portal-xapp.mo
 drwxr-xr-x root/root    usr/share/locale/ru/
 drwxr-xr-x root/root    usr/share/locale/ru/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ru/LC_MESSAGES/xdg-desktop-portal-xapp.mo
@@ -125,6 +128,9 @@ drwxr-xr-x root/root    usr/share/locale/sk/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/sl/
 drwxr-xr-x root/root    usr/share/locale/sl/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sl/LC_MESSAGES/xdg-desktop-portal-xapp.mo
+drwxr-xr-x root/root    usr/share/locale/sr/
+drwxr-xr-x root/root    usr/share/locale/sr/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/sr/LC_MESSAGES/xdg-desktop-portal-xapp.mo
 drwxr-xr-x root/root    usr/share/locale/sv/
 drwxr-xr-x root/root    usr/share/locale/sv/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/sv/LC_MESSAGES/xdg-desktop-portal-xapp.mo
