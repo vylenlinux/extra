@@ -6,7 +6,7 @@ homepage="https://codeberg.org/fairyglade/ly"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=ly
-version=1.5.0
+version=1.5.1
 release=1
 
 source="${name}-${version}.tar.gz::https://codeberg.org/fairyglade/${name}/archive/v${version}.tar.gz
@@ -23,6 +23,7 @@ build() {
         \
         -Ddest_directory="${PKG}" \
         -Dname="${name}-dm" \
+        -Dpam_directory=/usr/lib \
         -Dtarget=native \
         -Dcpu=baseline \
         -Doptimize=ReleaseSafe installexe
