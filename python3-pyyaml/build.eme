@@ -6,7 +6,7 @@ homepage="https://github.com/yaml/pyyaml"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-pyyaml
-version=6.0.4
+version=6.0.5
 release=1
 source="https://github.com/yaml/pyyaml/archive/${version}/${name}-${version}.tar.gz"
 
