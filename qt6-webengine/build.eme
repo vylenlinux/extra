@@ -6,8 +6,8 @@ homepage="https://www.qt.io/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=qt6-webengine
-version=6.140.0
-release=2
+version=6.140.1
+release=1
 
 source="${name}-${version}.tar.xz::https://download.qt.io/official_releases/qtwebengine/${version%.*}/${version}/src/qtwebengine-everywhere-src-${version}.tar.xz
     ${name}-icu79.patch"
@@ -35,7 +35,7 @@ build() {
         -DQT_FEATURE_webengine_embedded_build=OFF \
         -DQT_FEATURE_webengine_ozone_x11=ON \
         -DQT_FEATURE_webengine_proprietary_codecs=ON \
-        -DQT_FEATURE_webengine_system_ffmpeg=ON \
+        -DQT_FEATURE_webengine_system_ffmpeg=OFF \
         -DQT_FEATURE_webengine_system_icu=ON \
         -DQT_FEATURE_webengine_system_libvpx=ON \
         -DQT_FEATURE_webengine_system_minizip=ON \
