@@ -6,7 +6,7 @@ homepage="https://apple.github.io/swift-corelibs-libdispatch"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libdispatch
-version=6.4.3
+version=6.4.4
 release=1
 source="https://github.com/swiftlang/swift-corelibs-${name}/archive/swift-${version}-RELEASE/${name}-${version}.tar.gz"
 
@@ -20,11 +20,15 @@ build() {
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
         -DCMAKE_INSTALL_LIBEXECDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
         -DBlocksRuntime_INCLUDE_DIR=/usr/include \
         -DCMAKE_BUILD_WITH_INSTALL_RPATH=on \
+        \
         -Wno-author
 
     ninja
