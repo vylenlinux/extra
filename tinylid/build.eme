@@ -6,10 +6,10 @@ homepage="https://github.com/dkaraush/tinylid"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=tinylid
-version=20261215+1
+version=20261216+1
 release=1
 
-commit=ddfa3e8d9fc47ea1240d6b93822df9df263d900f
+commit=6bdf9bba1dd010e9a92527b9240c331d1da194b7
 source="https://github.com/dkaraush/${name}/archive/${commit}/${name}-${version}.tar.gz"
 
 build() {
