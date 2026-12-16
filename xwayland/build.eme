@@ -6,7 +6,7 @@ homepage="https://www.x.org/wiki"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xwayland
-version=24.1.15
+version=26.1.0
 release=1
 source="${name}-${version}.tar.gz::https://gitlab.freedesktop.org/xorg/xserver/-/archive/${name}-${version}/xserver-${name}-${version}.tar.gz"
 
@@ -17,7 +17,6 @@ build() {
         -Dxdmcp=false \
         -Dxcsecurity=true \
         -Ddri3=true \
-        -Dglamor=true \
         -Dsha1=libmd \
         -Dxkb_dir=/usr/share/X11/xkb \
         -Dxkb_output_dir=/var/lib/xkb
