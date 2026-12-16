@@ -7,12 +7,16 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=rog-control-center
 version=6.5.0
-release=1
-source="asusctl-${version}.tar.gz::https://github.com/OpenGamingCollective/asusctl/archive/refs/tags/${version}.tar.gz"
+release=2
+
+source="https://github.com/OpenGamingCollective/asusctl/archive/${version}/asusctl-${version}.tar.gz
+    https://github.com/OpenGamingCollective/asusctl/commit/936d50f8e2e1677e357e15925b16e412ce4a86bf.patch"
 
 build() {
     # shellcheck disable=SC2164
     cd "asusctl-${version}"
+
+    patch -Np1 -i "${SRC}/936d50f8e2e1677e357e15925b16e412ce4a86bf.patch"
     cargo fetch --locked
 
     cargo build \
