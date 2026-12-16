@@ -6,7 +6,7 @@ homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xorg-server
-version=21.1.26
+version=26.1.0
 release=1
 
 source="${name}-${version}.tar.gz::https://gitlab.freedesktop.org/xorg/xserver/-/archive/${name}-${version}/xserver-${name}-${version}.tar.gz
@@ -16,6 +16,7 @@ build() {
     vylen-meson "xserver-${name}-${version}" build \
         -Dxkb_dir=/usr/share/X11/xkb \
         -Dxkb_output_dir=/var/lib/xkb \
+        \
         -Dsuid_wrapper=true \
         -Dsystemd_logind=true \
         -Dxorg=true
