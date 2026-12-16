@@ -6,7 +6,7 @@ homepage="https://gitlab.freedesktop.org/xorg/lib/libpciaccess"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libpciaccess
-version=0.19
+version=0.19.1
 release=1
 source="https://xorg.freedesktop.org/archive/individual/lib/${name}-${version}.tar.xz"
 
