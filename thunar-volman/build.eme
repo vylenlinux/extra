@@ -6,18 +6,12 @@ homepage="https://docs.xfce.org/xfce/thunar/thunar-volman"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=thunar-volman
-version=4.20.0
+version=4.21.0
 release=1
-source="https://archive.xfce.org/src/xfce/${name}/${version%.*}/${name}-${version}.tar.bz2"
+source="${name}-${version}.tar.gz::https://gitlab.xfce.org/xfce/${name}/-/archive/${name}-${version}/${name}-${name}-${version}.tar.gz"
 
 build() {
-    # shellcheck disable=SC2164
-    cd "${name}-${version}"
-
-    ./configure \
-        --prefix=/usr \
-        --disable-nls
-
-    make
-    make DESTDIR="${PKG}" install
+    vylen-meson "${name}-${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
