@@ -51,6 +51,9 @@ drwxr-xr-x root/root    usr/share/locale/ast/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/az/
 drwxr-xr-x root/root    usr/share/locale/az/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/az/LC_MESSAGES/xfdesktop.mo
+drwxr-xr-x root/root    usr/share/locale/az_AZ/
+drwxr-xr-x root/root    usr/share/locale/az_AZ/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/az_AZ/LC_MESSAGES/xfdesktop.mo
 drwxr-xr-x root/root    usr/share/locale/be/
 drwxr-xr-x root/root    usr/share/locale/be/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/be/LC_MESSAGES/xfdesktop.mo
@@ -153,6 +156,9 @@ drwxr-xr-x root/root    usr/share/locale/kk/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/ko/
 drwxr-xr-x root/root    usr/share/locale/ko/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/xfdesktop.mo
+drwxr-xr-x root/root    usr/share/locale/la/
+drwxr-xr-x root/root    usr/share/locale/la/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/la/LC_MESSAGES/xfdesktop.mo
 drwxr-xr-x root/root    usr/share/locale/lo/
 drwxr-xr-x root/root    usr/share/locale/lo/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/lo/LC_MESSAGES/xfdesktop.mo
