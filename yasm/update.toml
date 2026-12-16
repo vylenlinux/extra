@@ -1,5 +1,6 @@
 name = "yasm"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "yasm"
+[ftp]
+url = "https://www.tortall.net/projects/%(name)/releases/"
+filename = "%(name)-%(version).tar.gz"
