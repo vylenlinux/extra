@@ -2,29 +2,23 @@
 
 # shellcheck disable=SC2034
 description="Desktop integration portals for sandboxed apps"
-homepage="https://flatpak.github.io/xdg-desktop-portal/"
+homepage="https://flatpak.github.io/xdg-desktop-portal/docs/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xdg-desktop-portal
-version=1.22.1
+version=1.22.2
 release=1
 
-_glnx=ff64d52116ae74f0d25e24f089db28921ea171ff
-_gvdb=c6f2359cc1d00f16e0a0e2527fa0bc1882b8b5ab
-
-source="https://github.com/flatpak/xdg-desktop-portal/archive/${version}/${name}-${version}.tar.gz
-    https://gitlab.gnome.org/GNOME/libglnx/-/archive/${_glnx}/libglnx-${_glnx}.tar.bz2
-    https://gitlab.gnome.org/GNOME/gvdb/-/archive/${_gvdb}/gvdb-${_gvdb}.tar.bz2
+source="https://github.com/flatpak/${name}/archive/${version}/${name}-${version}.tar.gz
     allow-no-graphical-session-target.patch"
 
 build() {
-    mv "libglnx-${_glnx}" "${name}-${version}/subprojects/libglnx"
-    mv "gvdb-${_gvdb}" "${name}-${version}/subprojects/gvdb"
-
     patch -d "${name}-${version}" -Np1 -i "${SRC}/allow-no-graphical-session-target.patch"
 
     vylen-meson "${name}-${version}" build \
+        --wrap-mode=default \
         --libexecdir="lib/${name}" \
+        \
         -Dtests=disabled
 
     meson compile -C build
