@@ -1,5 +1,6 @@
 name = "mtdev"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "mtdev"
+[ftp]
+url = "https://bitmath.se/org/code/%(name)/"
+filename = "%(name)-%(version).tar.bz2"
