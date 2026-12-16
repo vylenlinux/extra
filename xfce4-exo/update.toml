@@ -1,4 +1,4 @@
-name = "xfce-exo"
+name = "xfce4-exo"
 provider = "xfce"
 
 [source]
