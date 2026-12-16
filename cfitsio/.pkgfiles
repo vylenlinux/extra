@@ -20,7 +20,7 @@ drwxr-xr-x root/root    usr/lib/cmake/cfitsio/
 -rw-r--r-- root/root    usr/lib/cmake/cfitsio/cfitsioTargets-noconfig.cmake
 -rw-r--r-- root/root    usr/lib/cmake/cfitsio/cfitsioTargets.cmake
 lrwxrwxrwx root/root    usr/lib/libcfitsio.so -> libcfitsio.so.10
-lrwxrwxrwx root/root    usr/lib/libcfitsio.so.10 -> libcfitsio.so.4.7.0
--rwxr-xr-x root/root    usr/lib/libcfitsio.so.4.7.0
+lrwxrwxrwx root/root    usr/lib/libcfitsio.so.10 -> libcfitsio.so.4.8.0
+-rwxr-xr-x root/root    usr/lib/libcfitsio.so.4.8.0
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/cfitsio.pc
