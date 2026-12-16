@@ -1,5 +1,6 @@
 name = "yajl"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "yajl"
+[ftp]
+url = "https://dev.alpinelinux.org/archive/%(name)/"
+filename = "%(name)-%(version).tar.gz"
