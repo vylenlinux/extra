@@ -6,7 +6,7 @@ homepage="https://github.com/mate-desktop/atril"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=atril
-version=1.28.7
+version=1.28.8
 release=1
 source="https://github.com/mate-desktop/${name}/releases/download/v${version}/${name}-${version}.tar.xz"
 
@@ -17,7 +17,12 @@ build() {
     ./configure \
         --prefix=/usr \
         --libexecdir="/usr/lib/${name}" \
-        --disable-synctex
+        \
+        --enable-pixbuf \
+        --enable-introspection \
+        \
+        --disable-synctex \
+        --disable-static
 
     make
     make DESTDIR="${PKG}" install
