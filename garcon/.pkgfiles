@@ -46,6 +46,7 @@ drwxr-xr-x root/root    usr/share/desktop-directories/
 -rw-r--r-- root/root    usr/share/desktop-directories/xfce-games.directory
 -rw-r--r-- root/root    usr/share/desktop-directories/xfce-graphics.directory
 -rw-r--r-- root/root    usr/share/desktop-directories/xfce-hardware.directory
+-rw-r--r-- root/root    usr/share/desktop-directories/xfce-health.directory
 -rw-r--r-- root/root    usr/share/desktop-directories/xfce-multimedia.directory
 -rw-r--r-- root/root    usr/share/desktop-directories/xfce-network.directory
 -rw-r--r-- root/root    usr/share/desktop-directories/xfce-office.directory
@@ -178,6 +179,12 @@ drwxr-xr-x root/root    usr/share/locale/kk/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/ko/
 drwxr-xr-x root/root    usr/share/locale/ko/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ko/LC_MESSAGES/garcon.mo
+drwxr-xr-x root/root    usr/share/locale/la/
+drwxr-xr-x root/root    usr/share/locale/la/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/la/LC_MESSAGES/garcon.mo
+drwxr-xr-x root/root    usr/share/locale/lo/
+drwxr-xr-x root/root    usr/share/locale/lo/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/lo/LC_MESSAGES/garcon.mo
 drwxr-xr-x root/root    usr/share/locale/lt/
 drwxr-xr-x root/root    usr/share/locale/lt/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/lt/LC_MESSAGES/garcon.mo
@@ -256,6 +263,9 @@ drwxr-xr-x root/root    usr/share/locale/uz/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/uz@Latn/
 drwxr-xr-x root/root    usr/share/locale/uz@Latn/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/uz@Latn/LC_MESSAGES/garcon.mo
+drwxr-xr-x root/root    usr/share/locale/vi/
+drwxr-xr-x root/root    usr/share/locale/vi/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/vi/LC_MESSAGES/garcon.mo
 drwxr-xr-x root/root    usr/share/locale/zh_CN/
 drwxr-xr-x root/root    usr/share/locale/zh_CN/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/zh_CN/LC_MESSAGES/garcon.mo
