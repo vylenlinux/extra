@@ -6,7 +6,7 @@ homepage="https://docs.xfce.org/xfce/xfce4-dev-tools/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-dev-tools
-version=4.21.3
+version=4.21.4
 release=1
 source="${name}-${version}.tar.gz::https://gitlab.xfce.org/xfce/${name}/-/archive/${name}-${version}/${name}-${name}-${version}.tar.gz"
 
