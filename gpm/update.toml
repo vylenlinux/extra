@@ -1,5 +1,9 @@
 name = "gpm"
-provider = "repology"
+provider = "github"
 
 [source]
-package = "gpm"
+owner = "telmich"
+repo = "%(name)"
+
+[version.filter]
+exclude = ['[0-9]+\.99\..*']
