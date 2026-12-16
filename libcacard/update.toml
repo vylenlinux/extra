@@ -1,5 +1,6 @@
 name = "libcacard"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "libcacard"
+[ftp]
+url = "https://www.spice-space.org/download/%(name)/"
+filename = "%(name)-%(version).tar.xz"
