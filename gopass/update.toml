@@ -4,3 +4,6 @@ provider = "github"
 [source]
 owner = "gopasspw"
 repo = "%(name)"
+
+[version.filter]
+exclude = ['^.*-rc.*']
