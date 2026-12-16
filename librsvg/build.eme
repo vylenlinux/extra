@@ -6,7 +6,7 @@ homepage="https://gitlab.gnome.org/GNOME/librsvg"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=librsvg
-version=2.63.4
+version=2.63.5
 release=1
 source="https://gitlab.gnome.org/GNOME/${name}/-/archive/${version}/${name}-${version}.tar.gz"
 
