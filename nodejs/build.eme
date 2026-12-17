@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Evented I/O for V8 javascript (\"Current\" release)"
+description="Evented I/O for V8 javascript."
 homepage="https://nodejs.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
