@@ -6,7 +6,7 @@ homepage="https://wayland.freedesktop.org/libinput/doc/latest/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libinput
-version=1.33.0
+version=1.33.1
 release=1
 source="https://gitlab.freedesktop.org/${name}/${name}/-/archive/${version}/${name}-${version}.tar.gz"
 
