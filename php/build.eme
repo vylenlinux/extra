@@ -6,23 +6,25 @@ homepage="https://www.php.net"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=php
-version=8.6.0
+version=8.6.1
 release=1
 source="https://php.net/distributions/${name}-${version}.tar.xz"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
-    export EXTENSION_DIR=/usr/lib/php/extensions
+    export EXTENSION_DIR="/usr/lib/${name}/extensions"
 
     PHP_CONFIG="--prefix=/usr \
         --mandir=/usr/share/man \
         --localstatedir=/var \
         --runstatedir=/run \
-        --with-config-file-path=/etc/php \
-        --with-config-file-scan-dir=/etc/php/conf.d \
+        \
+        --with-config-file-path=/etc/${name} \
+        --with-config-file-scan-dir=/etc/${name}/conf.d \
         --with-zlib \
         --with-external-pcre \
+        \
         --disable-static \
         --disable-debug"
 
@@ -41,6 +43,7 @@ build() {
         --enable-sysvmsg=shared \
         --enable-sysvsem=shared \
         --enable-sysvshm=shared \
+        \
         --with-bz2=shared \
         --with-curl=shared \
         --with-enchant=shared \
@@ -74,9 +77,9 @@ build() {
     make
     make INSTALL_ROOT="${PKG}" install
 
-    ln -sf phar.phar "${PKG}/usr/bin/phar"
-    sed -i '/^extension_dir/s|=.*$|= "/usr/lib/php/extensions"|' php.ini-*
+    ln -s phar.phar "${PKG}/usr/bin/phar"
+    sed '/^extension_dir/s|=.*$|= "/usr/lib/php/extensions"|' -i php.ini-*
 
-    install -d "${PKG}/etc/php/conf.d"
-    install -m644 php.ini-* -t "${PKG}/etc/php/"
+    install -dm755 "${PKG}/etc/${name}/conf.d"
+    install -Dm644 php.ini-* -t "${PKG}/etc/${name}/"
 }
