@@ -6,7 +6,7 @@ homepage="https://github.com/google/libphonenumber"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libphonenumber
-version=9.0.45
+version=9.0.46
 release=1
 
 source="https://github.com/google/${name}/archive/v${version}/${name}-${version}.tar.gz
@@ -24,14 +24,22 @@ build() {
     cmake -S cpp -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
+        \
         -DCMAKE_CXX_STANDARD=17 \
+        \
         -DUSE_BOOST=OFF \
         -DUSE_STDMUTEX=ON \
+        \
         -DREGENERATE_METADATA=OFF \
+        \
         -DBUILD_TESTING=OFF \
+        -DBUILD_STATIC_LIB=OFF \
+        \
         -Wno-author
 
     cmake --build build
