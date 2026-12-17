@@ -5,7 +5,7 @@ description="Support library used in the Xfce desktop"
 homepage="https://xfce.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
-name=xfce4-exo
+name=xfce-exo
 version=4.21.1
 release=1
 source="${name}-${version}.tar.gz::https://archive.xfce.org/src/xfce/exo/${version%.*}/exo-${version}.tar.gz"
