@@ -6,18 +6,19 @@ homepage="https://github.com/fontforge/libuninameslist"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libuninameslist
-version=20260918
+version=20261216
 release=1
-source="${name}-${version}.tar.gz::https://github.com/fontforge/${name}/releases/download/${version}/${name}-dist-${version}.tar.gz"
+source="https://github.com/fontforge/${name}/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
+    autoreconf -fi
 
-    autoreconf -i
-    automake --foreign -Wall
+    ./configure \
+        --prefix=/usr \
+        --disable-static
 
-    ./configure --prefix=/usr
     make
     make DESTDIR="${PKG}" install
 }

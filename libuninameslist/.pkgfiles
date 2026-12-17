@@ -2,7 +2,6 @@ drwxr-xr-x root/root    usr/
 drwxr-xr-x root/root    usr/include/
 -rw-r--r-- root/root    usr/include/uninameslist.h
 drwxr-xr-x root/root    usr/lib/
--rw-r--r-- root/root    usr/lib/libuninameslist.a
 lrwxrwxrwx root/root    usr/lib/libuninameslist.so -> libuninameslist.so.1.0.16
 lrwxrwxrwx root/root    usr/lib/libuninameslist.so.1 -> libuninameslist.so.1.0.16
 -rwxr-xr-x root/root    usr/lib/libuninameslist.so.1.0.16
