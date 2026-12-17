@@ -1,28 +1,26 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="A C++ utility library"
 homepage="https://mediaarea.net"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libzen
-version=0.4.41
+version=0.4.42
 release=1
-source="https://mediaarea.net/download/source/libzen/$version/libzen_$version.tar.bz2"
+source="${name}-${version}.tar.bz2::https://mediaarea.net/download/source/${name}/${version}/${name}_${version}.tar.bz2"
 
 build() {
-	cd ZenLib/Project/GNU/Library
-	./autogen.sh
-	./configure --prefix=/usr --enable-unicode --enable-shared --enable-static
-	make
-	make DESTDIR=$PKG install
-	install -D -m 755 libzen-config "${PKG}"/usr/bin/libzen-config	
-	install -dm 755 "$PKG"/usr/lib/pkgconfig
-	
-	install -m 644 libzen.pc "$PKG"/usr/lib/pkgconfig
+    # shellcheck disable=SC2164
+    cd ZenLib/Project/GNU/Library
+    ./autogen.sh
 
-	cd ../../../Source/ZenLib
-	install -dm 755 "$PKG"/usr/include/ZenLib
-	install -m 644 *.h "$PKG"/usr/include/ZenLib
-	for i in HTTP_Client Format/Html Format/Http; do
-		install -dm0755 "$PKG"/usr/include/ZenLib/$i
-		install -m0644 $i/*.h "$PKG"/usr/include/ZenLib/$i
-	done
+    ./configure \
+        --prefix=/usr \
+        --enable-unicode
+
+    make
+    make DESTDIR="${PKG}" install
+
+    install -Dm755 "${name}-config" -t "${PKG}/usr/bin/"
 }
