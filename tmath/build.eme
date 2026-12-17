@@ -6,10 +6,10 @@ homepage="https://github.com/desktop-app/tmath"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=tmath
-version=20261207+1
+version=20261217+1
 release=1
 
-commit=1c7ec8b30ab24338a54c33b2f4209bdc4760e578
+commit=7ef4346cdf0fb7b07356a24e6cbf0531f67f726b
 source="https://github.com/desktop-app/${name}/archive/${commit}/${name}-${version}.tar.gz"
 
 build() {
