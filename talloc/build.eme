@@ -6,7 +6,7 @@ homepage="https://talloc.samba.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=talloc
-version=2.5.0
+version=2.6.0
 release=1
 source="https://samba.org/ftp/${name}/${name}-${version}.tar.gz"
 
@@ -16,8 +16,10 @@ build() {
 
     ./configure \
         --prefix=/usr \
-        --bundled-libraries=none \
-        --enable-talloc-compat1
+        \
+        --enable-talloc-compat1 \
+        \
+        --bundled-libraries=none
 
     make
     make DESTDIR="${PKG}" install
