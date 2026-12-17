@@ -6,7 +6,7 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 homepage="https://gitlab.xfce.org/xfce/xfwl4"
 
 name=xfwl4
-version=4.21.2
+version=4.21.3
 release=1
 
 source="https://downloads.sourceforge.net/project/vylen/sources/${name}/${name}-${version}.tar.xz
