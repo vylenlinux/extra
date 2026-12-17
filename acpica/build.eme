@@ -6,15 +6,14 @@ homepage="https://acpica.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=acpica
-version=20260930
+version=20261217
 release=1
 source="${name}-${version}.tar.gz::https://github.com/open-${name}/${name}/releases/download/${version}/${name}-unix-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-unix-${version}"
-    export CFLAGS="${CFLAGS} -Wno-dangling-pointer"
 
-    NOWERROR=TRUE make
+    make
     make DESTDIR="${PKG}" install
 }
