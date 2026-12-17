@@ -6,7 +6,7 @@ homepage="https://mediaarea.net"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libmediainfo
-version=26.10
+version=26.12
 release=1
 source="${name}-${version}.tar.xz::https://mediaarea.net/download/source/${name}/${version}/${name}_${version}.tar.xz"
 
@@ -17,8 +17,9 @@ build() {
 
     ./configure \
         --prefix=/usr \
+        \
         --enable-shared \
-        --disable-static \
+        \
         --with-libcurl \
         --with-libmms \
         --with-libtinyxml2
