@@ -6,7 +6,7 @@ homepage="https://docutils.sourceforge.io/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-docutils
-version=0.23.1
+version=0.23.2
 release=1
 source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/d/docutils/docutils-${version}.tar.gz"
 
