@@ -6,7 +6,7 @@ homepage="https://web.mit.edu/kerberos/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=krb5
-version=1.22.4
+version=1.22.5
 release=1
 
 source="https://github.com/${name}/${name}/archive/${name}-${version}-final/${name}-${version}.tar.gz
