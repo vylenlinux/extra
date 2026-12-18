@@ -6,7 +6,7 @@ homepage="https://www.vulkan.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=vulkan-icd-loader
-version=1.4.371
+version=1.4.372
 release=1
 source="https://github.com/KhronosGroup/Vulkan-Loader/archive/v${version}/${name}-${version}.tar.gz"
 
