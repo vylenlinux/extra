@@ -14,7 +14,11 @@ lrwxrwxrwx root/root    usr/bin/sfv-hash -> rhash
 lrwxrwxrwx root/root    usr/bin/tiger-hash -> rhash
 lrwxrwxrwx root/root    usr/bin/tth-hash -> rhash
 lrwxrwxrwx root/root    usr/bin/whirlpool-hash -> rhash
+drwxr-xr-x root/root    usr/include/
+-rw-r--r-- root/root    usr/include/rhash.h
+-rw-r--r-- root/root    usr/include/rhash_torrent.h
 drwxr-xr-x root/root    usr/lib/
+lrwxrwxrwx root/root    usr/lib/librhash.so -> librhash.so.1
 lrwxrwxrwx root/root    usr/lib/librhash.so.1 -> librhash.so.1.4.7
 -rwxr-xr-x root/root    usr/lib/librhash.so.1.4.7
 drwxr-xr-x root/root    usr/share/
