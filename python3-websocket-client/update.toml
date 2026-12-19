@@ -1,5 +1,6 @@
 name = "python3-websocket-client"
-provider = "pypi"
+provider = "github"
 
 [source]
-package = "websocket-client"
+owner = "websocket-client"
+repo = "websocket-client"

@@ -6,17 +6,17 @@ homepage="https://github.com/websocket-client/websocket-client"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-websocket-client
-version=1.9.2
+version=1.10.0
 release=1
-source="${name}-${version}.tar.gz::https://pypi.io/packages/source/w/websocket-client/websocket_client-${version}.tar.gz"
+source="https://github.com/websocket-client/websocket-client/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
-    cd "websocket_client-${version}"
-    python3 setup.py build
+    cd "websocket-client-${version}"
 
-    python3 setup.py install \
-        --root="${PKG}" \
-        --optimize=1 \
-        --skip-build
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
+
+    python3 -m installer -d "${PKG}" .dist/*.whl
 }
