@@ -6,7 +6,7 @@ homepage="https://www.zsh.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=zsh
-version=5.9.2
+version=5.9.3
 release=1
 source="https://www.zsh.org/pub/${name}-${version}.tar.xz"
 
@@ -16,11 +16,12 @@ build() {
 
     ./configure \
         --prefix=/usr \
-        --sysconfdir=/etc/zsh \
-        --enable-etcdir=/etc/zsh \
-        --enable-zshrc=/etc/zsh/zshrc \
-        --enable-zlogin=/etc/zsh/zshlogin \
-        --enable-zshenv=/etc/zsh/zshenv
+        --sysconfdir="/etc/${name}" \
+        \
+        --enable-etcdir="/etc/${name}" \
+        --enable-zshrc="/etc/${name}/zshrc" \
+        --enable-zlogin="/etc/${name}/zshlogin" \
+        --enable-zshenv="/etc/${name}/zshenv"
 
     make
     make DESTDIR="${PKG}" install

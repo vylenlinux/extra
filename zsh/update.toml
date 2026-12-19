@@ -1,5 +1,6 @@
 name = "zsh"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "zsh"
+[ftp]
+url = "https://www.zsh.org/pub/"
+filename = "%(name)-%(version).tar.xz"
