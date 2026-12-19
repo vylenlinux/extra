@@ -1,0 +1,18 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Breeze theme for GRUB"
+homepage="https://kde.org/plasma-desktop/"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=breeze-grub
+version=6.8.4
+release=1
+source="https://download.kde.org/stable/plasma/${version}/${name}-${version}.tar.xz"
+
+build() {
+    install -dm755 "${PKG}/usr/share/grub/themes"
+    mv "${name}-${version}/breeze" -t "${PKG}/usr/share/grub/themes/"
+
+    rm -f "${PKG}/usr/share/grub/themes/breeze"/*.license
+}

@@ -1,0 +1,5 @@
+name = "breeze-grub"
+provider = "kde"
+
+[kde]
+product = "plasma"
