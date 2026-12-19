@@ -6,16 +6,12 @@ homepage="https://codeberg.org/dnkl/fuzzel"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=fuzzel
-version=1.15.0
+version=1.15.1
 release=1
 source="${name}-${version}.tar.gz::https://codeberg.org/dnkl/${name}/archive/${version}.tar.gz"
 
 build() {
-    vylen-meson "${name}" build \
-        -Denable-cairo=enabled \
-        -Dpng-backend=libpng \
-        -Dsvg-backend=nanosvg
-
+    vylen-meson "${name}" build -Denable-cairo=enabled
     meson compile -C build
     DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
