@@ -6,7 +6,7 @@ homepage="https://codeberg.org/dnkl/foot"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=foot
-version=1.28.0
+version=1.29.0
 release=1
 source="${name}-${version}.tar.gz::https://codeberg.org/dnkl/${name}/archive/${version}.tar.gz"
 
@@ -28,6 +28,6 @@ build() {
 
     DESTDIR="${PKG}" meson install --no-rebuild -C build
 
-    mv "${PKG}/usr/share/terminfo/f/foot" "${PKG}/usr/share/terminfo/f/foot-extra"
-    mv "${PKG}/usr/share/terminfo/f/foot-direct" "${PKG}/usr/share/terminfo/f/foot-extra-direct"
+    mv "${PKG}/usr/share/terminfo/f/${name}" "${PKG}/usr/share/terminfo/f/${name}-extra"
+    mv "${PKG}/usr/share/terminfo/f/${name}-direct" "${PKG}/usr/share/terminfo/f/${name}-extra-direct"
 }
