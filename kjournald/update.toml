@@ -1,0 +1,5 @@
+name = "kjournald"
+provider = "kde"
+
+[kde]
+product = "gear"
