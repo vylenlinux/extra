@@ -6,7 +6,7 @@ homepage="https://github.com/kislyuk/argcomplete"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-argcomplete
-version=3.9.1
+version=3.9.3
 release=1
 source="https://github.com/kislyuk/argcomplete/archive/v${version}/${name}-${version}.tar.gz"
 
