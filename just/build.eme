@@ -6,7 +6,7 @@ homepage="https://github.com/casey/just"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=just
-version=1.59.0
+version=1.60.0
 release=1
 source="${name}-${version}.tar.gz::https://github.com/casey/${name}/archive/${version}.tar.gz"
 
