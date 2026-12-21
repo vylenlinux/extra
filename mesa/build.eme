@@ -6,7 +6,7 @@ homepage="https://www.mesa3d.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mesa
-version=26.3.2
+version=26.3.3
 release=1
 source="https://mesa.freedesktop.org/archive/${name}-${version}.tar.xz"
 
@@ -43,5 +43,5 @@ build() {
     DESTDIR="${PKG}" meson install --no-rebuild -C build
 
     # Indirect rendering symlink
-    ln -s libGLX_mesa.so.0 "${PKG}/usr/lib/libGLX_indirect.so.0"
+    ln -s "libGLX_${name}.so.0" "${PKG}/usr/lib/libGLX_indirect.so.0"
 }
