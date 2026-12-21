@@ -6,7 +6,7 @@ homepage="https://github.com/FreewareAdvancedAudio/faac"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=faac
-version=3.1
+version=3.1.1
 release=1
 source="https://github.com/FreewareAdvancedAudio/${name}/archive/${name}-${version}.tar.gz"
 
