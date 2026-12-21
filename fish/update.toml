@@ -2,5 +2,5 @@ name = "fish"
 provider = "github"
 
 [source]
-owner = "fish-shell"
-repo = "fish-shell"
+owner = "%(name)-shell"
+repo = "%(name)-shell"
