@@ -1,46 +1,106 @@
 From: Vylen Linux Team <wonkru-dev@proton.me>
-Date: Wed, 16 Dec 2026 18:48:00 +0100
-Subject: [PATCH] xfwl4: use libdisplay-info 0.4 Rust bindings
+Date: Mon, 21 Dec 2026 21:58:00 +0100
+Subject: [PATCH] xfwl4: use libdisplay-info 0.4 with 4.21.4
 
 ---
 --- a/Cargo.lock
 +++ b/Cargo.lock
-@@ -1333,3 +1333,2 @@ name = "libdisplay-info"
+@@ -1330,9 +1330,8 @@ checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+
+ [[package]]
+ name = "libdisplay-info"
 -version = "0.3.0"
 -source = "registry+https://github.com/rust-lang/crates.io-index"
 -checksum = "59fd96dbb2381ff31f314f07accbdf8550febdcc5cd8761ecaf7c1763361c359"
 +version = "0.4.0"
 +source = "git+https://github.com/Smithay/libdisplay-info-rs?rev=3911e0344bb2db5839f2c646d25e8c2a8b5223d9#3911e0344bb2db5839f2c646d25e8c2a8b5223d9"
-@@ -1347,2 +1346 @@ version = "0.1.1"
+ dependencies = [
+  "bitflags",
+  "libc",
+@@ -1344,8 +1343,7 @@ dependencies = [
+ [[package]]
+ name = "libdisplay-info-derive"
+ version = "0.1.1"
 -source = "registry+https://github.com/rust-lang/crates.io-index"
 -checksum = "8dc2c710cf5819e91220a446d9e64acc6814386cc22c509c3f0df83c0b874a98"
 +source = "git+https://github.com/Smithay/libdisplay-info-rs?rev=3911e0344bb2db5839f2c646d25e8c2a8b5223d9#3911e0344bb2db5839f2c646d25e8c2a8b5223d9"
-@@ -1357,3 +1355,2 @@ name = "libdisplay-info-sys"
+ dependencies = [
+  "proc-macro2",
+  "quote",
+@@ -1354,9 +1352,8 @@ dependencies = [
+
+ [[package]]
+ name = "libdisplay-info-sys"
 -version = "0.3.0"
 -source = "registry+https://github.com/rust-lang/crates.io-index"
 -checksum = "26590d55b8819f9c6b0d95d9d12dc9edbfd1f2413e88814a33b631ac049bb51f"
 +version = "0.4.0"
 +source = "git+https://github.com/Smithay/libdisplay-info-rs?rev=3911e0344bb2db5839f2c646d25e8c2a8b5223d9#3911e0344bb2db5839f2c646d25e8c2a8b5223d9"
-@@ -2466 +2462,0 @@ dependencies = [
+ dependencies = [
+  "semver",
+  "system-deps 7.0.8",
+@@ -2461,7 +2458,6 @@ name = "smithay-drm-extras"
+ version = "0.1.0"
+ dependencies = [
+  "drm",
 - "libdisplay-info",
+ ]
+
+ [[package]]
 --- a/Cargo.toml
 +++ b/Cargo.toml
-@@ -39 +39 @@ libc = "0.2.183"
+@@ -36,7 +36,7 @@ image = { version = "0.25.1", default-features = false, features = ["png"] }
+ indexmap = "2"
+ input = { version = "0.10.0", default-features = false, features = ["libinput_1_28"] }
+ libc = "0.2.183"
 -libdisplay-info = "0.3.0"
 +libdisplay-info4 = { package = "libdisplay-info", git = "https://github.com/Smithay/libdisplay-info-rs", rev = "3911e0344bb2db5839f2c646d25e8c2a8b5223d9" }
-@@ -73,0 +74 @@ rev = "66ded2f19c47c6ac9f1f9ce131a66d641ef17b68"
+ pango = "0.22"
+ pangocairo = "0.22"
+ prettyplease = "0.3"
+@@ -69,6 +69,7 @@ features = ["desktop", "wayland_frontend"]
+
+ [workspace.dependencies.smithay-drm-extras]
+ version = "0.1.0"
 +default-features = false
-@@ -108 +109 @@ libc.workspace = true
+
+ [patch.crates-io]
+ smithay = { path = "vendor/smithay" }
+@@ -107,7 +108,7 @@ image.workspace = true
+ indexmap.workspace = true
+ input = { workspace = true, optional = true }
+ libc.workspace = true
 -libdisplay-info = { workspace = true, optional = true }
 +libdisplay-info4 = { workspace = true, optional = true }
-@@ -145 +146 @@ udev = [
+ pango.workspace = true
+ pangocairo.workspace = true
+ profiling.workspace = true
+@@ -144,7 +145,7 @@ default = [
+ ]
+ udev = [
+   "input",
 -  "libdisplay-info",
 +  "libdisplay-info4",
+   "smithay-drm-extras",
+   "smithay/backend_drm",
+   "smithay/backend_egl",
 --- a/src/backend/udev/device.rs
 +++ b/src/backend/udev/device.rs
-@@ -167 +167 @@ struct DisplayInfo {
+@@ -164,7 +164,7 @@ pub(super) enum DeviceAddError {
+
+ struct DisplayInfo {
+     edid: Bytes,
 -    info: Option<libdisplay_info::info::Info>,
 +    info: Option<libdisplay_info4::info::Info>,
-@@ -1042 +1042 @@ fn display_info_for_connector(device: &impl Device, connector: connector::Handle
+ }
+
+ impl Xfwl4State<UdevData> {
+@@ -1022,7 +1022,7 @@ fn display_info_for_connector(device: &impl Device, connector: connector::Handle
+     let blob = info.value_type().convert_value(value).as_blob()?;
+     let data = device.get_property_blob(blob).ok()?;
+
 -    let info = libdisplay_info::info::Info::parse_edid(&data).ok();
 +    let info = libdisplay_info4::info::Info::parse_edid(&data).ok();
+
+     Some(DisplayInfo {
+         edid: Bytes::from(data),
