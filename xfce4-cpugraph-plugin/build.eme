@@ -6,12 +6,12 @@ homepage="https://docs.xfce.org/panel-plugins/xfce4-cpugraph-plugin/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-cpugraph-plugin
-version=1.3.0
+version=1.3.1
 release=1
 source="${name}-${version}.tar.gz::https://gitlab.xfce.org/panel-plugins/${name}/-/archive/${name}-${version}/${name}-${name}-${name}.tar.gz"
 
 build() {
-    vylen-meson "${name}-${name}-${version}-d6a659bdc10ded1c1b074261ac58b7524c363f1f" build
+    vylen-meson "${name}-${name}-${version}-5ae742d2844044d2f112b0ad7adc85b647d7c679" build
     meson compile -C build
     DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
