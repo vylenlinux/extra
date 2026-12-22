@@ -6,15 +6,12 @@ homepage="https://docs.xfce.org/apps/xfce4-panel-profiles/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-panel-profiles
-version=1.1.1
+version=1.1.2
 release=1
 source="https://archive.xfce.org/src/apps/${name}/${version%.*}/${name}-${version}.tar.xz"
 
 build() {
-    # shellcheck disable=SC2164
-    cd "${name}-${version}"
-    ./configure --prefix=/usr
-
-    make
-    make DESTDIR="${PKG}" install
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
