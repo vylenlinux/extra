@@ -6,7 +6,7 @@ homepage="https://docs.xfce.org/apps/ristretto/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=ristretto
-version=0.14.0
+version=0.14.1
 release=1
 source="https://archive.xfce.org/src/apps/${name}/${version%.*}/${name}-${version}.tar.xz"
 
