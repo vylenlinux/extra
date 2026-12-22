@@ -6,7 +6,7 @@ homepage="https://github.com/uxlfoundation/onetbb"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=tbb
-version=2023.2.0
+version=2023.3.0
 release=1
 
 source="https://github.com/uxlfoundation/oneTBB/archive/v${version}/${name}-${version}.tar.gz
@@ -17,12 +17,16 @@ build() {
 
     cmake -S "oneTBB-${version}" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
+        \
         -DTBB4PY_BUILD=ON \
         -DTBB_STRICT=OFF \
         -DTBB_TEST=OFF \
+        \
         -Wno-author
 
     cmake --build build --target all python_build
