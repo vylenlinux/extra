@@ -6,7 +6,7 @@ homepage="https://docs.xfce.org/apps/mousepad/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mousepad
-version=0.7.0
+version=0.7.1
 release=1
 source="${name}-${version}.tar.gz::https://gitlab.xfce.org/apps/${name}/-/archive/${name}-${version}/${name}-${name}-${version}.tar.gz"
 
