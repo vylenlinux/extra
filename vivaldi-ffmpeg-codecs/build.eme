@@ -6,11 +6,11 @@ homepage="https://chromium.googlesource.com/chromium/third_party/ffmpeg"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=vivaldi-ffmpeg-codecs
-version=20261204+1
+version=20261222+1
 release=1
 
 _vivaldi_major_version=8.3
-commit=6c7ee778ffcc6c587806677d7d6b7e1c901409d9
+commit=45cfe65a63524837b2b1ce27cf108fb6f2e8ad25
 
 source="${name}-${version}.tar.gz::https://chromium.googlesource.com/chromium/third_party/ffmpeg/+archive/${commit}.tar.gz"
 IGNORE_CHECKSUM=yes
@@ -28,6 +28,19 @@ build() {
     ./configure \
         --prefix=/usr \
         --libdir=/ \
+        \
+        --enable-static \
+        --enable-avformat \
+        --enable-avcodec \
+        --enable-avutil \
+        --enable-swresample \
+        --enable-pic \
+        --enable-asm \
+        --enable-hardcoded-tables \
+        --enable-demuxer=ogg,matroska,webm,wav,flac,mp3,mov,aac \
+        --enable-decoder=vorbis,opus,flac,pcm_s16le,mp3,aac,h264 \
+        --enable-parser=aac,flac,h264,mpegaudio,opus,vorbis,vp9 \
+        \
         --disable-debug \
         --disable-all \
         --disable-autodetect \
@@ -40,17 +53,7 @@ build() {
         --disable-faan \
         --disable-iamf \
         --disable-shared \
-        --enable-static \
-        --enable-avformat \
-        --enable-avcodec \
-        --enable-avutil \
-        --enable-swresample \
-        --enable-pic \
-        --enable-asm \
-        --enable-hardcoded-tables \
-        --enable-demuxer=ogg,matroska,webm,wav,flac,mp3,mov,aac \
-        --enable-decoder=vorbis,opus,flac,pcm_s16le,mp3,aac,h264 \
-        --enable-parser=aac,flac,h264,mpegaudio,opus,vorbis,vp9 \
+        \
         --extra-cflags="-DCHROMIUM_NO_LOGGING -fno-math-errno -fno-signed-zeros -fno-semantic-interposition -fomit-frame-pointer ${LTOFLAGS}"
 
     DESTDIR=build make install
