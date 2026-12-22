@@ -6,7 +6,7 @@ homepage="https://docs.xfce.org/apps/parole/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=parole
-version=4.20.0
+version=4.20.1
 release=1
 source="${name}-${version}.tar.gz::https://gitlab.xfce.org/apps/${name}/-/archive/${name}-${version}/${name}-${name}-${version}.tar.gz"
 
