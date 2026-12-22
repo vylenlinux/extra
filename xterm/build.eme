@@ -6,7 +6,7 @@ homepage="https://invisible-island.net/xterm/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xterm
-version=414
+version=415
 release=1
 
 source="https://invisible-island.net/archives/${name}/${name}-${version}.tgz
@@ -21,9 +21,12 @@ build() {
         --prefix=/usr \
         --sysconfdir=/etc \
         --localstatedir=/var \
-        --disable-static \
+        \
         --enable-256-color \
         --enable-wide-chars \
+        \
+        --disable-static \
+        \
         --with-app-defaults=/etc/X11/app-defaults
 
     make
