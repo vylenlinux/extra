@@ -1,0 +1,6 @@
+name = "velocitty"
+provider = "github"
+
+[source]
+owner = "xapp-project"
+repo = "%(name)"
