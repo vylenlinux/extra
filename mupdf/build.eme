@@ -7,8 +7,10 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mupdf
 version=1.28.7
-release=1
-source="${name}-${version}.tar.gz::https://mupdf.com/downloads/archive/${name}-${version}-source.tar.gz"
+release=2
+
+source="${name}-${version}.tar.gz::https://mupdf.com/downloads/archive/${name}-${version}-source.tar.gz
+    ${name}.pc"
 
 build() {
     # shellcheck disable=SC2164
@@ -28,4 +30,5 @@ build() {
         USE_SYSTEM_GUMBO=no
 
     ln -s "${name}-gl" "${PKG}/usr/bin/${name}"
+    install -Dm644 "${SRC}/${name}.pc" -t "${PKG}/usr/lib/pkgconfig/"
 }
