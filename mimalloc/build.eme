@@ -6,7 +6,7 @@ homepage="https://github.com/microsoft/mimalloc"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mimalloc
-version=3.7.2
+version=3.7.3
 release=1
 source="https://github.com/microsoft/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
@@ -19,6 +19,7 @@ build() {
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         \
         -DMI_BUILD_OBJECT=OFF \
+        -DMI_BUILD_STATIC=OFF \
         -DMI_INSTALL_TOPLEVEL=ON \
         \
         -Wno-author
