@@ -1,0 +1,9 @@
+name = "uasm"
+provider = "github"
+
+[source]
+owner = "Terraspace"
+repo = "%(name)"
+
+[version.filter]
+exclude = ['213']

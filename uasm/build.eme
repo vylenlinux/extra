@@ -1,0 +1,19 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="A MASM-compatible assembler"
+homepage="https://www.terraspace.co.uk/uasm.html"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=uasm
+version=2.63
+release=1
+source="https://github.com/Terraspace/${name}/archive/refs/tags/v${version}/${name}-${version}.tar.gz"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "UASM-${version}"
+
+    make -f Makefile-Linux-GCC-64.mak
+    install -Dm755 "GccUnixR/${name}" -t "${PKG}/usr/bin/"
+}
