@@ -1,0 +1,6 @@
+name = "unfold"
+provider = "github"
+
+[source]
+owner = "xapp-project"
+repo = "%(name)"
