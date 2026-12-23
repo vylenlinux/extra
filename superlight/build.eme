@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="System monitor for Linux desktops"
+homepage="https://github.com/xapp-project/superlight"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=superlight
+version=1.0.11
+release=1
+source="https://github.com/xapp-project/${name}/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
