@@ -1,0 +1,5 @@
+name = "python3-xapp"
+provider = "linuxmint"
+
+[source]
+package = "%(name)"
