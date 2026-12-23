@@ -6,15 +6,18 @@ homepage="https://github.com/fastfloat/fast_float"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=fast_float
-version=9.0.1
+version=9.0.2
 release=1
 source="https://github.com/fastfloat/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
     cmake -S "${name}-${version}" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
         -Wno-author
 
     cmake --build build
