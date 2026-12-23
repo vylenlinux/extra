@@ -6,21 +6,24 @@ homepage="https://github.com/mircomir/jxrlib"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=jxrlib
-version=1.4.10
+version=1.5.0
 release=1
 source="https://github.com/mircomir/${name}/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
-    # shellcheck disable=SC2164
-    cd "${name}-${version}"
+    cmake -S "${name}-${version}" -B build \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib \
+        -DCMAKE_INSTALL_LIBEXECDIR=lib \
+        \
+        -DCMAKE_BUILD_TYPE=Release \
+        \
+        -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
+        \
+        -DBUILD_SHARED_LIBS=ON \
+        \
+        -Wno-author
 
-    sed \
-        -e "s|^CC=cc|CC=cc ${CFLAGS} ${LDFLAGS}|" \
-        -e "s|@python|@python3|" \
-    -i Makefile
-
-    make SHARED=1 DIR_INSTALL=/usr
-    make SHARED=1 DIR_INSTALL="${PKG}/usr" install
-
-    sed -i 's|^prefix=.*|prefix=/usr|' "${PKG}/usr/lib/pkgconfig/libjxr.pc"
+    cmake --build build
+    DESTDIR="${PKG}" cmake --install build
 }
