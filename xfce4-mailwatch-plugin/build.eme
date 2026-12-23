@@ -6,12 +6,12 @@ homepage="https://docs.xfce.org/panel-plugins/xfce4-mailwatch-plugin/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-mailwatch-plugin
-version=1.4.0
+version=1.4.1
 release=1
 source="${name}-${version}.tar.gz::https://gitlab.xfce.org/panel-plugins/${name}/-/archive/${name}-${version}/${name}-${name}-${version}.tar.gz"
 
 build() {
-    vylen-meson "${name}-${name}-${version}" build -Dwerror=false
+    vylen-meson "${name}-${name}-${version}" build
     meson compile -C build
     DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
