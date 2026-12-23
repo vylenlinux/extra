@@ -1,0 +1,6 @@
+name = "xapp-symbolic-icons"
+provider = "github"
+
+[source]
+owner = "xapp-project"
+repo = "%(name)"

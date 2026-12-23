@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="A set of symbolic icons for GTK applications and projects"
+homepage="https://github.com/xapp-project/xapp-symbolic-icons"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=xapp-symbolic-icons
+version=1.1.2
+release=1
+source="https://github.com/xapp-project/${name}/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
