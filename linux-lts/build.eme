@@ -6,7 +6,7 @@ homepage="https://www.kernel.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=linux-lts
-version=6.18.70
+version=6.18.71
 release=1
 
 _version="${version%.0}"
@@ -16,7 +16,7 @@ source="https://cdn.kernel.org/pub/linux/kernel/v${version%%.*}.x/linux-${_versi
 
 build() {
     # shellcheck disable=SC2164
-    cd "${name%-*}-${_version}"
+    cd "linux-${_version}"
     make mrproper
 
     cp "${SRC}/x86_64-dotconfig" .config
