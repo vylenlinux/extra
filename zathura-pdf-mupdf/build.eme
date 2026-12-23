@@ -6,7 +6,7 @@ homepage="https://pwmt.org/projects/zathura-pdf-mupdf/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=zathura-pdf-mupdf
-version=2026.07.18
+version=2026.12.22
 release=1
 source="https://pwmt.org/projects/${name}/download/${name}-${version}.tar.xz"
 
