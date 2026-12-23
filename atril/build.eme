@@ -6,24 +6,17 @@ homepage="https://github.com/mate-desktop/atril"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=atril
-version=1.28.8
+version=1.28.10
 release=1
 source="https://github.com/mate-desktop/${name}/releases/download/v${version}/${name}-${version}.tar.xz"
 
 build() {
-    # shellcheck disable=SC2164
-    cd "${name}-${version}"
-
-    ./configure \
-        --prefix=/usr \
-        --libexecdir="/usr/lib/${name}" \
+    vylen-meson "${name}-${version}" build \
+        --wrap-mode=default \
         \
-        --enable-pixbuf \
-        --enable-introspection \
-        \
-        --disable-synctex \
-        --disable-static
+        -Dpixbuf=enabled \
+        -Dintrospection=true
 
-    make
-    make DESTDIR="${PKG}" install
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
