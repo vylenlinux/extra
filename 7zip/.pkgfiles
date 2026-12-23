@@ -1,0 +1,12 @@
+drwxr-xr-x root/root    usr/
+drwxr-xr-x root/root    usr/bin/
+lrwxrwxrwx root/root    usr/bin/7z -> ../lib/7zip/7z
+lrwxrwxrwx root/root    usr/bin/7za -> ../lib/7zip/7za
+lrwxrwxrwx root/root    usr/bin/7zr -> ../lib/7zip/7zr
+drwxr-xr-x root/root    usr/lib/
+drwxr-xr-x root/root    usr/lib/7zip/
+-rwxr-xr-x root/root    usr/lib/7zip/7z
+-rwxr-xr-x root/root    usr/lib/7zip/7z.so
+-rwxr-xr-x root/root    usr/lib/7zip/7zCon.sfx
+-rwxr-xr-x root/root    usr/lib/7zip/7za
+-rwxr-xr-x root/root    usr/lib/7zip/7zr

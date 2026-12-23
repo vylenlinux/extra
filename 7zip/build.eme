@@ -1,0 +1,41 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="File archiver for extremely high compression"
+homepage="https://www.7-zip.org"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=7zip
+version=26.06
+release=1
+source="https://github.com/ip7z/${name}/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
+
+    for component in Bundles/Alone Bundles/Alone7z Bundles/Format7zF Bundles/SFXCon UI/Console; do
+        make -C "CPP/${name}/${component}" -f ../../cmpl_gcc.mak \
+            PLATFORM=x64 \
+            IS_X64=1 \
+            MY_ASM=uasm \
+            USE_ASM=1 \
+            LFLAGS_STRIP= \
+            CC="cc ${CPPFLAGS} ${CFLAGS} ${LDFLAGS}" \
+            CXX="g++ ${CPPFLAGS} ${CXXFLAGS} -Wno-error=array-bounds ${LDFLAGS}"
+    done
+
+    install -Dm755 \
+        "CPP/${name}/Bundles/Alone/b/g/7za" \
+        "CPP/${name}/Bundles/Alone7z/b/g/7zr" \
+        "CPP/${name}/Bundles/Format7zF/b/g/7z.so" \
+        "CPP/${name}/UI/Console/b/g/7z" \
+    -t "${PKG}/usr/lib/${name}/"
+
+    install -Dm755 "CPP/${name}/Bundles/SFXCon/b/g/7zCon" "${PKG}/usr/lib/${name}/7zCon.sfx"
+    install -dm755 "${PKG}/usr/bin"
+
+    for _prog in 7za 7zr 7z; do
+        ln -s "../lib/${name}/${_prog}" -t "${PKG}/usr/bin/"
+    done
+}

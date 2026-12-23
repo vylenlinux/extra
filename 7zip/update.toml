@@ -1,0 +1,6 @@
+name = "7zip"
+provider = "github"
+
+[source]
+owner = "ip7z"
+repo = "%(name)"
