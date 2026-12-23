@@ -6,7 +6,7 @@ homepage="https://docs.xfce.org/panel-plugins/xfce4-mount-plugin/start"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xfce4-mount-plugin
-version=1.2.0
+version=1.2.1
 release=1
 source="${name}-${version}.tar.gz::https://gitlab.xfce.org/panel-plugins/${name}/-/archive/${name}-${version}/${name}-${name}-${version}.tar.gz"
 
