@@ -6,18 +6,20 @@ homepage="https://gitlab.gnome.org/GNOME/libgsf"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libgsf
-version=1.14.61
+version=1.14.62
 release=1
 
-_version="$(printf "%s" "${version}" | sed 's/\./_/g')"
+_version="$(printf "%s" "${version}" | tr '.' '_')"
 source="${name}-${version}.tar.gz::https://gitlab.gnome.org/GNOME/${name}/-/archive/LIBGSF_${_version}/${name}-LIBGSF_${_version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-LIBGSF_${_version}"
-
     NOCONFIGURE=1 ./autogen.sh
-    ./configure --prefix=/usr
+
+    ./configure \
+        --prefix=/usr \
+        --disable-static
 
     make
     make DESTDIR="${PKG}" install
