@@ -6,7 +6,7 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 homepage="https://ostreedev.github.io/ostree/"
 
 name=ostree
-version=2026.7
+version=2026.8
 release=1
 source="${name}-${version}.tar.xz::https://github.com/${name}dev/${name}/releases/download/v${version}/lib${name}-${version}.tar.xz"
 
