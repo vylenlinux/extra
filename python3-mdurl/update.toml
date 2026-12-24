@@ -1,0 +1,6 @@
+name = "mdurl"
+provider = "github"
+
+[source]
+owner = "executablebooks"
+repo = "%(name)"
