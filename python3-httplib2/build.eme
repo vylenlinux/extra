@@ -1,0 +1,25 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Comprehensive HTTP client library, supporting many features"
+homepage="https://github.com/httplib2/httplib2"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=python3-httplib2
+version=0.32.1
+release=1
+
+source="https://github.com/httplib2/httplib2/archive/v${version}/${name}-${version}.tar.gz
+    use-system-certificates.patch"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "httplib2-${version}"
+    patch -Np1 -i "${SRC}/use-system-certificates.patch"
+
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
+
+    python3 -m installer -d "${PKG}" .dist/*.whl
+}
