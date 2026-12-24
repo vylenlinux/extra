@@ -8,21 +8,18 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=mold
 version=3.1.0
 release=1
-
-source="https://github.com/rui314/${name}/archive/v${version}/${name}-${version}.tar.gz
-    use-lib-without-libexec.patch"
+source="https://github.com/rui314/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
 
-    patch -Np1 -i "${SRC}/use-lib-without-libexec.patch"
+    export ZSTD_SYS_USE_PKG_CONFIG=1
     cargo fetch --locked
 
     cargo build \
         --frozen \
-        --release \
-        --package mold-cli
+        --release
 
-    DESTDIR="${PKG}" PREFIX=/usr ./install-mold.sh
+    DESTDIR="${PKG}" PREFIX=/usr LIBEXECDIR=/usr/lib ./install-mold.sh
 }
