@@ -6,10 +6,10 @@ homepage="https://github.com/rui314/mold"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mold
-version=3.0.0
+version=3.1.0
 release=1
 
-source="${name}-${version}.tar.gz::https://github.com/rui314/${name}/archive/v${version}.tar.gz
+source="https://github.com/rui314/${name}/archive/v${version}/${name}-${version}.tar.gz
     use-lib-without-libexec.patch"
 
 build() {
