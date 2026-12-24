@@ -6,9 +6,9 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 homepage="https://github.com/crate-py/rpds"
 
 name=python3-rpds-py
-version=2026.11.1
+version=2026.12.1
 release=1
-source="${name}-${version}.tar.gz::https://github.com/crate-py/rpds/archive/refs/tags/v${version}.tar.gz"
+source="https://github.com/crate-py/rpds/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
