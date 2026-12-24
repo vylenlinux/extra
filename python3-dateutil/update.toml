@@ -1,0 +1,6 @@
+name = "python3-dateutil"
+provider = "github"
+
+[source]
+owner = "dateutil"
+repo = "dateutil"

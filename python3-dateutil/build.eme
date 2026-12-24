@@ -1,0 +1,23 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Provides powerful extensions to the standard datetime module"
+homepage="https://github.com/dateutil/dateutil"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=python3-dateutil
+version=4.0.0
+release=1
+source="https://github.com/dateutil/dateutil/archive/${version}/${name}-${version}.tar.gz"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "dateutil-${version}"
+    export SETUPTOOLS_SCM_PRETEND_VERSION="${version}"
+
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
+
+    python3 -m installer -d "${PKG}" .dist/*.whl
+}
