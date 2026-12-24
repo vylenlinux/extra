@@ -1,0 +1,6 @@
+name = "python3-rich"
+provider = "github"
+
+[source]
+owner = "Textualize"
+repo = "rich"
