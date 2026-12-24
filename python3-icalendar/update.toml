@@ -2,5 +2,5 @@ name = "python3-icalendar"
 provider = "github"
 
 [source]
-owner = "collective"
+owner = "PyCalendar"
 repo = "icalendar"

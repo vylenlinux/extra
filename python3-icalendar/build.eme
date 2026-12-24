@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A parser/generator of iCalendar files (RFC 2445)"
-homepage="https://github.com/collective/icalendar"
+homepage="https://github.com/PyCalendar/icalendar"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-icalendar
