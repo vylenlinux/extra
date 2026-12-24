@@ -1,4 +1,4 @@
-name = "mdurl"
+name = "python3-mdurl"
 provider = "github"
 
 [source]
