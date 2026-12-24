@@ -4,3 +4,6 @@ provider = "github"
 [source]
 owner = "PyCalendar"
 repo = "icalendar"
+
+[version.filter]
+exclude = ['.*a.*'] # devel
