@@ -1,0 +1,6 @@
+name = "python3-linkify-it-py"
+provider = "github"
+
+[source]
+owner = "tsutsu3"
+repo = "linkify-it-py"

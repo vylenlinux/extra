@@ -1,0 +1,22 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Links recognition library with full unicode support"
+homepage="https://github.com/tsutsu3/linkify-it-py"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=python3-linkify-it-py
+version=2.2.3
+release=1
+source="https://github.com/tsutsu3/linkify-it-py/archive/v${version}/${name}-${version}.tar.gz"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "linkify-it-py-${version}"
+
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
+
+    python3 -m installer -d "${PKG}" .dist/*.whl
+}
