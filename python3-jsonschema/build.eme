@@ -8,8 +8,15 @@ homepage="https://github.com/python-jsonschema/jsonschema"
 name=python3-jsonschema
 version=4.26.0
 release=1
-source="https://github.com/python-jsonschema/jsonschema/releases/download/v${version}/jsonschema-${version}-py3-none-any.whl"
+source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/j/jsonschema/jsonschema-${version}.tar.gz"
 
 build() {
-    python3 -m installer -d "${PKG}" "jsonschema-${version}-py3-none-any.whl"
+    # shellcheck disable=SC2164
+    cd "jsonschema-${version}"
+
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
+
+    python3 -m installer -d "${PKG}" .dist/*.whl
 }
