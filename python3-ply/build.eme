@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Python Lex & Yacc"
 homepage="https://pypi.org/project/ply/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,20 +8,16 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=python3-ply
 version=3.11
 release=1
-source="$name-$version.tar.gz::https://files.pythonhosted.org/packages/e5/69/882ee5c9d017149285cab114ebeab373308ef0f874fcdac9beb90e0ac4da/ply-$version.tar.gz"
+source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/p/ply/ply-${version}.tar.gz"
 
 build() {
-	cd ${name##python3-}-$version
+    # shellcheck disable=SC2164
+    cd "ply-${version}"
+    python3 setup.py build
 
-	    /usr/bin/python3 setup.py build
-	    /usr/bin/python3 setup.py install --prefix=/usr \
-		    --root=$PKG \
-		    --skip-build \
-		    --optimize=1
-
-	    find $PKG/usr/lib/python*/site-packages/ \
-		    -maxdepth 1 \
-		    -type f \
-		    -name "${name#*-}-$version-py*.egg-info" \
-		    -delete
+    python3 setup.py install \
+        --prefix=/usr \
+        --root="${PKG}" \
+        --skip-build \
+        --optimize=1
 }
