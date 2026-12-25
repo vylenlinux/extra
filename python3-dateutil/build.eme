@@ -8,12 +8,11 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=python3-dateutil
 version=4.0.0
 release=1
-source="https://github.com/dateutil/dateutil/archive/${version}/${name}-${version}.tar.gz"
+source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/p/python_dateutil/python_dateutil-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
-    cd "dateutil-${version}"
-    export SETUPTOOLS_SCM_PRETEND_VERSION="${version}"
+    cd "python_dateutil-${version}"
 
     gpep517 build-wheel \
         --wheel-dir .dist \
