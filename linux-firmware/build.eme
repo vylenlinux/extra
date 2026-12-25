@@ -6,7 +6,7 @@ homepage="https://gitlab.com/kernel-firmware/linux-firmware"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=linux-firmware
-version=20261124
+version=20261224
 release=1
 source="https://gitlab.com/kernel-firmware/${name}/-/archive/${version}/${name}-${version}.tar.bz2"
 
