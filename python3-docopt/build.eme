@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Pythonic argument parser that will make you smile"
 homepage="https://pypi.org/project/docopt"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,10 +8,14 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=python3-docopt
 version=0.6.2
 release=1
-source="$name-$version.tar.gz::https://files.pythonhosted.org/packages/a2/55/8f8cab2afd404cf578136ef2cc5dfb50baa1761b68c9da1fb1e4eed343c9/docopt-$version.tar.gz"
+source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/d/docopt/docopt-${version}.tar.gz"
 
 build() {
-	cd docopt-$version
-	python3 setup.py build
-	python3 setup.py install --root=$PKG --skip-build
+    # shellcheck disable=SC2164
+    cd "docopt-${version}"
+    python3 setup.py build
+
+    python3 setup.py install \
+        --root="${PKG}" \
+        --skip-build
 }
