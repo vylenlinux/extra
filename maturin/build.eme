@@ -6,7 +6,7 @@ homepage="https://github.com/PyO3/maturin"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=maturin
-version=1.17.0
+version=1.17.1
 release=1
 source="https://github.com/PyO3/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
