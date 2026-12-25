@@ -7,10 +7,16 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-hatchling
 version=1.33.0
-release=1
-source="https://files.pythonhosted.org/packages/py3/h/hatchling/hatchling-${version}-py3-none-any.whl"
+release=2
+source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/h/hatchling/hatchling-${version}.tar.gz"
 
 build() {
-    # we use wheel to avoid circular dependencies
-    python3 -m installer -d "${PKG}" "${SRC}/hatchling-${version}-py3-none-any.whl"
+    # shellcheck disable=SC2164
+    cd "hatchling-${version}"
+
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
+
+    python3 -m installer -d "${PKG}" .dist/*.whl
 }
