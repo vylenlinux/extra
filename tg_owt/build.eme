@@ -6,10 +6,10 @@ homepage="https://github.com/desktop-app/tg_owt"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=tg_owt
-version=20261210+1
+version=20261225+1
 release=1
 
-commit=b0f60203a4348eb4062346a18276170a499f9234
+commit=995b375d11eb9a40654e7cb25e16426b0adc03d2
 source="https://downloads.sourceforge.net/project/vylen/sources/${name}/${name}-${version}.tar.xz"
 
 build() {
@@ -23,8 +23,9 @@ build() {
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
         \
-        -DTG_OWT_PACKAGED_BUILD=True \
         -DBUILD_SHARED_LIBS=ON \
+        \
+        -DTG_OWT_PACKAGED_BUILD=True \
         \
         -Wno-author
 
