@@ -1,0 +1,22 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Hatchling plugin to read project dependencies from requirements.txt"
+homepage="https://github.com/repo-helper/hatch-requirements-txt"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=python3-hatch-requirements-txt
+version=0.4.1
+release=1
+source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/h/hatch_requirements_txt/hatch_requirements_txt-${version}.tar.gz"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "hatch_requirements_txt-${version}"
+
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
+
+    python3 -m installer -d "${PKG}" .dist/*.whl
+}

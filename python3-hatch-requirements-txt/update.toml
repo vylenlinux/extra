@@ -1,0 +1,6 @@
+name = "python3-hatch-requirements-txt"
+provider = "github"
+
+[source]
+owner = "repo-helper"
+repo = "hatch-requirements-txt"
