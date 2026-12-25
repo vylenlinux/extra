@@ -1,20 +1,22 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Python implementation of the geodesic routines in GeographicLib"
-homepage="https://geographiclib.sourceforge.io/1.50/python/"
+homepage="https://geographiclib.sourceforge.io/Python/doc/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-geographiclib
-nm=geographiclib
 version=2.1
 release=1
-source="https://files.pythonhosted.org/packages/source/g/$nm/$nm-$version.tar.gz"
+source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/g/geographiclib/geographiclib-${version}.tar.gz"
 
 build() {
-	cd $nm-$version
-	gpep517 build-wheel \
-		--wheel-dir .dist \
-		--output-fd 3 3>&1 >&2
-	python3 -m installer -d "$PKG" \
-		.dist/*.whl
+    # shellcheck disable=SC2164
+    cd "geographiclib-${version}"
+
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
+
+    python3 -m installer -d "${PKG}" .dist/*.whl
 }
-
-
