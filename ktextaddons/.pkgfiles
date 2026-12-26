@@ -875,81 +875,78 @@ drwxr-xr-x root/root    usr/lib/cmake/textutils-cmark-rc-copy/
 -rw-r--r-- root/root    usr/lib/cmake/textutils-cmark-rc-copy/textutils-cmark-rc-copy-targets-release.cmake
 -rw-r--r-- root/root    usr/lib/cmake/textutils-cmark-rc-copy/textutils-cmark-rc-copy-targets.cmake
 lrwxrwxrwx root/root    usr/lib/libKF6TextAddonsWidgets.so -> libKF6TextAddonsWidgets.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextAddonsWidgets.so.1 -> libKF6TextAddonsWidgets.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextAddonsWidgets.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextAddonsWidgets.so.1 -> libKF6TextAddonsWidgets.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextAddonsWidgets.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libKF6TextAutoCorrectionCore.so -> libKF6TextAutoCorrectionCore.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextAutoCorrectionCore.so.1 -> libKF6TextAutoCorrectionCore.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextAutoCorrectionCore.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextAutoCorrectionCore.so.1 -> libKF6TextAutoCorrectionCore.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextAutoCorrectionCore.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libKF6TextAutoCorrectionWidgets.so -> libKF6TextAutoCorrectionWidgets.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextAutoCorrectionWidgets.so.1 -> libKF6TextAutoCorrectionWidgets.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextAutoCorrectionWidgets.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextAutoCorrectionWidgets.so.1 -> libKF6TextAutoCorrectionWidgets.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextAutoCorrectionWidgets.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libKF6TextAutoGenerateText.so -> libKF6TextAutoGenerateText.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextAutoGenerateText.so.1 -> libKF6TextAutoGenerateText.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextAutoGenerateText.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextAutoGenerateText.so.1 -> libKF6TextAutoGenerateText.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextAutoGenerateText.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libKF6TextAutoGenerateTextMcpProtocolCore.so -> libKF6TextAutoGenerateTextMcpProtocolCore.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextAutoGenerateTextMcpProtocolCore.so.1 -> libKF6TextAutoGenerateTextMcpProtocolCore.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextAutoGenerateTextMcpProtocolCore.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextAutoGenerateTextMcpProtocolCore.so.1 -> libKF6TextAutoGenerateTextMcpProtocolCore.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextAutoGenerateTextMcpProtocolCore.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libKF6TextAutoGenerateTextMcpProtocolWidgets.so -> libKF6TextAutoGenerateTextMcpProtocolWidgets.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextAutoGenerateTextMcpProtocolWidgets.so.1 -> libKF6TextAutoGenerateTextMcpProtocolWidgets.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextAutoGenerateTextMcpProtocolWidgets.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextAutoGenerateTextMcpProtocolWidgets.so.1 -> libKF6TextAutoGenerateTextMcpProtocolWidgets.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextAutoGenerateTextMcpProtocolWidgets.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libKF6TextCustomEditor.so -> libKF6TextCustomEditor.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextCustomEditor.so.1 -> libKF6TextCustomEditor.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextCustomEditor.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextCustomEditor.so.1 -> libKF6TextCustomEditor.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextCustomEditor.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libKF6TextEditTextToSpeech.so -> libKF6TextEditTextToSpeech.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextEditTextToSpeech.so.1 -> libKF6TextEditTextToSpeech.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextEditTextToSpeech.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextEditTextToSpeech.so.1 -> libKF6TextEditTextToSpeech.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextEditTextToSpeech.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libKF6TextEmoticonsCore.so -> libKF6TextEmoticonsCore.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextEmoticonsCore.so.1 -> libKF6TextEmoticonsCore.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextEmoticonsCore.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextEmoticonsCore.so.1 -> libKF6TextEmoticonsCore.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextEmoticonsCore.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libKF6TextEmoticonsWidgets.so -> libKF6TextEmoticonsWidgets.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextEmoticonsWidgets.so.1 -> libKF6TextEmoticonsWidgets.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextEmoticonsWidgets.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextEmoticonsWidgets.so.1 -> libKF6TextEmoticonsWidgets.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextEmoticonsWidgets.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libKF6TextGrammarCheck.so -> libKF6TextGrammarCheck.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextGrammarCheck.so.1 -> libKF6TextGrammarCheck.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextGrammarCheck.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextGrammarCheck.so.1 -> libKF6TextGrammarCheck.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextGrammarCheck.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libKF6TextSpeechToText.so -> libKF6TextSpeechToText.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextSpeechToText.so.1 -> libKF6TextSpeechToText.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextSpeechToText.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextSpeechToText.so.1 -> libKF6TextSpeechToText.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextSpeechToText.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libKF6TextTranslator.so -> libKF6TextTranslator.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextTranslator.so.1 -> libKF6TextTranslator.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextTranslator.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextTranslator.so.1 -> libKF6TextTranslator.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextTranslator.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libKF6TextUtils.so -> libKF6TextUtils.so.1
-lrwxrwxrwx root/root    usr/lib/libKF6TextUtils.so.1 -> libKF6TextUtils.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libKF6TextUtils.so.2.3.0
-lrwxrwxrwx root/root    usr/lib/libkokoroinstalltexttospeech.so.1 -> libkokoroinstalltexttospeech.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libkokoroinstalltexttospeech.so.2.3.0
-lrwxrwxrwx root/root    usr/lib/libkokorotexttospeech.so.1 -> libkokorotexttospeech.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libkokorotexttospeech.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libKF6TextUtils.so.1 -> libKF6TextUtils.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libKF6TextUtils.so.2.3.1
+lrwxrwxrwx root/root    usr/lib/libkokoroinstalltexttospeech.so.1 -> libkokoroinstalltexttospeech.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libkokoroinstalltexttospeech.so.2.3.1
+lrwxrwxrwx root/root    usr/lib/libkokorotexttospeech.so.1 -> libkokorotexttospeech.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libkokorotexttospeech.so.2.3.1
 -rwxr-xr-x root/root    usr/lib/libmcpprotocolclientplugin.so.0
 -rwxr-xr-x root/root    usr/lib/libmcpprotocolserverplugin.so.0
-lrwxrwxrwx root/root    usr/lib/libspeechtotextwhisper.so.1 -> libspeechtotextwhisper.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libspeechtotextwhisper.so.2.3.0
-lrwxrwxrwx root/root    usr/lib/libspeechtotextwhisperinstall.so.1 -> libspeechtotextwhisperinstall.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libspeechtotextwhisperinstall.so.2.3.0
-lrwxrwxrwx root/root    usr/lib/libtextautogenerategenericnetwork.so.1 -> libtextautogenerategenericnetwork.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libtextautogenerategenericnetwork.so.2.3.0
-lrwxrwxrwx root/root    usr/lib/libtextautogeneratellamacpp.so.1 -> libtextautogeneratellamacpp.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libtextautogeneratellamacpp.so.2.3.0
-lrwxrwxrwx root/root    usr/lib/libtextautogeneratelmstudio.so.1 -> libtextautogeneratelmstudio.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libtextautogeneratelmstudio.so.2.3.0
-lrwxrwxrwx root/root    usr/lib/libtextautogenerateollama.so.1 -> libtextautogenerateollama.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libtextautogenerateollama.so.2.3.0
-lrwxrwxrwx root/root    usr/lib/libtextautogenerateollamacloud.so.1 -> libtextautogenerateollamacloud.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libtextautogenerateollamacloud.so.2.3.0
-lrwxrwxrwx root/root    usr/lib/libtextautogenerateollamacommon.so.1 -> libtextautogenerateollamacommon.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libtextautogenerateollamacommon.so.2.3.0
-lrwxrwxrwx root/root    usr/lib/libtextautogenerateollamaonline.so.1 -> libtextautogenerateollamaonline.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libtextautogenerateollamaonline.so.2.3.0
-lrwxrwxrwx root/root    usr/lib/libtextautogenerateplugincommon.so.1 -> libtextautogenerateplugincommon.so.2.3.0
--rwxr-xr-x root/root    usr/lib/libtextautogenerateplugincommon.so.2.3.0
+lrwxrwxrwx root/root    usr/lib/libspeechtotextwhisper.so.1 -> libspeechtotextwhisper.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libspeechtotextwhisper.so.2.3.1
+lrwxrwxrwx root/root    usr/lib/libspeechtotextwhisperinstall.so.1 -> libspeechtotextwhisperinstall.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libspeechtotextwhisperinstall.so.2.3.1
+lrwxrwxrwx root/root    usr/lib/libtextautogenerategenericnetwork.so.1 -> libtextautogenerategenericnetwork.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libtextautogenerategenericnetwork.so.2.3.1
+lrwxrwxrwx root/root    usr/lib/libtextautogeneratellamacpp.so.1 -> libtextautogeneratellamacpp.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libtextautogeneratellamacpp.so.2.3.1
+lrwxrwxrwx root/root    usr/lib/libtextautogeneratelmstudio.so.1 -> libtextautogeneratelmstudio.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libtextautogeneratelmstudio.so.2.3.1
+lrwxrwxrwx root/root    usr/lib/libtextautogenerateollama.so.1 -> libtextautogenerateollama.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libtextautogenerateollama.so.2.3.1
+lrwxrwxrwx root/root    usr/lib/libtextautogenerateollamacloud.so.1 -> libtextautogenerateollamacloud.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libtextautogenerateollamacloud.so.2.3.1
+lrwxrwxrwx root/root    usr/lib/libtextautogenerateollamacommon.so.1 -> libtextautogenerateollamacommon.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libtextautogenerateollamacommon.so.2.3.1
+lrwxrwxrwx root/root    usr/lib/libtextautogenerateollamaonline.so.1 -> libtextautogenerateollamaonline.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libtextautogenerateollamaonline.so.2.3.1
+lrwxrwxrwx root/root    usr/lib/libtextautogenerateplugincommon.so.1 -> libtextautogenerateplugincommon.so.2.3.1
+-rwxr-xr-x root/root    usr/lib/libtextautogenerateplugincommon.so.2.3.1
 lrwxrwxrwx root/root    usr/lib/libtextutils-cmark-rc-copy.so -> libtextutils-cmark-rc-copy.so.0
 lrwxrwxrwx root/root    usr/lib/libtextutils-cmark-rc-copy.so.0 -> libtextutils-cmark-rc-copy.so.0.31.0
 -rwxr-xr-x root/root    usr/lib/libtextutils-cmark-rc-copy.so.0.31.0
 drwxr-xr-x root/root    usr/lib/qt6/
 drwxr-xr-x root/root    usr/lib/qt6/plugins/
-drwxr-xr-x root/root    usr/lib/qt6/plugins/autogeneratetext/
-drwxr-xr-x root/root    usr/lib/qt6/plugins/autogeneratetext/toolplugins/
--rwxr-xr-x root/root    usr/lib/qt6/plugins/autogeneratetext/toolplugins/textautogeneratetext_exampletoolplugin.so
 drwxr-xr-x root/root    usr/lib/qt6/plugins/designer/
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/designer/textcustomeditor.so
 -rwxr-xr-x root/root    usr/lib/qt6/plugins/designer/texttranslatorwidgets6.so
@@ -1045,6 +1042,7 @@ drwxr-xr-x root/root    usr/share/locale/cs/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/libtextaddonswidgets.mo
 -rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/libtextautocorrection.mo
 -rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/libtextautogeneratetext.mo
+-rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/libtextautogeneratetextmcpprotocol.mo
 -rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/libtextcustomeditor.mo
 -rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/libtextedittexttospeech.mo
 -rw-r--r-- root/root    usr/share/locale/cs/LC_MESSAGES/libtextemoticons.mo
