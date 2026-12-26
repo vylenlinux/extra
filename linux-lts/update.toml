@@ -1,9 +1,0 @@
-name = "linux-lts"
-provider = "ftp"
-
-[ftp]
-url = "https://www.kernel.org/pub/linux/kernel/v6.x/"
-filename = "linux-%(version).tar.xz"
-
-[version.filter]
-exclude = ['^6\.19.*$']
