@@ -6,22 +6,12 @@ homepage="https://www.freedesktop.org/wiki/Software/fontconfig/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=fontconfig
-version=2.18.4
+version=2.19.0
 release=1
 source="https://gitlab.freedesktop.org/${name}/${name}/-/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
-    # shellcheck disable=SC2164
-    cd "${name}-${version}"
-    ./autogen.sh
-
-    ./configure \
-        --prefix=/usr \
-        --sysconfdir=/etc \
-        --localstatedir=/var \
-        --disable-docs \
-        --with-default-fonts=/usr/share/fonts
-
-    make
-    make DESTDIR="${PKG}" install
+    vylen-meson "${name}-${version}" build
+    meson compile -C build
+    DESTDIR="${PKG}" meson install --no-rebuild -C build
 }

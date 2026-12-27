@@ -31,6 +31,7 @@ drwxr-xr-x root/root    usr/bin/
 -rwxr-xr-x root/root    usr/bin/fc-cache
 -rwxr-xr-x root/root    usr/bin/fc-cat
 -rwxr-xr-x root/root    usr/bin/fc-conflist
+-rwxr-xr-x root/root    usr/bin/fc-genconf
 -rwxr-xr-x root/root    usr/bin/fc-list
 -rwxr-xr-x root/root    usr/bin/fc-match
 -rwxr-xr-x root/root    usr/bin/fc-pattern
@@ -43,9 +44,9 @@ drwxr-xr-x root/root    usr/include/fontconfig/
 -rw-r--r-- root/root    usr/include/fontconfig/fcprivate.h
 -rw-r--r-- root/root    usr/include/fontconfig/fontconfig.h
 drwxr-xr-x root/root    usr/lib/
-lrwxrwxrwx root/root    usr/lib/libfontconfig.so -> libfontconfig.so.1.16.1
-lrwxrwxrwx root/root    usr/lib/libfontconfig.so.1 -> libfontconfig.so.1.16.1
--rwxr-xr-x root/root    usr/lib/libfontconfig.so.1.16.1
+lrwxrwxrwx root/root    usr/lib/libfontconfig.so -> libfontconfig.so.1
+lrwxrwxrwx root/root    usr/lib/libfontconfig.so.1 -> libfontconfig.so.1.18.0
+-rwxr-xr-x root/root    usr/lib/libfontconfig.so.1.18.0
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/fontconfig.pc
 drwxr-xr-x root/root    usr/share/
