@@ -2,8 +2,11 @@ name = "ibus"
 provider = "github"
 
 [source]
-owner = "ibus"
-repo = "ibus"
+owner = "%(name)"
+repo = "%(name)"
 
 [version.filter]
-exclude = ['^20080901$']
+exclude = [
+    '^20080901$',
+    '.*-alpha.*'
+]
