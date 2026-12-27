@@ -11,7 +11,7 @@ release=1
 
 _version="$(printf "%s" "${version}" | sed 's/\./_/g')"
 source="${name}-${version}.tar.gz::https://github.com/weidai11/cryptopp/archive/CRYPTOPP_${_version}.tar.gz"
-        
+
 build() {
     # shellcheck disable=SC2164
     cd "cryptopp-CRYPTOPP_${_version}"
