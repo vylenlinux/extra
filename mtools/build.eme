@@ -6,7 +6,7 @@ homepage="https://www.gnu.org/software/mtools/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=mtools
-version=4.0.50
+version=4.0.51
 release=1
 source="https://ftp.gnu.org/gnu/${name}/${name}-${version}.tar.bz2"
 
@@ -17,6 +17,7 @@ build() {
     ./configure \
         --prefix=/usr \
         --sysconfdir=/etc \
+        \
         --disable-floppyd
 
     make
