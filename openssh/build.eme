@@ -6,7 +6,7 @@ homepage="https://www.openssh.com/portable.html"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=openssh
-version=10.6p2
+version=10.7p1
 release=1
 backup="etc/ssh/sshd_config"
 source="https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/${name}-${version}.tar.gz"
@@ -20,8 +20,9 @@ build() {
         --sbindir=/usr/bin \
         --sysconfdir=/etc/ssh \
         --libexecdir="/usr/lib/${name}" \
-        --with-md5-passwords \
+        \
         --with-privsep-path=/var/lib/sshd \
+        \
         --without-zlib-version-check
 
     make
