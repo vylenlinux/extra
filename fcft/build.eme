@@ -6,7 +6,7 @@ homepage="https://codeberg.org/dnkl/fcft"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=fcft
-version=3.4.0
+version=3.4.1
 release=1
 source="${name}-${version}.tar.gz::https://codeberg.org/dnkl/${name}/archive/${version}.tar.gz"
 
