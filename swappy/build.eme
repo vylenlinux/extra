@@ -6,15 +6,11 @@ homepage="https://github.com/jtheoof/swappy"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=swappy
-version=1.8.0
+version=1.9.0
 release=1
-
-source="https://github.com/jtheoof/${name}/releases/download/v${version}/${name}-${version}.tar.gz
-    no-git-version.patch"
+source="https://github.com/jtheoof/${name}/releases/download/v${version}/${name}-${version}.tar.gz"
 
 build() {
-    patch -d "${name}-${version}" -i "${SRC}/no-git-version.patch"
-
     vylen-meson "${name}-${version}" build
     meson compile -C build
     DESTDIR="${PKG}" meson install --no-rebuild -C build
