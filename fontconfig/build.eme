@@ -11,7 +11,7 @@ release=1
 source="https://gitlab.freedesktop.org/${name}/${name}/-/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
-    vylen-meson "${name}-${version}" build
+    vylen-meson "${name}-${version}" build -Ddoc=disabled
     meson compile -C build
     DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
