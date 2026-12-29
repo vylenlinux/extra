@@ -6,9 +6,9 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 homepage="https://github.com/axboe/liburing"
 
 name=liburing
-version=2.15
+version=2.16
 release=1
-source="https://github.com/axboe/${name}/archive/refs/tags/${name}-${version}.tar.gz"
+source="https://github.com/axboe/${name}/archive/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
@@ -20,4 +20,6 @@ build() {
 
     make
     make DESTDIR="${PKG}" install
+
+    rm "${PKG}/usr/lib"/*.a
 }
