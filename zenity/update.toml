@@ -5,4 +5,7 @@ provider = "gnome"
 package = "%(name)"
 
 [version.filter]
-exclude = ['.*\.beta$']
+exclude = [
+    '.*\.beta$',
+    '.*\.rc'
+]
