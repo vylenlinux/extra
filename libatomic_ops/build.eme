@@ -6,7 +6,7 @@ homepage="https://github.com/ivmai/libatomic_ops"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libatomic_ops
-version=7.10.0
+version=7.10.2
 release=1
 source="https://github.com/bdwgc/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
@@ -17,7 +17,9 @@ build() {
 
     ./configure \
         --prefix=/usr \
+        \
         --enable-shared \
+        \
         --disable-static
 
     make
