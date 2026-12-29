@@ -6,17 +6,13 @@ homepage="https://www.nongnu.org/libunwind/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libunwind
-version=1.8.3
-release=2
-
-source="https://github.com/${name}/${name}/releases/download/v${version}/${name}-${version}.tar.gz
-    https://github.com/libunwind/libunwind/commit/457612f470f8c0e718cdf7f14ef1ecb583f3b3a6.patch"
+version=1.10.0
+release=1
+source="https://github.com/${name}/${name}/releases/download/v${version}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
-
-    patch -Np1 -i "${SRC}/457612f470f8c0e718cdf7f14ef1ecb583f3b3a6.patch"
     autoreconf -fi
 
     ./configure \

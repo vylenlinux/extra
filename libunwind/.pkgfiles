@@ -8,9 +8,9 @@ drwxr-xr-x root/root    usr/include/
 -rw-r--r-- root/root    usr/include/libunwind.h
 -rw-r--r-- root/root    usr/include/unwind.h
 drwxr-xr-x root/root    usr/lib/
-lrwxrwxrwx root/root    usr/lib/libunwind-coredump.so -> libunwind-coredump.so.0.0.0
-lrwxrwxrwx root/root    usr/lib/libunwind-coredump.so.0 -> libunwind-coredump.so.0.0.0
--rwxr-xr-x root/root    usr/lib/libunwind-coredump.so.0.0.0
+lrwxrwxrwx root/root    usr/lib/libunwind-coredump.so -> libunwind-coredump.so.0.1.0
+lrwxrwxrwx root/root    usr/lib/libunwind-coredump.so.0 -> libunwind-coredump.so.0.1.0
+-rwxr-xr-x root/root    usr/lib/libunwind-coredump.so.0.1.0
 lrwxrwxrwx root/root    usr/lib/libunwind-generic.so -> libunwind-x86_64.so
 lrwxrwxrwx root/root    usr/lib/libunwind-ptrace.so -> libunwind-ptrace.so.0.0.0
 lrwxrwxrwx root/root    usr/lib/libunwind-ptrace.so.0 -> libunwind-ptrace.so.0.0.0
@@ -18,18 +18,19 @@ lrwxrwxrwx root/root    usr/lib/libunwind-ptrace.so.0 -> libunwind-ptrace.so.0.0
 lrwxrwxrwx root/root    usr/lib/libunwind-setjmp.so -> libunwind-setjmp.so.0.0.0
 lrwxrwxrwx root/root    usr/lib/libunwind-setjmp.so.0 -> libunwind-setjmp.so.0.0.0
 -rwxr-xr-x root/root    usr/lib/libunwind-setjmp.so.0.0.0
-lrwxrwxrwx root/root    usr/lib/libunwind-x86_64.so -> libunwind-x86_64.so.8.2.0
-lrwxrwxrwx root/root    usr/lib/libunwind-x86_64.so.8 -> libunwind-x86_64.so.8.2.0
--rwxr-xr-x root/root    usr/lib/libunwind-x86_64.so.8.2.0
-lrwxrwxrwx root/root    usr/lib/libunwind.so -> libunwind.so.8.2.0
-lrwxrwxrwx root/root    usr/lib/libunwind.so.8 -> libunwind.so.8.2.0
--rwxr-xr-x root/root    usr/lib/libunwind.so.8.2.0
+lrwxrwxrwx root/root    usr/lib/libunwind-x86_64.so -> libunwind-x86_64.so.11.0.0
+lrwxrwxrwx root/root    usr/lib/libunwind-x86_64.so.11 -> libunwind-x86_64.so.11.0.0
+-rwxr-xr-x root/root    usr/lib/libunwind-x86_64.so.11.0.0
+lrwxrwxrwx root/root    usr/lib/libunwind.so -> libunwind.so.11.0.0
+lrwxrwxrwx root/root    usr/lib/libunwind.so.11 -> libunwind.so.11.0.0
+-rwxr-xr-x root/root    usr/lib/libunwind.so.11.0.0
 drwxr-xr-x root/root    usr/lib/libunwind/
 -rwxr-xr-x root/root    usr/lib/libunwind/Gperf-simple
 -rwxr-xr-x root/root    usr/lib/libunwind/Gperf-trace
 -rwxr-xr-x root/root    usr/lib/libunwind/Gtest-bt
 -rwxr-xr-x root/root    usr/lib/libunwind/Gtest-concurrent
 -rwxr-xr-x root/root    usr/lib/libunwind/Gtest-exc
+-rwxr-xr-x root/root    usr/lib/libunwind/Gtest-get_proc_name
 -rwxr-xr-x root/root    usr/lib/libunwind/Gtest-init
 -rwxr-xr-x root/root    usr/lib/libunwind/Gtest-resume-sig
 -rwxr-xr-x root/root    usr/lib/libunwind/Gtest-resume-sig-rt
@@ -41,15 +42,18 @@ drwxr-xr-x root/root    usr/lib/libunwind/
 -rwxr-xr-x root/root    usr/lib/libunwind/Lrs-race
 -rwxr-xr-x root/root    usr/lib/libunwind/Ltest-bt
 -rwxr-xr-x root/root    usr/lib/libunwind/Ltest-concurrent
+-rwxr-xr-x root/root    usr/lib/libunwind/Ltest-cxx-exceptions
 -rwxr-xr-x root/root    usr/lib/libunwind/Ltest-exc
 -rwxr-xr-x root/root    usr/lib/libunwind/Ltest-init
 -rwxr-xr-x root/root    usr/lib/libunwind/Ltest-init-local-signal
 -rwxr-xr-x root/root    usr/lib/libunwind/Ltest-mem-validate
+-rwxr-xr-x root/root    usr/lib/libunwind/Ltest-mem-validate-fd-leak
 -rwxr-xr-x root/root    usr/lib/libunwind/Ltest-nocalloc
 -rwxr-xr-x root/root    usr/lib/libunwind/Ltest-nomalloc
 -rwxr-xr-x root/root    usr/lib/libunwind/Ltest-resume-sig
 -rwxr-xr-x root/root    usr/lib/libunwind/Ltest-resume-sig-rt
 -rwxr-xr-x root/root    usr/lib/libunwind/Ltest-sig-context
+-rwxr-xr-x root/root    usr/lib/libunwind/Ltest-sig-first-insn
 -rwxr-xr-x root/root    usr/lib/libunwind/Ltest-trace
 -rwxr-xr-x root/root    usr/lib/libunwind/Ltest-varargs
 -rwxr-xr-x root/root    usr/lib/libunwind/Lx64-test-dwarf-expressions
@@ -57,14 +61,26 @@ drwxr-xr-x root/root    usr/lib/libunwind/
 -rwxr-xr-x root/root    usr/lib/libunwind/crasher
 -rwxr-xr-x root/root    usr/lib/libunwind/forker
 -rwxr-xr-x root/root    usr/lib/libunwind/mapper
+-rwxr-xr-x root/root    usr/lib/libunwind/ptrace-tracee
 -rwxr-xr-x root/root    usr/lib/libunwind/run-coredump-unwind
 -rwxr-xr-x root/root    usr/lib/libunwind/run-coredump-unwind-mdi
+-rwxr-xr-x root/root    usr/lib/libunwind/run-debuglink
 -rwxr-xr-x root/root    usr/lib/libunwind/run-ptrace-mapper
 -rwxr-xr-x root/root    usr/lib/libunwind/run-ptrace-misc
 -rwxr-xr-x root/root    usr/lib/libunwind/test-async-sig
 -rwxr-xr-x root/root    usr/lib/libunwind/test-coredump-unwind
+-rwxr-xr-x root/root    usr/lib/libunwind/test-debuglink
+-rwxr-xr-x root/root    usr/lib/libunwind/test-dwarf-encoded-pointer
+-rwxr-xr-x root/root    usr/lib/libunwind/test-dwarf-leb128
+-rwxr-xr-x root/root    usr/lib/libunwind/test-eh-frame-hdr-sdata8
+-rwxr-xr-x root/root    usr/lib/libunwind/test-elf64-dynamic-symtab
+-rwxr-xr-x root/root    usr/lib/libunwind/test-elf64-find-section
+-rwxr-xr-x root/root    usr/lib/libunwind/test-elf64-gnu-hash
 -rwxr-xr-x root/root    usr/lib/libunwind/test-flush-cache
+-rwxr-xr-x root/root    usr/lib/libunwind/test-getcontext-gp
 -rwxr-xr-x root/root    usr/lib/libunwind/test-init-remote
+-rwxr-xr-x root/root    usr/lib/libunwind/test-iterate-phdr-cache-null
+-rwxr-xr-x root/root    usr/lib/libunwind/test-iterate-phdr-reentry
 -rwxr-xr-x root/root    usr/lib/libunwind/test-mem
 -rwxr-xr-x root/root    usr/lib/libunwind/test-proc-info
 -rwxr-xr-x root/root    usr/lib/libunwind/test-ptrace
@@ -74,6 +90,7 @@ drwxr-xr-x root/root    usr/lib/libunwind/
 -rwxr-xr-x root/root    usr/lib/libunwind/test-setjmp
 -rwxr-xr-x root/root    usr/lib/libunwind/test-static-link
 -rwxr-xr-x root/root    usr/lib/libunwind/test-strerror
+-rwxr-xr-x root/root    usr/lib/libunwind/x64-test-rbp-fallback
 -rwxr-xr-x root/root    usr/lib/libunwind/x64-unwind-badjmp-signal-frame
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/libunwind-coredump.pc
@@ -81,3 +98,46 @@ drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/libunwind-ptrace.pc
 -rw-r--r-- root/root    usr/lib/pkgconfig/libunwind-setjmp.pc
 -rw-r--r-- root/root    usr/lib/pkgconfig/libunwind.pc
+drwxr-xr-x root/root    usr/share/
+drwxr-xr-x root/root    usr/share/man/
+drwxr-xr-x root/root    usr/share/man/man3/
+-rw-r--r-- root/root    usr/share/man/man3/_U_dyn_cancel.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/_U_dyn_register.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/libunwind-coredump.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/libunwind-dynamic.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/libunwind-ia64.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/libunwind-nto.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/libunwind-ptrace.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/libunwind-setjmp.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/libunwind.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_apply_reg_state.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_backtrace.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_create_addr_space.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_destroy_addr_space.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_flush_cache.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_get_accessors.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_get_elf_filename.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_get_elf_filename_by_ip.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_get_fpreg.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_get_proc_info.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_get_proc_info_by_ip.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_get_proc_info_in_range.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_get_proc_name.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_get_proc_name_by_ip.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_get_reg.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_getcontext.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_init_local.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_init_local2.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_init_remote.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_is_fpreg.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_is_signal_frame.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_reg_states_iterate.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_regname.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_resume.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_set_cache_size.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_set_caching_policy.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_set_fpreg.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_set_iterate_phdr_function.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_set_reg.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_step.3.gz
+-rw-r--r-- root/root    usr/share/man/man3/unw_strerror.3.gz
