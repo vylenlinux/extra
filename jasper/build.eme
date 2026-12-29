@@ -6,7 +6,7 @@ homepage="https://www.ece.uvic.ca/~frodo/jasper/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=jasper
-version=4.3.0
+version=4.3.1
 release=1
 source="https://github.com/${name}-software/${name}/releases/download/version-${version}/${name}-${version}.tar.gz"
 

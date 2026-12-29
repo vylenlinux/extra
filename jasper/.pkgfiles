@@ -31,8 +31,8 @@ drwxr-xr-x root/root    usr/include/jasper/
 -rw-r--r-- root/root    usr/include/jasper/jasper.h
 drwxr-xr-x root/root    usr/lib/
 lrwxrwxrwx root/root    usr/lib/libjasper.so -> libjasper.so.8
-lrwxrwxrwx root/root    usr/lib/libjasper.so.8 -> libjasper.so.8.0.0
--rwxr-xr-x root/root    usr/lib/libjasper.so.8.0.0
+lrwxrwxrwx root/root    usr/lib/libjasper.so.8 -> libjasper.so.8.0.1
+-rwxr-xr-x root/root    usr/lib/libjasper.so.8.0.1
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/jasper.pc
 drwxr-xr-x root/root    usr/share/
