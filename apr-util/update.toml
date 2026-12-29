@@ -2,5 +2,5 @@ name = "apr-util"
 provider = "ftp"
 
 [ftp]
-url = "https://archive.apache.org/dist/apr/"
+url = "https://downloads.apache.org/apr/"
 filename = "%(name)-%(version).tar.gz"
