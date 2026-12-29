@@ -2,5 +2,5 @@ name = "apr"
 provider = "ftp"
 
 [ftp]
-url = "https://archive.apache.org/dist/%(name)/"
+url = "https://downloads.apache.org/%(name)/"
 filename = "%(name)-%(version).tar.bz2"
