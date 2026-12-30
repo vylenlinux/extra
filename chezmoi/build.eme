@@ -6,9 +6,9 @@ homepage="https://www.chezmoi.io/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=chezmoi
-version=2.75.0
+version=2.75.1
 release=1
-source="${name}-${version}.tar.gz::https://github.com/twpayne/${name}/archive/v${version}.tar.gz"
+source="https://github.com/twpayne/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
@@ -19,10 +19,10 @@ build() {
         -buildmode=pie \
         -mod=readonly \
         -tags noupgrade \
+        \
         -ldflags "-compressdwarf=false \
             -X github.com/twpayne/${name}/cmd.DocsDir=/usr/share/doc/${name} \
             -X main.version=${version} \
-            -X main.date=$(date -u +'%Y-%m-%dT%H:%M:%SZ' --date=@${SOURCE_DATE_EPOCH}) \
             -extldflags \"${LDFLAGS}\"" .
 
     install -Dm755 "${name}" -t "${PKG}/usr/bin/"
