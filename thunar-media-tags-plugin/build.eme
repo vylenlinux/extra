@@ -6,7 +6,7 @@ homepage="https://docs.xfce.org/xfce/thunar/media-tags"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=thunar-media-tags-plugin
-version=0.6.0
+version=0.7.0
 release=1
 source="${name}-${version}.tar.gz::https://gitlab.xfce.org/thunar-plugins/${name}/-/archive/${name}-${version}/${name}-${name}-${version}.tar.gz"
 
