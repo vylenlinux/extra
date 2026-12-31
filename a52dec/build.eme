@@ -6,7 +6,7 @@ homepage="https://git.adelielinux.org/community/a52dec/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=a52dec
-version=0.8.0
+version=0.8.1
 release=1
 source="https://distfiles.adelielinux.org/source/${name}/${name}-${version}.tar.gz"
 
@@ -16,8 +16,9 @@ build() {
 
     ./configure \
         --prefix=/usr \
-        --mandir=/usr/share/man \
+        \
         --enable-shared \
+        \
         --disable-static
 
     make
