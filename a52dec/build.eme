@@ -24,5 +24,5 @@ build() {
     make
     make DESTDIR="${PKG}" install
 
-    mv liba52/a52_internal.h "${PKG}/usr/include/${name}"
+    mv liba52/a52_internal.h -t "${PKG}/usr/include/${name}/"
 }
