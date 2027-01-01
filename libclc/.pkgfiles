@@ -1,7 +1,4 @@
 drwxr-xr-x root/root    usr/
-drwxr-xr-x root/root    usr/lib/
-drwxr-xr-x root/root    usr/lib/pkgconfig/
--rw-r--r-- root/root    usr/lib/pkgconfig/libclc.pc
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/clc/
 drwxr-xr-x root/root    usr/share/clc/amdgcn-amd-amdhsa-llvm/
@@ -19,3 +16,5 @@ drwxr-xr-x root/root    usr/share/clc/spirv64-unknown-unknown/
 drwxr-xr-x root/root    usr/share/clc/spirv64-unknown-vulkan/
 -rw-r--r-- root/root    usr/share/clc/spirv64-unknown-vulkan/libclc.a
 -rw-r--r-- root/root    usr/share/clc/spirv64-unknown-vulkan/libclc.bc
+drwxr-xr-x root/root    usr/share/pkgconfig/
+-rw-r--r-- root/root    usr/share/pkgconfig/libclc.pc
