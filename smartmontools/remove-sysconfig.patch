@@ -1,6 +1,6 @@
-diff '--color=auto' -ruN a/smartd.service.in b/smartd.service.in
---- a/smartd.service.in	2025-01-24 15:28:39.000000000 +0100
-+++ b/smartd.service.in	2026-10-14 13:39:54.065000000 +0200
+diff '--color=auto' -ruN a/src/smartd.service.in b/src/smartd.service.in
+--- a/src/smartd.service.in	2025-01-24 15:28:39.000000000 +0100
++++ b/src/smartd.service.in	2026-10-14 13:39:54.065000000 +0200
 @@ -9,7 +9,6 @@
  [Service]
  Type=notify

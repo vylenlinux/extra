@@ -1,5 +1,6 @@
 name = "smartmontools"
-provider = "repology"
+provider = "github"
 
 [source]
-package = "smartmontools"
+owner = "%(name)"
+repo = "%(name)"

@@ -5,7 +5,33 @@ drwxr-xr-x root/root    usr/bin/
 -rwxr-xr-x root/root    usr/bin/smartctl
 -rwxr-xr-x root/root    usr/bin/smartd
 -rwxr-xr-x root/root    usr/bin/update-smart-drivedb
+drwxr-xr-x root/root    usr/include/
+drwxr-xr-x root/root    usr/include/smartmon/
+-rw-r--r-- root/root    usr/include/smartmon/ata.h
+-rw-r--r-- root/root    usr/include/smartmon/atacmds.h
+-rw-r--r-- root/root    usr/include/smartmon/byteorder.h
+-rw-r--r-- root/root    usr/include/smartmon/dev_interface.h
+-rw-r--r-- root/root    usr/include/smartmon/farmcmds.h
+-rw-r--r-- root/root    usr/include/smartmon/hexdump.h
+-rw-r--r-- root/root    usr/include/smartmon/json.h
+-rw-r--r-- root/root    usr/include/smartmon/knowndrives.h
+-rw-r--r-- root/root    usr/include/smartmon/nvme.h
+-rw-r--r-- root/root    usr/include/smartmon/nvmecmds.h
+-rw-r--r-- root/root    usr/include/smartmon/scsicmds.h
+-rw-r--r-- root/root    usr/include/smartmon/sg_unaligned.h
+-rw-r--r-- root/root    usr/include/smartmon/smartmon_config.h
+-rw-r--r-- root/root    usr/include/smartmon/smartmon_defs.h
+-rw-r--r-- root/root    usr/include/smartmon/utility.h
+-rw-r--r-- root/root    usr/include/smartmon/version.h
 drwxr-xr-x root/root    usr/lib/
+lrwxrwxrwx root/root    usr/lib/libsmartmon.so -> libsmartmon.so.0.0.0
+lrwxrwxrwx root/root    usr/lib/libsmartmon.so.0 -> libsmartmon.so.0.0.0
+-rwxr-xr-x root/root    usr/lib/libsmartmon.so.0.0.0
+drwxr-xr-x root/root    usr/lib/smartmontools/
+drwxr-xr-x root/root    usr/lib/smartmontools/examples/
+-rwxr-xr-x root/root    usr/lib/smartmontools/examples/ata-standby
+-rwxr-xr-x root/root    usr/lib/smartmontools/examples/hexdump
+-rwxr-xr-x root/root    usr/lib/smartmontools/examples/lsdisk
 drwxr-xr-x root/root    usr/lib/systemd/
 drwxr-xr-x root/root    usr/lib/systemd/system/
 -rw-r--r-- root/root    usr/lib/systemd/system/smartd.service
