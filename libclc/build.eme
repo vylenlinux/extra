@@ -7,10 +7,8 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libclc
 version=23.1.8
-release=1
-
-source="llvm-${version}.tar.xz::https://github.com/llvm/llvm-project/releases/download/llvmorg-${version}/llvm-project-${version}.src.tar.xz
-    ${name}.pc"
+release=2
+source="llvm-${version}.tar.xz::https://github.com/llvm/llvm-project/releases/download/llvmorg-${version}/llvm-project-${version}.src.tar.xz"
 
 build() {
     export CC=clang
@@ -42,5 +40,5 @@ build() {
         DESTDIR="${PKG}" cmake --install "build/${variant}"
     done
 
-    install -Dm644 "${name}.pc" -t "${PKG}/usr/share/pkgconfig/"
+    do_pkgconfig "${name}"
 }
