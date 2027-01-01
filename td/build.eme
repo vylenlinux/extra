@@ -7,9 +7,9 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=td
 version=1.8.73
-release=1
+release=2
 
-commit=61f2c63ee8aa0020f00d1d937b3eefb47a466767
+commit=ee3379b451a1abcbaec374481991b5edcb3e412f
 
 source="https://github.com/tdlib/${name}/archive/${commit}/${name}-${commit}.tar.gz
     tde2e-shared.patch"
