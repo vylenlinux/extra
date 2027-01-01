@@ -6,7 +6,7 @@ homepage="https://github.com/shibukawa/imagesize_py/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-imagesize
-version=2.0.2
+version=2.0.3
 release=1
 source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/i/imagesize/imagesize-${version}.tar.gz"
 
