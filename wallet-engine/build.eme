@@ -7,9 +7,9 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wallet-engine
 version=0.0.7
-release=2
+release=3
 
-source="${name}-${version}.tar.gz::https://github.com/i582/${name}/archive/refs/tags/v${version}.tar.gz
+source="https://github.com/i582/${name}/archive/v${version}/${name}-${version}.tar.gz
     https://github.com/desktop-app/patches/raw/refs/heads/master/${name}.patch"
 
 build() {
