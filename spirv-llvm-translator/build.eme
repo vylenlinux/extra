@@ -6,7 +6,7 @@ homepage="https://www.khronos.org/spirv/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=spirv-llvm-translator
-version=23.1.4
+version=23.1.5
 release=1
 
 source="https://github.com/KhronosGroup/${name}/archive/v${version}/${name}-${version}.tar.gz
@@ -18,17 +18,24 @@ build() {
     cmake -S "SPIRV-LLVM-Translator-${version}" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
+        \
         -DCMAKE_POSITION_INDEPENDENT_CODE=ON \
         -DCMAKE_SKIP_RPATH=ON \
-        -DLLVM_BUILD_TOOLS=ON \
+        \
         -DCCACHE_ALLOWED=OFF \
+        \
+        -DLLVM_BUILD_TOOLS=ON \
         -DLLVM_DIR=/usr/lib/cmake/llvm \
         -DLLVM_SPIRV_BUILD_EXTERNAL=YES \
         -DLLVM_EXTERNAL_SPIRV_HEADERS_SOURCE_DIR=/usr/include/spirv \
+        \
         -DFETCHCONTENT_FULLY_DISCONNECTED=ON \
+        \
         -Wno-author
 
     cmake --build build
