@@ -1,7 +1,6 @@
 drwxr-xr-x root/root    usr/
 drwxr-xr-x root/root    usr/include/
 drwxr-xr-x root/root    usr/include/glm/
--rw-r--r-- root/root    usr/include/glm/CMakeLists.txt
 -rw-r--r-- root/root    usr/include/glm/common.hpp
 drwxr-xr-x root/root    usr/include/glm/detail/
 -rw-r--r-- root/root    usr/include/glm/detail/_features.hpp
@@ -444,6 +443,3 @@ drwxr-xr-x root/root    usr/lib/cmake/
 drwxr-xr-x root/root    usr/lib/cmake/glm/
 -rw-r--r-- root/root    usr/lib/cmake/glm/glmConfig.cmake
 -rw-r--r-- root/root    usr/lib/cmake/glm/glmConfigVersion.cmake
--rw-r--r-- root/root    usr/lib/cmake/glm/glmTargets.cmake
-drwxr-xr-x root/root    usr/lib/pkgconfig/
--rw-r--r-- root/root    usr/lib/pkgconfig/glm.pc
