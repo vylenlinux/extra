@@ -6,7 +6,7 @@ homepage="https://github.com/fontforge/libspiro"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libspiro
-version=20261208
+version=20261231
 release=1
 source="https://github.com/fontforge/${name}/archive/${version}/${name}-${version}.tar.gz"
 
