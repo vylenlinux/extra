@@ -134,6 +134,7 @@ drwxr-xr-x root/root    usr/lib/deadbeef/data68/Replay/
 -rwxr-xr-x root/root    usr/lib/deadbeef/dca.so
 -rwxr-xr-x root/root    usr/lib/deadbeef/ddb_dsp_libretro.so
 -rwxr-xr-x root/root    usr/lib/deadbeef/ddb_gui_GTK3.so
+-rwxr-xr-x root/root    usr/lib/deadbeef/ddb_gui_cocoaui_GTK3.so
 -rwxr-xr-x root/root    usr/lib/deadbeef/ddb_out_pw.so
 -rwxr-xr-x root/root    usr/lib/deadbeef/ffmpeg.so
 -rwxr-xr-x root/root    usr/lib/deadbeef/flac.so
@@ -159,13 +160,41 @@ drwxr-xr-x root/root    usr/lib/deadbeef/ui_layouts/
 -rw-r--r-- root/root    usr/lib/deadbeef/ui_layouts/Tabs + Cover Art + Visualisations.ddblayout
 -rwxr-xr-x root/root    usr/lib/deadbeef/vfs_curl.so
 -rwxr-xr-x root/root    usr/lib/deadbeef/vorbis.so
+-rwxr-xr-x root/root    usr/lib/libapekitten-gtk3.so
+-rwxr-xr-x root/root    usr/lib/libtinytext.so
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/applications/
 -rw-r--r-- root/root    usr/share/applications/deadbeef.desktop
 -rw-r--r-- root/root    usr/share/applications/deadbeef_enqueue.desktop
 drwxr-xr-x root/root    usr/share/deadbeef/
+drwxr-xr-x root/root    usr/share/deadbeef/cocoaui/
+-rw-r--r-- root/root    usr/share/deadbeef/cocoaui/COPYING.GPLv2
+-rw-r--r-- root/root    usr/share/deadbeef/cocoaui/COPYING.LGPLv2.1
+-rw-r--r-- root/root    usr/share/deadbeef/cocoaui/ChangeLog
+-rw-r--r-- root/root    usr/share/deadbeef/cocoaui/Credits.rtf
+drwxr-xr-x root/root    usr/share/deadbeef/cocoaui/UILayouts/
+-rw-r--r-- root/root    usr/share/deadbeef/cocoaui/UILayouts/Simple Playlist + Tabs (Default).ddblayout
+-rw-r--r-- root/root    usr/share/deadbeef/cocoaui/UILayouts/Tabs + Cover Art + Visualisations.ddblayout
+-rw-r--r-- root/root    usr/share/deadbeef/cocoaui/help-cocoa.txt
 drwxr-xr-x root/root    usr/share/deadbeef/pixmaps/
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/btnBrowseTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/btnKeyboardTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/btnduplicateTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/btnnextTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/btnpauseTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/btnplayTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/btnprevTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/btnstopTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/bufferingTemplate.pdf
 -rw-r--r-- root/root    usr/share/deadbeef/pixmaps/buffering_16.png
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/iconAppearanceTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/iconDSPTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/iconGUISettingsTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/iconLibraryTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/iconNetworkTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/iconPlaybackTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/iconPluginsTemplate.pdf
+-rw-r--r-- root/root    usr/share/deadbeef/pixmaps/iconSoundTemplate.pdf
 -rw-r--r-- root/root    usr/share/deadbeef/pixmaps/noartwork.png
 -rw-r--r-- root/root    usr/share/deadbeef/pixmaps/pause_16.png
 -rw-r--r-- root/root    usr/share/deadbeef/pixmaps/play_16.png

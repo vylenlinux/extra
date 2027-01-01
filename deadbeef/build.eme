@@ -6,59 +6,49 @@ homepage="https://deadbeef.sourceforge.io/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=deadbeef
-version=1.10.4
+version=1.11.0
 release=1
 source="https://downloads.sourceforge.net/${name}/${name}-${version}.tar.bz2"
 
 build() {
-    # shellcheck disable=SC2164
-    cd "${name}-${version}"
-
     export CC=clang
     export CXX=clang++
     export PKG_CONFIG_PATH="/usr/lib/ffmpeg6/pkgconfig/:${PKG_CONFIG_PATH}"
 
-    ./configure \
-        --prefix=/usr \
-        \
-        --enable-alsa \
-        --enable-vorbis \
-        --enable-threads \
-        --enable-flac \
-        --enable-ffmpeg \
-        --enable-gtk3 \
-        --enable-vfs-curl \
-        --enable-shared \
-        --enable-m3u \
-        --enable-pltbrowser \
-        \
-        --disable-static \
-        --disable-staticlink \
-        --disable-portable \
-        --disable-rpath \
-        --disable-libmad \
-        --disable-gtk2 \
-        --disable-adplug \
-        --disable-coreaudio \
-        --disable-dumb \
-        --disable-alac \
-        --disable-ffap \
-        --disable-gme \
-        --disable-mms \
-        --disable-mono2stereo \
-        --disable-psf \
-        --disable-rgscanner \
-        --disable-shn \
-        --disable-sid \
-        --disable-sndfile \
-        --disable-soundtouch \
-        --disable-src \
-        --disable-tta \
-        --disable-vfs-zip \
-        --disable-vtx \
-        --disable-wildmidi \
-        --disable-wma
+    vylen-meson "${name}-${version}" build \
+		-Ddefault_library=shared \
+		-Dstaticlink=false \
+		-Dportable=false \
+		-Dlibmad=disabled \
+		-Dgtk2=disabled \
+		-Dadplug=disabled \
+		-Dcoreaudio=disabled \
+		-Ddumb=disabled \
+		-Dalac=disabled \
+		-Dffap=disabled \
+		-Dgme=disabled \
+		-Dmms=disabled \
+		-Dmono2stereo=disabled \
+		-Dpsf=disabled \
+		-Drgscanner=disabled \
+		-Dshn=disabled \
+		-Dsid=disabled \
+		-Dsndfile=disabled \
+		-Dsoundtouch=disabled \
+		-Dsrc=disabled \
+		-Dtta=disabled \
+		-Dvfs_zip=disabled \
+		-Dvtx=disabled \
+		-Dwildmidi=disabled \
+		-Dwma=disabled \
+		-Dalsa=enabled \
+		-Dvorbis=enabled \
+		-Dflac=enabled \
+		-Dffmpeg=enabled \
+		-Dgtk3=enabled \
+		-Dvfs_curl=enabled \
+		-Dm3u=enabled
 
-    make
-    make DESTDIR="${PKG}" install
+	meson compile -C build
+	DESTDIR="${PKG}" meson install --no-rebuild -C build
 }
