@@ -5,6 +5,6 @@ includedir=${prefix}/include
 
 Name: mupdf
 Description: Library for rendering PDF documents
-Version: 1.28.7
+Version: %version%
 Libs: -L${libdir} -lmupdf
 Cflags: -I${includedir}
