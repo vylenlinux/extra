@@ -6,7 +6,7 @@ homepage="https://github.com/httplib2/httplib2"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-httplib2
-version=0.32.1
+version=0.33.0
 release=1
 
 source="https://github.com/httplib2/httplib2/archive/v${version}/${name}-${version}.tar.gz
