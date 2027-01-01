@@ -6,18 +6,17 @@ homepage="https://pypi.org/project/pycparser/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-pycparser
-version=3.12
+version=3.13
 release=1
-source="${name}-${version}.tar.gz::https://github.com/eliben/pycparser/archive/release_v${version}.tar.gz"
+source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/p/pycparser/pycparser-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
-    cd "pycparser-release_v${version}"
-    python3 setup.py build
+    cd "pycparser-${version}"
 
-    python3 setup.py install \
-        --prefix=/usr \
-        --root="${PKG}" \
-        --optimize=1 \
-        --skip-build
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
+
+    python3 -m installer -d "${PKG}" .dist/*.whl
 }
