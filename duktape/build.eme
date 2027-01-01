@@ -1,20 +1,21 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Embeddable Javascript engine"
 homepage="https://duktape.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=duktape
 version=2.7.0
-release=1
-source="https://$name.org/$name-$version.tar.xz 
-	duktape.pc"
+release=2
+source="https://duktape.org/${name}-${version}.tar.xz"
 
 build() {
-	cd $name-$version
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
 
-	make -f ./Makefile.sharedlibrary
+    make -f Makefile.sharedlibrary
+    make -f Makefile.sharedlibrary install INSTALL_PREFIX="${PKG}/usr"
 
-	make -f ./Makefile.sharedlibrary install INSTALL_PREFIX=$PKG/usr
-
-	mkdir -p $PKG/usr/lib/pkgconfig/
-	sed "s/@VERSION@/$version/" "$SRC/$name.pc" > "$PKG/usr/lib/pkgconfig/$name.pc"
+    do_pkgconfig "${name}"
 }
